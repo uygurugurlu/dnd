@@ -24,6 +24,12 @@ updated: 2026-11-29
 - Ekip toparlanmak isterse [Kazan Sofrası](../../../04-charaxis/regions/stillreach/places.md#kazan-sofrası)'na geç. Han kavgasından söz eden biri olsun. [Tuk](../../../04-charaxis/regions/stillreach/people.md#tuk) veya bir hacı, şehirdeki [Ay Çukuru](../../../04-charaxis/regions/stillreach/places.md#ay-çukuru) ile kuzeydeki **Ay Kuyusu Katedrali** arasındaki bağı kursun. *“Çukur onun ufak bir kopyası. Asıl kuyuda Selûne'nin silüeti hâlâ görünüyormuş.”*
 - Tankut'u araştırırlarsa bildiklerini toparlamalarına alan aç. Kimlerin fısıltıyı duyduğu ve iğnenin düşüşten sonra nerede kaldığı açık. Saelith'i ararlarsa Ay Çukuru'ndan başlayabilirler.
 
+### Sofra ve handaki orklar
+
+- **Kazan Sofrası.** [Tuk](../../../04-charaxis/regions/stillreach/people.md#tuk), 18 yaşındaki Gharuk ateşçisi. Saksıdaki soğanı sular, Grimgor'a toprağın nasıl koktuğunu sorar. Fare işini de o verir.
+- **Sofranın müdavimleri.** Demirdiş'ten [Bralga](../../../05-characters/npcs/minor/bralga-ormak.md) Grimgor'un büyüdüğü köyü, Gharuk'tan [Urzha](../../../05-characters/npcs/minor/urzha-keth.md) borcunu, Kırık Boynuz'dan [Sorka](../../../05-characters/npcs/minor/sorka-ucdis.md) onu hangi tanrının terk ettiğini sorar. [Ulgar Harfçi](../../../04-charaxis/regions/stillreach/people.md#ulgar-harfçi) adını yazmasını ister. Adsız yaşlı ateşçi savaşta kimin tarafında olduğunu sorar. [Masadaki sorular](session-05-kapagin-alti.md#6-kazan-sofrası--grimgor-ve-orklar)
+- **Kumpanya Hanı.** [Vosk](../../../04-charaxis/regions/stillreach/people.md#kumpanya-kapıcıları), Urzha'nın yeğeni ve yeşil bezli ork kapıcılarının başı. Kavga öncesi iki kapıcı dışarıda, ikisi kapı içindeydi. Ortadaki masalarda ork ateşçiler, üst kattaki kapalı odada Urzha vardı. [Han kadrosu](session-06-besinci-saat.md#2-salon--kim-nerede)
+
 ## 2. Küçük işler · bir veya iki iş seçsinler
 
 Sofra duvarındaki [işleri](../../../04-charaxis/regions/stillreach/quests.md#küçük-işler) kullan. İşin kendi amacı ve ödülü var. İpucunu kabul ederken veya dönüşte konuşmaya kat. Bir sonraki işte yeni bir ayrıntı ver.
