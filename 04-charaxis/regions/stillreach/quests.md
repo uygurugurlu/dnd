@@ -24,6 +24,7 @@ updated: 2026-11-29
 | 6 | [Kuzey Seferi](#6-kuzey-seferi) | [Sorka](../../../05-characters/npcs/minor/sorka-ucdis.md) / [Soan](people.md#perrel-soan) | ⭐ **Ana hikâye** | Hazırlık → sefer | Yay |
 | 7 | [Sayılmayan Saat](#7-sayılmayan-saat) | Tek Kulak'ın kendisi | Tek Kulak | Hırsızlık | ½ oturum |
 | 8 | [Geçen Yılın Paketi](#8-geçen-yılın-paketi) | [Urzha](../../../05-characters/npcs/minor/urzha-keth.md) | Roger | Sosyal | Sahne |
+| 9 | [Kendi Adına](../../../06-campaigns/new-campaign/quests/quest-in-their-own-name.md) | [Çentik](../../../05-characters/npcs/minor/notch.md) | Gwyndor · herkes | Yol arkadaşı | 15–30 dk |
 
 **Hazır set piece'ler** *(S05'ten taşındı, sonraya):* [Kör Patlak ve Sayman](set-pieces.md).
 
@@ -42,6 +43,7 @@ updated: 2026-11-29
 | [Kör Kol](#kör-kol) | [Halla](people.md#halla-venn) | 600 | 60 gp | 15 dk |
 | [Soğuk Tahsilat](#soğuk-tahsilat) | [Urzha](../../../05-characters/npcs/minor/urzha-keth.md) | 400 | 100 gp | 15 dk |
 | [Son Pul](#son-pul) | Kuyudaki madenci | 150 | 15 gp + *Potion of Healing* | 10 dk |
+| [Çuvalların Altında](session-07-encounters.md#çuvalların-altında) | [Tuk](people.md#tuk) | 200 | 35 gp + bir tas | 15–20 dk |
 
 ### Pas Kokusu
 

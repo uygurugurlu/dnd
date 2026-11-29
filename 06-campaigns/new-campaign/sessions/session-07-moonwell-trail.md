@@ -38,6 +38,12 @@ Sofra duvarındaki [işleri](../../../04-charaxis/regions/stillreach/quests.md#k
 
 Ödüller ve çözüm seçenekleri [Stillreach görevlerinde](../../../04-charaxis/regions/stillreach/quests.md#küçük-işler). İpucunu ödüle ya da başarılı bir zara bağlama. İşlere girmezlerse aynı bilgiyi **Ay Çukuru’nda Tuk**, **Kurt Ahırı’nda Sorka** ya da **Kuzey Bent’te Tolga** verebilir.
 
+### İki sokak işi ve bir yol arkadaşı
+
+- [Kendi Adına](../quests/quest-in-their-own-name.md). Daha önce madende gördükleri Lorwynli işçi vardiya kaydını düzeltmek ister. Partiye katılması ikisinin de seçimi. Kuzeye çıkma kararı alınırsa eşlik koşulunu burada konuş.
+- [Kırık Bordür](../../../04-charaxis/regions/stillreach/session-07-encounters.md#kırık-bordür). Kurt Ahırı'nda eksik yem yüzünden yükü durduran Kırık Boynuz sürgünleri. Sorka ile kuzey konuşulurken veya madencinin kayıt nüshası aranırken açılabilir.
+- [Çuvalların Altında](../../../04-charaxis/regions/stillreach/session-07-encounters.md#çuvalların-altında). Tuk'un kısa fare işi. Sofra'ya dönmek ve Çentik'le konuşmak için bir neden.
+
 ## 3. Kuzeye çıkma kararı
 
 - **Partinin elindekiler.** Ay Kuyusu eski bir Selûne katedrali. Silüet iddiası tanrıların bir yıldır süren sessizliğiyle çelişiyor. [Tolga Erden](../../../04-charaxis/regions/stillreach/people.md#tolga-erden) gri giyimli elflerin Bent'ten geçtiğini anlatabilir. Cemaatin kimliği sorulursa Saelith veya önceki oturumdan devreden [mektup/sorgu](session-06-besinci-saat.md#8-ana-görev--ay-kuyusu-katedrali) ihtimalleri masada.

@@ -31,6 +31,8 @@ updated: 2026-11-05
 | [Tuk](#tuk) | Genç ateşçi; soğanı sulayan | **Commoner** *(MM 2025, CR 0)* | [Kazan Sofrası](places.md#kazan-sofrası) |
 | [Kumpanya kapıcıları](#kumpanya-kapıcıları) | Gri Oda / Han | **Tough** *(MM 2025, CR 1/2)* · **Tough Boss** *(CR 4)* | [Gri Oda](places.md#gri-oda) |
 | [Dorna Kelk](#dorna-kelk) | Emanet Hanesi sahibi, değerlemeci | **Spy** *(MM 2025, CR 1)* + 2 **Animated Armor** *(CR 1)* | [Emanet Hanesi](places.md#emanet-hanesi) |
+| [Çentik](../../../05-characters/npcs/minor/notch.md) | Lorwynli biçim değiştirici, maden işçisi | **CR 1/2** | [Büyük Ocak](places.md#büyük-ocak) |
+
 
 ---
 

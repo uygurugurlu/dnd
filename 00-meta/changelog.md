@@ -11,6 +11,8 @@ Format: `- **YYYY-MM-DD** — açıklama. (etkilenen dosyalar)`
 
 ## 2026
 
+- **2026-11-29** — [Session 07](../06-campaigns/new-campaign/sessions/session-07-moonwell-trail.md) için [Çentik](../05-characters/npcs/minor/notch.md) ve [Kendi Adına](../06-campaigns/new-campaign/quests/quest-in-their-own-name.md) yol arkadaşı görevi, Kurt Ahırı'nda [Kırık Bordür](../04-charaxis/regions/stillreach/session-07-encounters.md#kırık-bordür) ve Sofra'da [Çuvalların Altında](../04-charaxis/regions/stillreach/session-07-encounters.md#çuvalların-altında) hazırlandı.
+
 - **2026-11-29** — Cyclus Kuyusu için [oda oda dövüş tablosu](../04-charaxis/regions/moonwell-cathedral/02-combat-reference.md), [Dokuz'un CR 9 statblock'u](../05-characters/npcs/major/ysolde-marr/statblock.md) ve [dokuz First Communion portre promptu](../06-campaigns/new-campaign/sessions/first-communion-portrait-prompts.md) eklendi. Dokuz'un kapüşonu, güneş gibi gözleri, çürümüş sağ kolu ve uzaktan hitabı toplantı sahnesine işlendi.
 
 - **2026-11-29** — [Beşinci Saat](../06-campaigns/new-campaign/sessions/session-06-besinci-saat.md#oynandı) oynandı. Han kavgası, Vasili'nin kalıcı yarası, Kanlı Tankut'un kayboluşu ve iğnenin el değiştirmesi işlendi. [Session 07](../06-campaigns/new-campaign/sessions/session-07-moonwell-trail.md) için Stillreach'teki küçük işlere katedral ipuçları, [katedral varışı](../06-campaigns/new-campaign/sessions/moonwell-cathedral-dm-notes.md) için Dokuz'un Grafting toplantısı ve [Kök](../06-campaigns/new-campaign/quests/quest-the-root.md) teklifi hazırlandı.

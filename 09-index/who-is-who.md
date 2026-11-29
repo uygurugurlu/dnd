@@ -249,6 +249,8 @@ Dünya: [04-charaxis/](../04-charaxis/README.md) · Hat: [regions/](../04-charax
 | **[Sorka Üçdiş](../05-characters/npcs/minor/sorka-ucdis.md)** | Ork, 33 | Kırık Boynuz sürgünü; Kurt Ahırı. ⚠️ Son vaha seferinden dönen tek kişi | **4** | [→](../05-characters/npcs/minor/sorka-ucdis.md) |
 | **Halla Venn** · **Emmer Tolland** · **Ulgar Harfçi** · **Tolga Erden** · **Perrel Soan** · **Tuk** | — | Stillreach kadrosu *(MM 2025 statblock'ları)* | 0–6 | [→](../04-charaxis/regions/stillreach/people.md) |
 | **Dwig Hollowear** | Deep gnome, 96 | Usta [Dinleyici](../04-charaxis/regions/nen-kharal.md#dinleyiciler), Nen-Kharal | **4** | [→](../05-characters/npcs/minor/dwig-hollowear.md) |
+| **Çentik** | Lorwyn Changeling | [Büyük Ocak](../04-charaxis/regions/stillreach/places.md#büyük-ocak) madencisi ve olası yol arkadaşı | **1/2** | [→](../05-characters/npcs/minor/notch.md) |
+
 
 **Yaratık:** [the Tallyman / Sayman](../02-lore/bestiary/the-tallyman.md) — CR 6,
 maden ağızlarında vardiyayı sayar.
