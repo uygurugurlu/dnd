@@ -5,7 +5,7 @@ continent: Charaxis
 canon: homebrew
 status: draft
 tags: [charaxis, stillreach, quests, hooks, orc, depo, moondust, new-campaign]
-updated: 2026-11-12
+updated: 2026-11-29
 ---
 
 # Stillreach — Görevler
@@ -32,6 +32,8 @@ updated: 2026-11-12
 ## Küçük işler
 
 > **Tek sahnelik, XP + altın.** Kömürle Sofra duvarında. Şehri tanıtır, yan NPC'leri sevdirir, dükkâna para getirir. XP partiye bölünür; altın toplamdır.
+
+> **[DM ONLY]** Her bir işi Cyclus Kuyusu'na bağlayan [beş ayrı ipucu](../../../06-campaigns/new-campaign/sessions/session-07-moonwell-trail.md#2-küçük-işler--bir-veya-iki-iş-seçsinler) hazır.
 
 | İş | Veren | XP | 💰 | Süre |
 |---|---|---:|---:|---|

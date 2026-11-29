@@ -3,7 +3,7 @@ type: meta
 title: Kim Kimdir
 canon: mixed
 status: usable
-updated: 2026-11-12
+updated: 2026-11-29
 ---
 
 # Kim Kimdir
@@ -109,7 +109,7 @@ Unwoven'ın seçtiği dört lider →
 | Kim | Tür | Ne | Dosya |
 |---|---|---|---|
 | [**Halden Rooke**](../05-characters/npcs/major/halden-rooke/README.md) | Human, 44 | *"the Hand"* — [Level Hand](../06-campaigns/new-campaign/factions-in-play/the-four-answers/the-level-hand.md) lideri; büyü ayrıcalığına karşı devrim yapan **gizli sorcerer**. **CR 10** | ✅ tam dosya |
-| **Ysolde Marr** | Elf, 341 | Silvaerun'un eski yüksek rahibesi; [First Communion](../06-campaigns/new-campaign/factions-in-play/the-four-answers/the-first-communion.md)'ın *"Mouth of the First Voice"*u | **→** |
+| [**Ysolde Marr**](../05-characters/npcs/major/ysolde-marr/README.md) | Elf, 341 | Eski yüksek rahibe ve [First Communion](../06-campaigns/new-campaign/factions-in-play/the-four-answers/the-first-communion.md) lideri. Cemaat ona *Dokuz* der. | [CR 9 statblock](../05-characters/npcs/major/ysolde-marr/statblock.md#ysolde-marr) |
 | **Vane** | Tiefling, 38 | *"the Footless"* — [Unfettered Wind](../06-campaigns/new-campaign/factions-in-play/the-four-answers/the-unfettered-wind.md); yere on bir yıldır değmedi | **→** |
 | **Marshal Vharra Stane** | Dwarf, 137 | [Iron Concord](../06-campaigns/new-campaign/factions-in-play/the-four-answers/the-iron-concord.md)'un kurucusu; Mürai savaşının mühendis-komutanı | **→** |
 

@@ -5,7 +5,7 @@ campaign: New Campaign
 canon: homebrew
 status: draft
 tags: [cast, npc]
-updated: 2026-08-30
+updated: 2026-11-29
 ---
 
 # Kadro
@@ -43,7 +43,7 @@ Unwoven'ın seçtiği dört lider. Ayrıntı: [the-four-answers/](factions-in-pl
 | Kim | Tür | Ne | Nerede | Dosya |
 |---|---|---|---|---|
 | **[Halden Rooke](../../05-characters/npcs/major/halden-rooke/README.md)** | Human, 44 | *"the Hand"* — Level Hand'in lideri; büyü ayrıcalığına karşı devrim yapan gizli sorcerer. **CR 10** | Sparkhold, Cold Ward | ✅ [tam dosya](../../05-characters/npcs/major/halden-rooke/README.md) |
-| **Ysolde Marr** | Elf, 341 | Silvaerun'un **eski** yüksek rahibesi; düzlemler arası perdeyi inceltmek istiyor | Gezici — "ince yerler" | [the-first-communion.md](factions-in-play/the-four-answers/the-first-communion.md) |
+| [**Ysolde Marr**](../../05-characters/npcs/major/ysolde-marr/README.md) | Elf, 341 | Silvaerûn'un eski yüksek rahibesi. Düzlemler arası perdeyi inceltmek istiyor. | Cyclus Kuyusu Katedrali, Charaxis | [CR 9 statblock](../../05-characters/npcs/major/ysolde-marr/statblock.md#ysolde-marr) |
 | **Vane** | Tiefling, 38 | *"the Footless"* — her tahtı yıkmak isteyen anarşist; yere on bir yıldır değmedi | Lirion / her yer | [the-unfettered-wind.md](factions-in-play/the-four-answers/the-unfettered-wind.md) |
 | **Marshal Vharra Stane** | Dwarf, 137 | Ravonia'nın dağıtılmış ordusunu topluyor; kıtayı tek bir düzene bağlıyor | the Fortyday, Ravonia | [the-iron-concord.md](factions-in-play/the-four-answers/the-iron-concord.md) |
 

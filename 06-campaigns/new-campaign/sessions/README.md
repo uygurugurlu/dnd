@@ -4,14 +4,14 @@ title: Oturumlar
 campaign: New Campaign
 canon: homebrew
 status: usable
-updated: 2026-11-12
+updated: 2026-11-29
 ---
 
 # Oturumlar
 
 **Yukarı:** [New Campaign](../README.md)
 
-Oynanan oturumlar. Dosya adı: `session-NN-<slug>.md`. Her oturumdan sonra [03-timeline.md](../03-timeline.md) güncellenir.
+Oynanan oturumlar ve sıradaki hazırlık. Dosya adı `session-NN-<slug>.md`. Her oturumdan sonra [03-timeline.md](../03-timeline.md) güncellenir.
 
 | Dosya | Ne |
 |---|---|
@@ -20,4 +20,7 @@ Oynanan oturumlar. Dosya adı: `session-NN-<slug>.md`. Her oturumdan sonra [03-t
 | [session-03-silik-koy.md](session-03-silik-koy.md) | **Silik Köy** — Speaker öldü, centaur kurtarıldı, Halime/Halit öldürüldü, Vasili'nin iğnesi. **Çıkış yolunda bitti**; dönüş sahneleri (§4d–§9) Session 04'e |
 | [session-04-yedinci-kapi.md](session-04-yedinci-kapi.md) | **Yedinci Kapı** — Harper'lar Concord'a anlatıldı → **Concord Defteri** · Vesna öğrendi, hücreyi durdurdu, **vuruldu** · kapıdaki haydutlar · rünlere attune · L4. **Kapının önünde bitti** |
 | [session-05-kapagin-alti.md](session-05-kapagin-alti.md) | **Kapağın Altı** — Charaxis'e geçiş · **Fig takip edilmedi** (Grimgor konuştu: *"efendisi iyi biri"*) · donduran kuyuda **elementaller öldü** · Stillreach'e giriş. **Hanın kapısında bitti**; Calith, Sofra, küçük işler, Emanet Session 06'ya |
-| [session-06-besinci-saat.md](session-06-besinci-saat.md) | **Beşinci Saat** — *(prep)* Kumpanya Hanı: Tek Kulak'ı harcayan loncanın **hain toz kolu** (4 rogue) + Communion'dan elf druid **Saelith** · han kavgası · sorgu: First Communion · Urzha'nın hesabı |
+| [session-06-besinci-saat.md](session-06-besinci-saat.md#oynandı) | **Beşinci Saat** — Han kavgası sokağa taştı. Tek Kulak kendini Kanlı Tankut olarak tanıttı, Vasili'yi yaraladı ve çatıdan düşerken kayboldu. Ekip hanın önünde kaldı. |
+| [session-07-moonwell-trail.md](session-07-moonwell-trail.md) | **Ay Kuyusu'nun İzinde** *(prep)* — Hanın önü, Stillreach söylentileri, küçük işler ve kuzeye çıkma kararı. Ardından [katedrale varış ve Dokuz'un toplantısı](moonwell-cathedral-dm-notes.md). |
+
+**Cyclus Kuyusu masada:** [Dövüş tablosu](../../../04-charaxis/regions/moonwell-cathedral/02-combat-reference.md) · [First Communion çizim promptları](first-communion-portrait-prompts.md)

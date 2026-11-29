@@ -1,7 +1,7 @@
 ---
 type: meta
 title: Değişiklik Kaydı
-updated: 2026-11-12
+updated: 2026-11-29
 ---
 
 # Değişiklik Kaydı
@@ -10,6 +10,10 @@ Evrende ne zaman ne değişti. Her önemli ekleme/karar buraya bir satır.
 Format: `- **YYYY-MM-DD** — açıklama. (etkilenen dosyalar)`
 
 ## 2026
+
+- **2026-11-29** — Cyclus Kuyusu için [oda oda dövüş tablosu](../04-charaxis/regions/moonwell-cathedral/02-combat-reference.md), [Dokuz'un CR 9 statblock'u](../05-characters/npcs/major/ysolde-marr/statblock.md) ve [dokuz First Communion portre promptu](../06-campaigns/new-campaign/sessions/first-communion-portrait-prompts.md) eklendi. Dokuz'un kapüşonu, güneş gibi gözleri, çürümüş sağ kolu ve uzaktan hitabı toplantı sahnesine işlendi.
+
+- **2026-11-29** — [Beşinci Saat](../06-campaigns/new-campaign/sessions/session-06-besinci-saat.md#oynandı) oynandı. Han kavgası, Vasili'nin kalıcı yarası, Kanlı Tankut'un kayboluşu ve iğnenin el değiştirmesi işlendi. [Session 07](../06-campaigns/new-campaign/sessions/session-07-moonwell-trail.md) için Stillreach'teki küçük işlere katedral ipuçları, [katedral varışı](../06-campaigns/new-campaign/sessions/moonwell-cathedral-dm-notes.md) için Dokuz'un Grafting toplantısı ve [Kök](../06-campaigns/new-campaign/quests/quest-the-root.md) teklifi hazırlandı.
 
 - **2026-11-12** — 🎲 **Nat 1 / Nat 20: Tek Kulak tablosu.** Konuk PC [Tek Kulak](../05-characters/npcs/minor/tek-kulak.md) için **Rogue (eski Barbarian)** komplikasyon ve ödül tabloları (13–20) eklendi: sol kulak, Old Blood, Sneak Attack / Cunning Strike / Uncanny Dodge. ([crit-and-fumble.md](../08-rules/house-rules/crit-and-fumble.md#rogue-eski-barbarian), tek-kulak.md)
 

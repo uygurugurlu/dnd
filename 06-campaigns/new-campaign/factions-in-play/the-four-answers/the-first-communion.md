@@ -3,7 +3,7 @@ type: faction
 name: The First Communion
 campaign: New Campaign
 faction_type: sınırlar-arası mistik hareket / çok-inançlı tarikat
-scope: kıtasal (çekirdek: Silvaerun schism'i)
+scope: "kıtasal (çekirdek: Silvaerun schism'i)"
 leader: Ysolde Marr
 headquarters: gezici — "ince yerler"de toplanırlar
 alignment: NE (çekirdek) / N (taban)
@@ -16,7 +16,7 @@ sources:
   - https://forgottenrealms.fandom.com/wiki/Ethereal_plane
   - https://forgottenrealms.fandom.com/wiki/Silvanus
   - https://forgottenrealms.fandom.com/wiki/Akadi
-updated: 2026-08-12
+updated: 2026-11-29
 ---
 
 # The First Communion
@@ -177,6 +177,8 @@ Bir yer, yankısıyla **kalıcı olarak** birleştirilir.
 
 > ### *"Corellon susmuyor. Corellon bizim ördüğümüz bir duvarın arkasında."*
 
+[Karakter dosyası](../../../../05-characters/npcs/major/ysolde-marr/README.md) · [Katedral statblock'u](../../../../05-characters/npcs/major/ysolde-marr/statblock.md#ysolde-marr)
+
 ### Kimlik Kartı
 
 | | |
@@ -188,7 +190,7 @@ Bir yer, yankısıyla **kalıcı olarak** birleştirilir.
 | **Yaş** | 341 |
 | **Eski unvanı** | **Silvaerun'un yüksek rahibesi** — Corellon tapınağı |
 | **Sınıf** | Sorcerer — [The Unwoven](../../../../02-lore/magic/the-unwoven.md) origin, **Confluence** dalı. *(Eski cleric seviyeleri **çalışmıyor.**)* |
-| **Görünüş** | Uzun, sakin, gri giyiniyor. **Gölgesi yanlış açıda düşüyor** ve o bunu düzeltmeye çalışmıyor. Konuşurken bazen bir saniye duruyor — orada olmayan birine cevap veriyor gibi. |
+| **Görünüş** | Uzun ve hafif kambur. Yüzünü örten gri kapüşonun altından iki göz güneş gibi parlar. Çürümüş sağ kolu yanında sarkar. Birkaç adım öteden konuşur. Gölgesi yanlış açıda düşer. |
 
 ### Hikâyesi
 
@@ -301,7 +303,7 @@ ikisi doğrudan dövüşçü, biri ritüelist.
 
 | Kişi | Tür | Halka | Rol | CR |
 |---|---|---|---|---|
-| **Ysolde Marr** | Elf, 341 | Ağız | Lider | ⬜ statblock bekliyor |
+| [Ysolde Marr](../../../../05-characters/npcs/major/ysolde-marr/README.md) | Elf, 341 | Ağız | Lider | [9](../../../../05-characters/npcs/major/ysolde-marr/statblock.md#ysolde-marr) |
 | **[Nerath](../../../../05-characters/npcs/minor/the-first-communion/nerath.md)** | Elf, 214 | Bağlayanlar | **Dövüşçü.** Planar overlay; izinsiz Grafting | 8 |
 | **[Thava Vessek](../../../../05-characters/npcs/minor/the-first-communion/thava-vessek.md)** | Dragonborn, 58 | Bağlayanlar (baş) | **Ritüelist.** Grafting'i **o icat etti** — ve durduramıyor | 7 |
 | **[Mirel Ashvane](../../../../05-characters/npcs/minor/the-first-communion/mirel-ashvane.md)** | Tiefling, 44 | *(halkasız)* | **Dövüşçü / kurtarıcı.** Circle of the Moon; grafted bölgelerden insan çıkarıyor | 7 |

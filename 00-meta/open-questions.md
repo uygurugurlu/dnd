@@ -1,7 +1,7 @@
 ---
 type: meta
 title: Açık Sorular
-updated: 2026-11-12
+updated: 2026-11-29
 ---
 
 # Açık Sorular
@@ -138,10 +138,7 @@ yazılır ve buradaki satır **Kapananlar**'a taşınır.
 
 ## Dört Cevap kadroları *(2026-08-29'da açıldı)*
 
-- [ ] **Marshal Vharra Stane, Ysolde Marr ve Vane'in statblock'ları yok.** Üç faksiyon
-      lideri lore olarak tam, mekanik olarak boş. Rooke CR 10'a oturdu; diğer üçü
-      **CR 10–13 bandında** olmalı ve Aşama II yetenekleri zaten faksiyon dosyalarında
-      yazılı — çevirisi yapılmadı.
+- [ ] **Marshal Vharra Stane ve Vane'in statblock'ları.** Aşama II yetenekleri faksiyon dosyalarında. Önerilen aralık CR 10–13. Ysolde Marr'ın [katedral statblock'u](../05-characters/npcs/major/ysolde-marr/statblock.md) hazır.
 - [x] ~~**Unfettered Wind kadrosu boş**~~ → **2026-08-29'da yazıldı:** Ashka (CR 8) ·
       Corr (CR 7) · Kesh Duva (CR 6) · Serane Ardo (CR 5) · Emrys Tal (CR 4).
       **Dört faksiyonun da kadrosu artık tam.**
@@ -563,7 +560,7 @@ Ana dosya: [`03-ager/planar-sites/portal-network.md`](../03-ager/planar-sites/po
 
 ## Session 05 oynandı / Session 06 — Beşinci Saat *(prep, 2026-11-12)*
 
-- [ ] **Hangi bar?** Session 05 bir barın kapısında bitti; S06 bunu [Kumpanya Hanı](../04-charaxis/regions/stillreach/places.md#kumpanya-hanı) varsaydı
+- [ ] **Hangi bar?** [Session 06](../06-campaigns/new-campaign/sessions/session-06-besinci-saat.md#oynandı) kaydında mevcut hazırlıktaki [Kumpanya Hanı](../04-charaxis/regions/stillreach/places.md#kumpanya-hanı) kullanıldı.
 - [ ] S05 boşlukları: geçiş d6'sı · kuyuda Stealth denendi mi · madencinin pulu alındı mı · **Kuzey Bent'ten nasıl geçildi** · rün sayacı
 - [ ] **Maşa'nın rolü** *(Tek Kulak'a krokiyi veren el; evi o seçti, 30 gp aldı)* bir **DM önerisi:** Ozan'ın masada anlattığıyla çelişiyor mu? → [Maşa](../05-characters/npcs/minor/the-fifth-hour/masa.md#sırlar)
 - [ ] **Dördüncü Saat moondust taşıyor mu?** [Beşinci Saat](../05-characters/npcs/minor/the-fifth-hour/README.md) bu öneriye yaslanıyor; reddedilirse ekip *"Stillreach kuryeleri"* olarak kalır
@@ -575,13 +572,19 @@ Ana dosya: [`03-ager/planar-sites/portal-network.md`](../03-ager/planar-sites/po
 
 ## Ay Kuyusu Katedrali / Kök görevi *(prep, 2026-11-12)*
 
-- [ ] **Ysolde Marr'ın statblock'u** hâlâ yok; kuyudaki sahne sosyal yazıldı. Dövüş ihtimali için gerekir mi?
-- [ ] Çalınacak eşya **asma kökü** olarak önerildi *(evin çapası)*: onay? Alınırsa Saat 2'nin günde +1 ilerlemesi çok mu sert?
+- [x] ~~**Ysolde Marr'ın statblock'u gerekir mi?**~~ → [Katedraldeki Aşama II, CR 9](../05-characters/npcs/major/ysolde-marr/statblock.md).
+- [ ] **Dokuz'un fedası ne zaman oldu?** Çürüyen kolun bedeli işlendi. Fedanın ayrıntısı açık. → [DM notu](../05-characters/npcs/major/ysolde-marr/05-secrets-dm-only.md)
+- [ ] [Dokuz'un teklifinde](../06-campaigns/new-campaign/sessions/moonwell-cathedral-dm-notes.md#5-teklif--calithin-evindeki-kök) hedef, Calithra'nın ilk bağından kalan asma kökü. Alınırsa Saat 2'nin ne hızda ilerleyeceği kesinleşecek.
 - [ ] **Bearfolk'un kökeni** *(kayıp kuzey seferleri, kuyunun dileği)* ve **Sorka'nın onları tanıması:** onay?
 - [ ] Katedrali **kim, ne zaman** kurdu *(öneri: 1385 sonrası elfler ve hacılar, ölü uygarlığın kuyusu üstüne)*? Elfçe ad *Shaen'Thalas* ve anlamı?
 - [ ] R-2 sabitlemesi çözülünce kapı **kuyuya** mı açılıyor? Eski Yanlış İniş ne oldu?
 - [ ] Katedralden Geç Kalan'ın Evi'ne mesafe *(öneri: ~3 gün yaya ya da Fig'in kapısı)*
 - [ ] Kuyuya varınca **L5** verilsin mi?
+
+## Session 06 — Beşinci Saat *(oynandı)*
+
+- [ ] **Hanın ardından** Maşa, Maya, Kürek ve Saelith nereye gitti? Çatıdaki fısıltıyı Tankut dışında duyan oldu mu?
+- [ ] **Kayboluştan sonra** Kanlı Tankut ve Gallows Needle nerede? Vasili'nin gözündeki yaranın mekanik etkisi olacak mı? → [Session 06](../06-campaigns/new-campaign/sessions/session-06-besinci-saat.md#oynandı)
 
 ## Session 04 — Yedinci Kapı *(oynandı, 2026-11-05)*
 

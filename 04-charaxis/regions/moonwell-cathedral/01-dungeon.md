@@ -7,12 +7,14 @@ canon: homebrew
 status: usable
 dm_only: true
 tags: [charaxis, moonwell-cathedral, dungeon, bearfolk, first-communion, raw-magic, encounter, new-campaign, vtt]
-updated: 2026-11-12
+updated: 2026-11-29
 ---
 
 # 🔒 Ay Kuyusu Katedrali — Dungeon
 
-**Yukarı:** [Katedral](README.md) · 🔒 [Sırlar](05-secrets-dm-only.md) · **Bekçiler:** [Bearfolk Warden](../../../02-lore/bestiary/bearfolk-warden.md) · **Görev:** [Kök](../../../06-campaigns/new-campaign/quests/quest-the-root.md)
+**Yukarı:** [Katedral](README.md) · 🔒 [Sırlar](05-secrets-dm-only.md) · **Bekçiler:** [Bearfolk Warden](../../../02-lore/bestiary/bearfolk-warden.md) · **Görev:** [Kök](../../../06-campaigns/new-campaign/quests/quest-the-root.md) · 🔒 [Varış ve Dokuz'un toplantısı](../../../06-campaigns/new-campaign/sessions/moonwell-cathedral-dm-notes.md)
+
+**Initiative açılırsa:** [Oda oda güçler, takviyeler ve stat sheet'leri](02-combat-reference.md).
 
 > **[DM ONLY]** 17 alan, 5 kat. Hap notlar: **ne var · kim, nasıl görünüyor, ne yapıyor · mekanik.** Parti: 4 × L4 + 1 × L5 *(Low 1.500 · Moderate 2.250 · High 3.100)*.
 
@@ -143,7 +145,7 @@ updated: 2026-11-12
 ### U3 — Çan Kulesi
 
 - **Ne:** Güney kule, 90 ft. Tepede **çatlak gümüş çan;** tokmağı yok. Dört yöne açık kemer.
-- **Kim:** **Thessa**, Communion gözcüsü *(Geçen)*: elf, gri pelerin, saçının bir yanı ıslak gibi, **sol eli bileğe kadar yarı saydam.** Kuzeye bakıyor. *(**Spy**, MM 2025)*
+- **Kim:** Gözcülüğe döndüğünde **Thessa**, Communion gözcüsü *(Geçen)*: elf, gri pelerin, saçının bir yanı ıslak gibi, **sol eli bileğe kadar yarı saydam.** Kuzeye bakıyor. *(**Spy**, MM 2025)*
 - **Ne yapar:** Dövüşmez. Partiyi görünce aşağı **haber verir** *(duvarın içinden yürür)*. Konuşturulursa: cemaat kuyuda, *Dokuz* bekliyor, parti **bekleniyordu.**
 - **Görünen:** Kuzeyde, çok uzakta, ufukta ince bir **kar sütunu:** vaha. Güneyde Stillreach'in mavi lekesi.
 
@@ -195,14 +197,14 @@ updated: 2026-11-12
   - 3 **Geçen** *(Spy)*: gri, yalınayak; biri duvarın **içinde** uyuyor.
   - 2 **Dinleyici** *(Druid, MM 2025)*: **Daeris,** elf, kulağı zemine dayalı · yanında bir tiefling kadın, gözleri kapalı.
 - **Ne yaparlar:** Partiyi **karşılarlar.** Silah çekilmez, yol gösterilir. Ilrien'in notu tek satır: partinin **beklendiğini** söyler.
-- **Savaş** *(yalnız parti başlatırsa)*: Ilrien + 3 Spy + 2 Druid = **3.300 XP, High.** Marr çıkmaz; Geçenler duvardan çekilir, tur 3'te kimse kalmaz.
+- **Savaş.** Ilrien + 3 Spy + 2 Druid = **3.300 XP**. Ilrien eşiği tutarken kamp geri çekilir. Toplantı kadrosu Y2'dedir ve kendi tahliyesine başlar. [İlk hamleler](02-combat-reference.md#initiative-açılırsa).
 
 ### Y2 — Ay Kuyusu
 
 - **Ne:** 80 ft çapında yuvarlak salon, kubbeli. Ortada 20 ft çapında, dibi görünmeyen **kuyu;** içinden mavi-yeşil ışık **yukarı yağıyor.** Kenarında oturma taşları. Kubbede ölü uygarlığın okunmayan yazısı, üstüne sonradan boyanmış ay evreleri.
-- **Kim:** **[Ysolde Marr](../../../06-campaigns/new-campaign/factions-in-play/the-four-answers/the-first-communion.md#ysolde-marr)** *(cemaatte: **Dokuz**)*: uzun, sakin elf, 341 yaşında, gri giysi. **Gölgesi yanlış yöne düşüyor.** Yanındaki mavi taş yanlış tarafından eriyor. Konuşurken arada bir saniye duruyor. Kuyunun kenarında oturuyor; sırtı kapıya dönük değil.
+- **Kim:** **[Ysolde Marr](../../../05-characters/npcs/major/ysolde-marr/README.md)** *(Dokuz)* ve [First Communion toplantı kadrosu](02-combat-reference.md#homebrew-stat-sheetleri). Marr, kuyunun uzak kenarında hafif kambur durur. Gri kapüşonun örttüğü yüzünden yalnızca güneş gibi parlayan iki göz seçilir. Çürümüş sağ kolu yanında sarkar. Uzaktan, alçak sesle konuşur.
 - **Mekanik:** Ham büyü zarı 1–6 · Ayna DC 15 · ateş yanmaz · burada silüet **her zaman** kuyunun üstünde, soluk.
-- ⚠️ **Marr'ın statblock'u yok** ⬜. Bu sahne **dövüş değil.** Saldırılırsa bir adımda Border Ethereal'e çekilir *([Ethereal Step](../../../06-campaigns/new-campaign/factions-in-play/the-four-answers/the-first-communion.md#aşama-i--thin-places-1494))* ve sahne biter.
+- **Savaş.** [Dokuz, CR 9](../../../05-characters/npcs/major/ysolde-marr/statblock.md#ysolde-marr) ilk fırsatta **Ethereal Step** ile çıkışa yönelir. Parti yolu kapatırsa [kuyu başı dövüş akışını](02-combat-reference.md#initiative-açılırsa) aç.
 
 **Marr partiyi tanıyor:** Duraklama gecesi rüyasında **dört dilek** gördü. Kim olduklarını değil, ne istediklerini biliyor.
 
@@ -253,7 +255,8 @@ updated: 2026-11-12
 | U1 | 2 Phase Spider | 1.400 | ✅ Galeriye çıkmazlarsa |
 | K3 | 6 Ice Mephit + cep | 600 | ✅ Stealth |
 | K4 | Water Elemental + 2 Ice Mephit | 2.000 | ✅ Eşlikle |
-| Y1 | Communion | 3.300 | ✅ Varsayılan: savaş yok |
+| Y1 | Ilrien, 3 Spy, 2 Druid | 3.300 | ✅ Varsayılan: geri çekilirler |
+| Y2 | Kuyu başı, Ilrien dahil yedi isimli üye | [Sahneye girenlere göre](02-combat-reference.md#homebrew-stat-sheetleri) | ✅ Görüşme veya geri çekilme |
 | — | Evre kilidini çözmek | 500 | |
 | — | Kuyuya varmak, Marr'la konuşmak | 1.000 | |
 

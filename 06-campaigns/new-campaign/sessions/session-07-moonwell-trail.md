@@ -1,0 +1,45 @@
+---
+type: session
+campaign: New Campaign
+session_number: 7
+title: Ay Kuyusu'nun İzinde
+real_date: ⬜
+in_world_date: ⬜ (~27–28 Uktar 1495 DR, açılış)
+in_world_elapsed: ⬜
+level_at_start: 4
+level_at_end: ⬜
+players_present: []
+status: prep
+tags: [session, dm-only, stillreach, moonwell-cathedral, rumors, main-quest]
+updated: 2026-11-29
+---
+
+# Session 07 — Ay Kuyusu'nun İzinde
+
+> **[DM ONLY]** · [Oturumlar](README.md) · [Önceki oturum](session-06-besinci-saat.md#oynandı) · [Ay Kuyusu Katedrali](../../../04-charaxis/regions/moonwell-cathedral/README.md)
+
+## 1. Hanın önü · 5–10 dk
+
+- Kaldığın yerden aç. Tankut kayboldu. Vasili en son baygındı ve gözünde kalıcı bir yara var. İlk sözü ekibe bırak. Vasili'ye kim bakıyor? Gwyndor, Saelith'in *“Biz aynı taraftayız”* sözünü açmak istiyor mu?
+- Ekip toparlanmak isterse [Kazan Sofrası](../../../04-charaxis/regions/stillreach/places.md#kazan-sofrası)'na geç. Han kavgasından söz eden biri olsun. [Tuk](../../../04-charaxis/regions/stillreach/people.md#tuk) veya bir hacı, şehirdeki [Ay Çukuru](../../../04-charaxis/regions/stillreach/places.md#ay-çukuru) ile kuzeydeki **Ay Kuyusu Katedrali** arasındaki bağı kursun. *“Çukur onun ufak bir kopyası. Asıl kuyuda Selûne'nin silüeti hâlâ görünüyormuş.”*
+- Tankut'u araştırırlarsa bildiklerini toparlamalarına alan aç. Kimlerin fısıltıyı duyduğu ve iğnenin düşüşten sonra nerede kaldığı açık. Saelith'i ararlarsa Ay Çukuru'ndan başlayabilirler.
+
+## 2. Küçük işler · bir veya iki iş seçsinler
+
+Sofra duvarındaki [işleri](../../../04-charaxis/regions/stillreach/quests.md#küçük-işler) kullan. İşin kendi amacı ve ödülü var. İpucunu kabul ederken veya dönüşte konuşmaya kat. Bir sonraki işte yeni bir ayrıntı ver.
+
+| İş | Masada olan | Ay Kuyusu'na çıkan iz |
+|---|---|---|
+| **Kör Kol** · 15 dk | Halla'nın üç madencisini gazlı galeriden çıkar. | Halla kazazedelerin vardiyalarını Bent'teki Tolga'ya bildirir. Şehirde karşılaştıkları Tolga, kayda geçiremediği başka bir grubu hatırlar: kuzeye giden **gri giyimli elfler**. |
+| **Kayıp Kurt** · 25 dk | Sorka'nın kurdu Üç'ü Bent ötesinden getir. Konuşarak çözülebilir. | Sorka **Don-88'deki hilalli taşları** tarif eder. Kızak oraya kadar gider. Ahırdaki kızakçılardan biri, hacı yolunun sonunda ayı halkının silahları bağlattığını ekler. |
+| **Pas Kokusu** · 25 dk | Bralga'nın galerisindeki rayları yiyenleri temizle. | Bralga galerideki vardiya ölçümünü Soan'a danışırken kuzeyden bahseder. Soan, Saatçilerin **katedralde ölçü tutturamadığını** ve oraya gitmediklerini söyler. |
+| **Soğuk Tahsilat** · 15 dk | Urzha'nın borç işini Gri Oda'nın arkasında çöz. | Gri Oda'da, kuyudan dönenlerin **görmek istedikleri şeyi gördükleri** konuşulur. Urzha'ya kuzey sorulursa gri giyimli elfleri gören Bent nöbetine yönlendirir. |
+| **Son Pul** · 10 dk | Don-64 vardiya pulunu aldılarsa Emmer üzerinden geri götür. | Emmer pulun sahibini bulurken, eski Selûne katedralinin **rahiplerinden hiçbirinin Depo'ya gelmediğini** söyler. |
+
+Ödüller ve çözüm seçenekleri [Stillreach görevlerinde](../../../04-charaxis/regions/stillreach/quests.md#küçük-işler). İpucunu ödüle ya da başarılı bir zara bağlama. İşlere girmezlerse aynı bilgiyi **Ay Çukuru’nda Tuk**, **Kurt Ahırı’nda Sorka** ya da **Kuzey Bent’te Tolga** verebilir.
+
+## 3. Kuzeye çıkma kararı
+
+- **Partinin elindekiler.** Ay Kuyusu eski bir Selûne katedrali. Silüet iddiası tanrıların bir yıldır süren sessizliğiyle çelişiyor. [Tolga Erden](../../../04-charaxis/regions/stillreach/people.md#tolga-erden) gri giyimli elflerin Bent'ten geçtiğini anlatabilir. Cemaatin kimliği sorulursa Saelith veya önceki oturumdan devreden [mektup/sorgu](session-06-besinci-saat.md#8-ana-görev--ay-kuyusu-katedrali) ihtimalleri masada.
+- **Sefere hazır olurlarsa.** Kuzey Bent'ten çıkış iznini ve [Nöbet Rünleri](../../../08-rules/homebrew/items/watch-runes.md)'nin kalan süresini konuş. Don-88'e **24 mil**, oradan hilalli taşlarla **2 mil**. [Sorka](../../../05-characters/npcs/minor/sorka-ucdis.md) ile yaklaşık bir gün, yaya iki gün. [Yol ayrıntıları](../../../04-charaxis/regions/moonwell-cathedral/README.md#yol).
+- **Oturum sonu.** Şehirde kalırlarsa Don-88 rotası ellerinde olsun. Yola çıkarlarsa hilalli taşlar ya da katedralin ilk görüntüsü kapanış olabilir. Devam etmek isterlerse [Cyclus Kuyusu Katedrali — varış ve toplantı](moonwell-cathedral-dm-notes.md) sahnesine geç.

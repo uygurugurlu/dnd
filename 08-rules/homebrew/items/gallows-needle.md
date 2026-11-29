@@ -3,15 +3,15 @@ type: item
 name: Gallows Needle
 also_known_as: [Sözcü'nün İğnesi]
 item_type: wondrous
-rarity: ⬜ (öneri: rare)
+rarity: "⬜ (öneri: rare)"
 attunement: yes
 canon: homebrew
 status: draft
-owner: Vasili von Holtz
+owner: Bilinmiyor (son taşıyan Kanlı Tankut)
 tags: [item, homebrew, curse, gallows-speaker, shadowfell, kirikbag, vasili-von-holtz, new-campaign, session-03]
 sources:
   - "DM, Session 03 (masada tanıtıldı): attune olan kişi günde 3 kez birine iğneyi saplayarak curse aktarabilir"
-updated: 2026-10-29
+updated: 2026-11-29
 ---
 
 # Gallows Needle — *Sözcü'nün İğnesi*
@@ -21,7 +21,7 @@ updated: 2026-10-29
 
 **Yukarı:** [Homebrew eşyalar](README.md) ·
 **Kimden düştü:** [Gallows Speaker](../../../02-lore/bestiary/gallows-speaker.md) ·
-**Kimde:** [Vasili von Holtz](../../../05-characters/player-characters/new-campaign/vasili-von-holtz/README.md) ·
+**İlk alan:** [Vasili von Holtz](../../../05-characters/player-characters/new-campaign/vasili-von-holtz/README.md) ·
 **Oyunda:** [Session 03](../../../06-campaigns/new-campaign/sessions/session-03-silik-koy.md#15-oynandı--ne-oldu)
 
 > ✅ **Masada kanon olan kısım** (Session 03, DM): *Vasili iğneyi Speaker'ın elinde
@@ -69,9 +69,7 @@ Halit'in boğazına yerleşen şey bu iğnenin ucundan geçti. İğne Speaker'ı
 
 ## Şu An Nerede
 
-**[Vasili von Holtz](../../../05-characters/player-characters/new-campaign/vasili-von-holtz/README.md)**'de.
-Kırıkbağ Grafting'inin Shadowfell kuşağında, Speaker'ın ölümünden sonra buldu ve aldı.
-Attunement: ⬜ *(attune oldu mu?)*
+Vasili iğneyi Kırıkbağ Grafting'inin Shadowfell kuşağında, Speaker'ın ölümünden sonra aldı. [Tek Kulak](../../../05-characters/npcs/minor/tek-kulak.md), Kanlı Tankut kimliğiyle iğneyi Vasili'nin cebinden aldı ve kendine uyguladı. Tankut'un kayboluşundan sonra iğnenin yeri ve attunement durumu açık. [Session 06](../../../06-campaigns/new-campaign/sessions/session-06-besinci-saat.md#oynandı).
 
 ## Sırlar
 

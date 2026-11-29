@@ -1,13 +1,13 @@
 ---
 type: site
 name: Ay Kuyusu Katedrali
-also_known_as: [Kara Katedral, Shaen'Thalas]
+also_known_as: [Cyclus Kuyusu Katedrali, Kara Katedral, Shaen'Thalas]
 site_type: tapınak / zindan
 location: Charaxis — Don-88, yol dışı 2 mil; Black Still sınırı
 canon: homebrew
 status: usable
 tags: [charaxis, black-still, moonwell-cathedral, selune, first-communion, bearfolk, unwoven, raw-magic, dungeon, main-quest, new-campaign]
-updated: 2026-11-12
+updated: 2026-11-29
 ---
 
 # Ay Kuyusu Katedrali — *Kara Katedral*
@@ -15,8 +15,8 @@ updated: 2026-11-12
 > *Karanlık yüzün kıyısında, içinden ışık sızan kara bir katedral. Herkes orada tanrıçanın göründüğünü söyler.*
 
 **Yukarı:** [Bölgeler](../README.md) · [Black Still](../black-still.md) ·
-**Bu klasör:** 🔒 [Dungeon](01-dungeon.md) · 🔒 [Sırlar](05-secrets-dm-only.md) ·
-**Oyunda:** [Session 06 §8](../../../06-campaigns/new-campaign/sessions/session-06-besinci-saat.md#8-ana-görev--ay-kuyusu-katedrali) · **Görev:** [Kök](../../../06-campaigns/new-campaign/quests/quest-the-root.md)
+**Bu klasör:** 🔒 [Dungeon](01-dungeon.md) · 🔒 [Dövüş tablosu](02-combat-reference.md) · 🔒 [Sırlar](05-secrets-dm-only.md) ·
+**Masada:** [Stillreach'ten gelen ipuçları](../../../06-campaigns/new-campaign/sessions/session-07-moonwell-trail.md) · 🔒 [Cyclus Kuyusu'na varış ve toplantı](../../../06-campaigns/new-campaign/sessions/moonwell-cathedral-dm-notes.md) · **Görev:** [Kök](../../../06-campaigns/new-campaign/quests/quest-the-root.md)
 
 ![Ay Kuyusu Katedrali — uzaktan](../attachments/moonwell-cathedral.png)
 *Oyunculara göster: ufukta ilk gördüklerinde. (Midjourney, DM'in hesabı, 2026-11-12; [prompt](#görsel-promptu))*
@@ -25,11 +25,11 @@ updated: 2026-11-12
 
 | | |
 |---|---|
-| **Adlar** | Halk: **Ay Kuyusu**, **Kara Katedral** · Elfçe: *Shaen'Thalas* ⬜ *(anlam önerisi: "ayın kuyusu")* |
+| **Adlar** | **Cyclus Kuyusu Katedrali** · Stillreach'te **Ay Kuyusu** veya **Kara Katedral** · Elfçe *Shaen'Thalas* ⬜ *(anlam önerisi: "ayın kuyusu")* |
 | **Nerede** | [Stillreach](../stillreach/README.md)'in 24 mil ötesi, karanlık yüze doğru. **Don-88** taşından sapan hacı yolu, 2 mil |
 | **Ne** | [Selûne](../../../02-lore/pantheon/faerunian/selune.md) katedrali. Altında bir kuyu: **Ay Kuyusu** |
 | **Kim tutuyor** | 8 [Bearfolk bekçi](../../../02-lore/bestiary/bearfolk-warden.md). Başları **Yorga** |
-| **Kim kamp kurdu** | [The First Communion](../../../06-campaigns/new-campaign/factions-in-play/the-four-answers/the-first-communion.md): **Ysolde Marr**, [Ilrien](../../../05-characters/npcs/minor/the-first-communion/ilrien.md), 4 Geçen, 2 Dinleyici |
+| **Kim kamp kurdu** | [The First Communion](../../../06-campaigns/new-campaign/factions-in-play/the-four-answers/the-first-communion.md). [Ysolde Marr](../../../05-characters/npcs/major/ysolde-marr/README.md), [Ilrien](../../../05-characters/npcs/minor/the-first-communion/ilrien.md), 4 Geçen, 2 Dinleyici. |
 | **Büyü** | Hattın en yoğun ham büyüsü: vahadan sonra ikinci |
 | **Tehlike** | Yüksek. Soğuk, ham büyü, kuyudan doğanlar |
 

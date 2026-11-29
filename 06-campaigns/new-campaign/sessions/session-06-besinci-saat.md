@@ -9,19 +9,32 @@ in_world_elapsed: ⬜
 level_at_start: 4
 level_at_end: ⬜
 players_present: [Ardan, Koray, Erdem, Burak, ⬜ Ozan (konuk)]
-status: prep
+status: played
 tags: [session, stillreach, kumpanya-hani, moonwell-cathedral, main-quest, tek-kulak, dorduncu-saat, besinci-saat, first-communion, encounter, rogue, vtt]
-updated: 2026-11-12
+updated: 2026-11-29
 ---
 
 # Session 06 — Beşinci Saat
 
-**Yukarı:** [Oturumlar](README.md) · **Önceki:** [Session 05](session-05-kapagin-alti.md) ·
+**Yukarı:** [Oturumlar](README.md) · **Önceki:** [Session 05](session-05-kapagin-alti.md) · **Sonraki:** [Session 07](session-07-moonwell-trail.md) ·
 **Yay:** [Charaxis Yolu](../arcs/charaxis-yolu.md) ·
 **Kim:** [Beşinci Saat](../../../05-characters/npcs/minor/the-fifth-hour/README.md) ([Maşa](../../../05-characters/npcs/minor/the-fifth-hour/masa.md) · [bıçakçılar](../../../05-characters/npcs/minor/the-fifth-hour/fifth-hour-knife.md)) · [Saelith](../../../05-characters/npcs/minor/the-first-communion/saelith.md) ·
 **Şehir:** [Stillreach](../../../04-charaxis/regions/stillreach/README.md) ([mekânlar](../../../04-charaxis/regions/stillreach/places.md) · [kadro](../../../04-charaxis/regions/stillreach/people.md) · [görevler](../../../04-charaxis/regions/stillreach/quests.md))
 
-> 🎲 **Kısa DM notları.** `⬜` = senin slotun. Hanın kapısında başlar.
+## Oynandı
+
+1. Ekip [Kumpanya Hanı](../../../04-charaxis/regions/stillreach/places.md#kumpanya-hanı)'nın önündeydi. İçeri giren [Tek Kulak](../../../05-characters/npcs/minor/tek-kulak.md), **Perception Nat 20** ile Maşa, Maya ve Kürek'i tanıdı. Hemen saldırdı. Kavga sokağa taştı.
+2. Dışarıda [Gwyndor](../../../05-characters/player-characters/new-campaign/gwyndor/README.md), kurt biçimindeki Saelith'e vurdu. Saelith biçimini bozup undead Gwyndor'a *“Neden bana saldırıyorsun? Biz aynı taraftayız, dostum.”* dedi. Ekip Tek Kulak'ı zapt etti ve kavga bitti.
+3. Tek Kulak daha sonra [Vasili](../../../05-characters/player-characters/new-campaign/vasili-von-holtz/README.md)'yi tenha bir yerde sıkıştırdı, gözünde kalıcı bir yara bıraktı ve onu bayılttı. Artık adının **Kanlı Tankut** olduğunu söyledi. Vasili'nin kendisini aşağıladığı gerekçesiyle onu öldürmek istediğini açıkladı.
+4. Gürültüye çıkan ekip ikisini çatıda buldu. Vasili'yi korumak için zor bir karar alıp Tankut'u menzilli silah ve büyülerle yere indirdi. Tankut çatıdan düştü ve yere çarpmadan hemen önce ortadan kayboldu.
+
+> **[DM ONLY]** Tek Kulak, son düşüşünden beri kendinde değildi. Eski barbar benliği **Kanlı Tankut**, Tek Kulak kimliğini bastırmıştı ve handaki saldırıyı o başlattı. Tankut düşüşten önce Vasili'nin cebinden [Gallows Needle](../../../08-rules/homebrew/items/gallows-needle.md)'ı alıp Tek Kulak'ın bedeni bir daha ele geçirmesini önlemek için kendine lanet yaptı. Lanet ters tepti ve iki benlik birbirinden ayrıldı. Yere çarpmak üzereyken [Unwoven](../../../02-lore/magic/the-unwoven.md) fısıldadı ve ikisine de *“Buradan kurtulmak için neyi feda etmek istersin?”* diye sordu. Tankut **Tek Kulak benliğini feda etti**, Unwoven'la anlaşma yaptı ve kayboldu.
+
+**Bitiş.** Ekip hâlâ hanın önünde, moraller bozuk. Vasili'nin son bilinen hâli baygın. İğneyi son kullanan Tankut'tu. Maşa, Maya, Kürek ve Saelith'in kavga sonrası durumu açık.
+
+## Eski hazırlık
+
+> 🎲 **[DM ONLY]** Aşağıdaki taslak masadan önce yazıldı. Gerçekleşen sahneler [Oynandı](#oynandı) bölümünde, sıradaki şehir sahneleri [Session 07](session-07-moonwell-trail.md)'de.
 > **Bu session'ın işi üç şey:** Tek Kulak'ın hesabı · Communion'ın Charaxis'teki eli · şehrin geri kalanı ([S05](session-05-kapagin-alti.md)'ten devreden).
 > ⚠️ **Varsayım:** *"Bar"* = [Kumpanya Hanı](../../../04-charaxis/regions/stillreach/places.md#kumpanya-hanı). Başka bir yerse sahne aynen taşınır; yalnız [§6](#6-urzhanın-hesabı) düşer.
 
@@ -301,7 +314,7 @@ updated: 2026-11-12
 
 ## 7. Şehir — *S05'ten devreden*
 
-S05'te oynanmayan her şey **aynen duruyor;** bu dosyada tekrar yazılmadı:
+S05'ten devreden sahneler için [Session 07](session-07-moonwell-trail.md) açılışına bak. Aşağıdaki tablo eski S06 hazırlığının parçası:
 
 | Ne | Nerede | Not |
 |---|---|---|
@@ -361,7 +374,7 @@ Tam tablo → [katedral §söylentiler](../../../04-charaxis/regions/moonwell-ca
 | 6 | ⭐ **Görev:** Calith'in evinden **asma kökünü** çalıp getirmek → [Kök](../quests/quest-the-root.md) |
 
 > ⚠️ Parti Calith ile tanışmadı. Görev onları eve ilk kez **hırsız olarak** götürür.
-> ⚠️ Marr'ın statblock'u yok ⬜; sahne sosyal.
+> Katedral sahnesinde dövüş başlarsa [Dokuz'un statblock'u ve katedral güçleri](../../../04-charaxis/regions/moonwell-cathedral/02-combat-reference.md) hazır.
 
 ## 9. Denge — *XP (DMG 2024)*
 

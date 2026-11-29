@@ -6,7 +6,7 @@ faction: The First Communion
 canon: homebrew
 status: usable
 tags: [npc, roster, first-communion, four-answers, new-campaign]
-updated: 2026-11-12
+updated: 2026-11-29
 ---
 
 # The First Communion — Kadro
@@ -24,7 +24,7 @@ Beşi de **farklı bir iş** yapıyor: ikisi gözcü/casus, ikisi dövüşçü, 
 
 | Kim | Tür | Halka | Rol | CR |
 |---|---|---|---|---|
-| **Ysolde Marr** | Elf, 341 | Ağız | Lider | ⬜ statblock bekliyor |
+| [Ysolde Marr](../../major/ysolde-marr/README.md) | Elf, 341 | Ağız | Lider | [9](../../major/ysolde-marr/statblock.md#ysolde-marr) |
 | [Nerath](nerath.md) | Elf, 214 | Bağlayanlar | **Dövüşçü.** Planar overlay; izinsiz Grafting | 8 |
 | [Thava Vessek](thava-vessek.md) | Dragonborn, 58 | Bağlayanlar *(baş)* | **Ritüelist.** Grafting'i **o icat etti** | 7 |
 | [Mirel Ashvane](mirel-ashvane.md) | Tiefling, 44 | *(halkasız)* | **Kurtarıcı.** Moon druid; grafted bölgelerden insan çıkarıyor | 7 |

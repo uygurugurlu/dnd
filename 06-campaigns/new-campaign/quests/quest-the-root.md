@@ -8,25 +8,25 @@ status: available
 level_range: 5-6
 canon: homebrew
 tags: [quest, main-quest, first-communion, calith-auveran, moonwell-cathedral, black-still, new-campaign]
-updated: 2026-11-12
+updated: 2026-11-29
 ---
 
 # Kök
 
 > *Communion, kuzeydeki evden bir saksı istiyor. Evde kim oturduğunu bilmiyor.*
 
-**Yukarı:** [Görevler](README.md) · **Veren:** [Ay Kuyusu](../../../04-charaxis/regions/moonwell-cathedral/01-dungeon.md#y2--ay-kuyusu) · 🔒 [Gerçeği](../../../04-charaxis/regions/moonwell-cathedral/05-secrets-dm-only.md#kök-görevinin-gerçeği)
+**Yukarı:** [Görevler](README.md) · **Veren:** [Ay Kuyusu](../../../04-charaxis/regions/moonwell-cathedral/01-dungeon.md#y2--ay-kuyusu) · 🔒 [Toplantı ve teklif](../sessions/moonwell-cathedral-dm-notes.md#5-teklif--calithin-evindeki-kök) · 🔒 [Gerçeği](../../../04-charaxis/regions/moonwell-cathedral/05-secrets-dm-only.md#kök-görevinin-gerçeği)
 
 ## Kanca
 
-- [Ay Kuyusu Katedrali](../../../04-charaxis/regions/moonwell-cathedral/README.md)'nin dibinde [Ysolde Marr](../factions-in-play/the-four-answers/the-first-communion.md#ysolde-marr) ile konuşma.
+- [Cyclus Kuyusu Katedrali](../../../04-charaxis/regions/moonwell-cathedral/README.md)'nin dibinde, bir sonraki Grafting toplantısında [Ysolde Marr](../factions-in-play/the-four-answers/the-first-communion.md#ysolde-marr) ile konuşma.
 - Marr partiyi **rüyasından** tanıyor; evi bulabilecek tek kişilerin onlar olduğunu düşünüyor.
 
 ## Görünen Görev
 
-- **Ne:** [Geç Kalan'ın Evi](../../../04-charaxis/regions/latecomers-house.md)'ndeki saksıyı, içindeki **asma köküyle** birlikte kuyuya getirmek.
-- **Neden** *(Marr'a göre)*: Kök bir düğüm; Ses'i tutan şarkıyı o ayakta tutuyor.
-- **Karşılık:** Kuyudan **vahaya kapı** · her birine kuyuda **bir bakış** · 300 gp.
+- **Ne.** [Geç Kalan'ın Evi](../../../04-charaxis/regions/latecomers-house.md)'nden **Calithra'nın ilk bağından kalma asma kökünü**, Ager toprağı ve saksısıyla birlikte çalıp kuyuya getirmek.
+- **Neden.** Marr, kökün İlk Ses'i tutan şarkının düğümü olduğuna inanıyor. Kökü suya bırakarak Vaha'ya bir geçiş açmayı ve bir sonraki Grafting'i orada hazırlamayı planlıyor.
+- **Karşılık.** Teslimde kuyudan **Vaha kıyısına geçiş**, her karaktere kuyuda **bir bakış** ve toplam **300 gp**. Parti geçiş sırasını konuşursa Dokuz aynı anda geçmeyi kabul eder.
 
 ## Gerçek Durum
 
@@ -39,7 +39,7 @@ updated: 2026-11-12
 | 1 | Katedrale var, kuyuya in | ⬜ | [Dungeon](../../../04-charaxis/regions/moonwell-cathedral/01-dungeon.md) |
 | 2 | Marr'ı dinle; kabul et ya da etme | ⬜ | Reddedilirse Thessa izler |
 | 3 | Evi bul | ⬜ | Yalnız [Fig](../../../05-characters/npcs/minor/fig.md) ile. Katedralden ~3 gün yaya ⬜ ya da Fig'in kapısı |
-| 4 | Evde: çal, söyle ya da vazgeç | ⬜ | Calith ile **ilk** karşılaşma |
+| 4 | Evde: çal, söyle ya da vazgeç | ⬜ | Calith ile ilk kez tanışabilirler |
 | 5 | Kuyuya dön *(ya da dönme)* | ⬜ | Rün sayacı ⚠️ |
 
 ## İlgili Kişiler
@@ -66,5 +66,5 @@ updated: 2026-11-12
 
 ## Sonuçlar
 
-- Teslim: [Saat 2](../06-clocks.md#-2-vahadaki-şey-yaklaşıyor) hızlanır; Communion vahaya **partiden önce** varır.
+- Teslimde [Saat 2](../06-clocks.md#-2-vahadaki-şey-yaklaşıyor) hızlanır. Geçiş sırasını konuşmadılarsa Communion Vaha'ya partiden önce varır.
 - Calith'e söylenir: parti ilk kez dört cevaptan birine **hayır** demiş olur.

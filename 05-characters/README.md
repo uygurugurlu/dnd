@@ -3,7 +3,7 @@ type: meta
 title: Karakterler
 canon: homebrew
 status: usable
-updated: 2026-09-13
+updated: 2026-11-29
 ---
 
 # 05 — Karakterler
@@ -13,7 +13,7 @@ görünebilir; kampanya notları onlara referans verir, kopyalamaz.
 
 | Klasör | Ne |
 |---|---|
-| **npcs/major/** | Önemli NPC'ler — her biri kendi klasörü, çok dosyalı |
+| [**npcs/major/**](npcs/major/README.md) | Önemli NPC'ler — her biri kendi klasörü, çok dosyalı |
 | **npcs/minor/** | Tek dosyalık NPC'ler |
 | **player-characters/** | Oyuncu karakterleri |
 | **creatures-unique/** | Adı olan tekil yaratıklar (bir ejderha, bir lich) |

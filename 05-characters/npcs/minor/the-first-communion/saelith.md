@@ -16,7 +16,7 @@ tags: [npc, first-communion, elf, druid, silvaerun, stillreach, charaxis, r-2, d
 sources:
   - "SRD 5.2 (CC-BY-4.0) — stat block formatı s. 251–254; Druid spell list (Druidcraft, Speak with Animals, Fog Cloud, Hold Person, Pass without Trace); Hide Armor; Dire Wolf: https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.pdf"
   - "https://forgottenrealms.fandom.com/wiki/Ethereal_plane"
-updated: 2026-11-12
+updated: 2026-11-29
 ---
 
 # Saelith Thirne — *Çukur'un elfi*
@@ -75,6 +75,7 @@ saklamıyor.
 | **1495 DR**, yaz | Un çuvalında bir mektup geldi: yazı [Ilrien](ilrien.md)'indi. Marr yaşıyordu, adı artık **Nine**'dı ve bir cemaati vardı |
 | **1495 DR**, güz | Depo'da bir ölü **uyandı** ([Saatçiler](../../../../04-charaxis/factions.md#saatçiler--the-hourwrights) aldı; üçüncü vakaydı). Saelith bunu mektuba yazdı. Cevap [Nerath](nerath.md)'tan geldi: *"Bir sonrakini bize gönder."* |
 | **~25 Uktar 1495** | Maeral'ın nişine giderken üçüncü sıranın dibinden **tırnak sesi** duydu: [Oren Ask](../../../../04-charaxis/regions/stillreach/quests.md#1-dördüncü-vaka). Bekçiden başka bilen tek kişi o |
+| **~27–28 Uktar 1495** | Kumpanya Hanı'nın dışında kurt biçimindeyken [Gwyndor](../../../player-characters/new-campaign/gwyndor/README.md) ona vurdu. Biçimini bozup Gwyndor'a aynı tarafta olduklarını söyledi. [Session 06](../../../../06-campaigns/new-campaign/sessions/session-06-besinci-saat.md#oynandı). |
 
 ### Tanrıların sessizliğine cevabı
 

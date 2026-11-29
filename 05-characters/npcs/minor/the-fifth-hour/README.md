@@ -6,7 +6,7 @@ faction: Dördüncü Saat (kâğıt üstünde) · The First Communion (kiralık)
 canon: homebrew
 status: usable
 tags: [npc, roster, thieves-guild, dorduncu-saat, besinci-saat, first-communion, calithra, stillreach, moondust, tek-kulak, new-campaign]
-updated: 2026-11-12
+updated: 2026-11-29
 ---
 
 # Beşinci Saat — *Dördüncü Saat'in hain toz kolu*
@@ -27,6 +27,8 @@ Loncanın **toz kolu:** boğazı geçer, [Softsoil](../../../../03-ager/continen
 [moondust](../../../../04-charaxis/README.md#️-moondust--gri-nefes) alır, un çuvalında geri taşır.
 1495 yazından beri aynı çuvallarda [The First Communion](../../../../06-campaigns/new-campaign/factions-in-play/the-four-answers/the-first-communion.md)'ın
 mektupları da gidip geliyor.
+
+[Session 06](../../../../06-campaigns/new-campaign/sessions/session-06-besinci-saat.md#oynandı)'da Tek Kulak handa Maşa, Maya ve Kürek'i tanıyıp saldırdı. Kavga sokağa taştı. Üçünün kavga sonrası durumu açık.
 
 > ⚠️ **Kanon notu:** Loncanın moondust'ı un çuvalında taşıdığı
 > [Tek Kulak dosyasındaki](../tek-kulak.md#dördüncü-saat--calithranın-hırsız-loncası) bir **DM önerisiydi** ⬜.

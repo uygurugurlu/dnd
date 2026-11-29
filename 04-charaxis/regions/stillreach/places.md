@@ -5,7 +5,7 @@ continent: Charaxis
 canon: homebrew
 status: usable
 tags: [charaxis, stillreach, places, mining, orc, depo]
-updated: 2026-11-12
+updated: 2026-11-29
 ---
 
 # Stillreach — Mekânlar
@@ -116,6 +116,8 @@ Gharuk Kumpanyası [Soğuk İmtiyaz'ın düşmanı](../../factions.md#kim-kimden
 - **Satar:** her şey — bir soruyla birlikte. Urzha gp almaz, **bilgi** alır.
 - **İçerisi:** ateş yok; her masada, her nişte yumruk kadar bir **pres buzu taşı** mavi yanar. Ortada ışık vermeyen bir demir soba. Üst katta salona bakan bir galeri; arkada dar sokağa açılan ikinci kapı.
 - **Kural:** *Kılıç kında kalır, hançer çatal sayılır. İlk kanı döken masanın borcunu öder.*
+
+**Son olay.** Tek Kulak'ın başlattığı kavga sokağa taştı. Tek Kulak daha sonra çatıda yere indirildi ve düşerken kayboldu. Ekip hanın önünde kaldı. [Session 06](../../../06-campaigns/new-campaign/sessions/session-06-besinci-saat.md#oynandı).
 
 > **[HOOK]** Kapının pervazında, diz hizasında, tebeşirle bir **fırın küreği** çizili. Calithra'lı bir hırsız bu işareti tanır. Kimin çizdiği → 🔒 [Beşinci Saat](../../../05-characters/npcs/minor/the-fifth-hour/README.md) · [Session 06](../../../06-campaigns/new-campaign/sessions/session-06-besinci-saat.md).
 

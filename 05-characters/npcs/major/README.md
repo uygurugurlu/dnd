@@ -3,7 +3,7 @@ type: meta
 title: Major NPC'ler
 canon: mixed
 status: usable
-updated: 2026-08-10
+updated: 2026-11-29
 ---
 
 # Major NPC'ler
@@ -15,6 +15,7 @@ updated: 2026-08-10
 | **[Marcus Hale](marcus-hale/README.md)** | Lvl 8 Paladin (Vengeance), Ilmater | Karsovia | ✅ statblock + lore |
 | **[Calith Auveran](calith-auveran/README.md)** 🔒 | *Geç Kalan.* Calithra'nın kurucusu; yarı tanrıya yakın bard, CR 24 | Black Still, Charaxis | ✅ statblock + lore + sırlar |
 | **[Halden Rooke](halden-rooke/README.md)** | *"the Hand"* — [Level Hand](../../../06-campaigns/new-campaign/factions-in-play/the-four-answers/the-level-hand.md) lideri; gizli Unwoven sorcerer, CR 10 | Cold Ward, Sparkhold | ✅ statblock + lore |
+| **[Ysolde Marr](ysolde-marr/README.md)** | *Dokuz* · First Communion lideri, eski Corellon rahibesi | Cyclus Kuyusu Katedrali, Charaxis | [CR 9 statblock](ysolde-marr/statblock.md#ysolde-marr) |
 
 ## Aralarındaki Bağ
 

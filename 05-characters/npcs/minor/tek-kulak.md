@@ -1,14 +1,14 @@
 ---
 type: character
 name: Tek Kulak
-titles: ["Tek Kulak" (lakap — gerçek adı Calithra'da sorulmadı)]
+titles: ["Tek Kulak"]
 species: ⬜ (oyuncu belirler)
 class: Rogue (eski Barbarian) — konuk PC; DM yedeği CR 1
 alignment: chaotic neutral (öneri)
 age: ⬜
-location: Calithra — Aşağıdaki Ciddi Yer; Session 02'den beri partiyle Kırıkbağ Grafting'inin içinde
+location: Bilinmiyor — son görüldüğü yer Kumpanya Hanı, Stillreach
 affiliation: Dördüncü Saat (Calithra'nın hırsız loncası) — ihanete uğradı
-status: alive
+status: missing
 cr: 1
 player: Ozan (konuk)
 canon: homebrew
@@ -17,7 +17,7 @@ tags: [npc, guest-pc, rogue, barbarian, thieves-guild, dorduncu-saat, calithra, 
 sources:
   - "SRD 5.2 (CC-BY-4.0) — stat block formatı s. 251–254; Rogue (Sneak Attack, Cunning Action, Thieves' Cant), Barbarian (Rage); XP/PB by CR s. 253: https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.pdf"
   - "Monster Manual 2025 — Spy (Esme 'Kül' için resmî statblock)"
-updated: 2026-11-12
+updated: 2026-11-29
 ---
 
 # Tek Kulak
@@ -39,9 +39,9 @@ updated: 2026-11-12
 
 | | |
 |---|---|
-| **Ad** | **Tek Kulak.** Gerçek adı ⬜ — Calithra'da kimse sormadı, o da söylemedi |
+| **Ad** | **Tek Kulak.** Stillreach'te kendini **Kanlı Tankut** olarak tanıttı. |
 | **Tür / rol** | ⬜ tür · **Rogue** *(eskiden Barbarian)* · DM yedeği **CR 1** |
-| **Nerede bulunur** | 🔗 [Calithra](../../../03-ager/continents/ravonia/regions/calithra/README.md) — [Aşağıdaki Ciddi Yer](../../../03-ager/continents/ravonia/regions/calithra/places.md#aşağıdaki-ciddi-yer--the-serious-place-below) ve sabah 4'te [Son Mektup Fırını](../../../03-ager/continents/ravonia/regions/calithra/places.md#son-mektup-fırını) |
+| **Son görüldüğü yer** | [Kumpanya Hanı](../../../04-charaxis/regions/stillreach/places.md#kumpanya-hanı), Stillreach. Çatıdan düşerken kayboldu. [Session 06](../../../06-campaigns/new-campaign/sessions/session-06-besinci-saat.md#oynandı). |
 | **Kime bağlı** | [Dördüncü Saat](#dördüncü-saat--calithranın-hırsız-loncası) — **ihanete uğradı**, artık bağlı sayılmaz |
 | **Partiyle** | [Kırıkbağ](../../../06-campaigns/new-campaign/factions-in-play/the-four-answers/field-ops/calithra-standoff.md#1-i̇kinci-dikiş)'ın içinde, Grafting'in Z1 bölgesinde tanıştı. **[Roger](../../player-characters/new-campaign/roful-roger/README.md)'ı tanıyor** |
 
