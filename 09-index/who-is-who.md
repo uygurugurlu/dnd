@@ -172,9 +172,9 @@ Unwoven'ın seçtiği dört lider →
 | [Thava Vessek](../05-characters/npcs/minor/the-first-communion/thava-vessek.md) | Dragonborn | Bağlayanlar'ın başı; **Grafting'i o icat etti** | 7 |
 | [Mirel Ashvane](../05-characters/npcs/minor/the-first-communion/mirel-ashvane.md) | Tiefling | Circle of the Moon; grafted bölgelerin çeperi | 7 |
 | [Ilrien](../05-characters/npcs/minor/the-first-communion/ilrien.md) | Elf | İkizlerden sessiz olanı; Geçenler'in başı — **casus** | 5 |
-| [Corvane Sull](../05-characters/npcs/minor/the-first-communion/corvane-sull.md) | Tiefling | Dinleyici; ince yerleri bulan gözcü | 4 |
+| [Corvane Sull](../05-characters/npcs/minor/the-first-communion/corvane-sull.md) | Tiefling | Dinleyici; ince yerleri bulan gözcü. ☠️ **Öldü** (S07) | 4 |
 | [Saelith Thirne](../05-characters/npcs/minor/the-first-communion/saelith.md) | Elf | Dinleyici — cemaatin **Charaxis yakasındaki** tek kulağı; druid. Stillreach, Ay Çukuru | 4 |
-| **Thessa** · **Daeris** ([Ay Kuyusu](../04-charaxis/regions/moonwell-cathedral/01-dungeon.md)) | Elf | Marr'ın yanındaki cemaat: çan kulesindeki Geçen gözcü *(MM 2025 Spy)* · kuyudaki Dinleyici *(MM 2025 Druid)* | 1 · 2 |
+| **Thessa** · **Daeris** ([Ay Kuyusu](../04-charaxis/regions/moonwell-cathedral/01-dungeon.md)) | Elf | Marr'ın yanındaki cemaat: çan kulesindeki Geçen gözcü *(MM 2025 Spy)*, ☠️ Thessa **öldü** (S07) · kuyudaki Dinleyici *(MM 2025 Druid)* | 1 · 2 |
 
 **[The Unfettered Wind](../06-campaigns/new-campaign/factions-in-play/the-four-answers/the-unfettered-wind.md)** — anarşist hücreler; her biri farklı bir iş yapıyor
 
@@ -249,7 +249,7 @@ Dünya: [04-charaxis/](../04-charaxis/README.md) · Hat: [regions/](../04-charax
 | **[Sorka Üçdiş](../05-characters/npcs/minor/sorka-ucdis.md)** | Ork, 33 | Kırık Boynuz sürgünü; Kurt Ahırı. ⚠️ Son vaha seferinden dönen tek kişi | **4** | [→](../05-characters/npcs/minor/sorka-ucdis.md) |
 | **Halla Venn** · **Emmer Tolland** · **Ulgar Harfçi** · **Tolga Erden** · **Perrel Soan** · **Tuk** | — | Stillreach kadrosu *(MM 2025 statblock'ları)* | 0–6 | [→](../04-charaxis/regions/stillreach/people.md) |
 | **Dwig Hollowear** | Deep gnome, 96 | Usta [Dinleyici](../04-charaxis/regions/nen-kharal.md#dinleyiciler), Nen-Kharal | **4** | [→](../05-characters/npcs/minor/dwig-hollowear.md) |
-| **Çentik** | Lorwyn Changeling | [Büyük Ocak](../04-charaxis/regions/stillreach/places.md#büyük-ocak) madencisi ve olası yol arkadaşı | **1/2** | [→](../05-characters/npcs/minor/notch.md) |
+| **Çentik** · *Meczup* | Lorwyn Changeling | [Büyük Ocak](../04-charaxis/regions/stillreach/places.md#büyük-ocak) madencisi. S07'den beri Gwyndor'un yanında, **Meczup**: yalnız duyduğunu tekrarlar, kılık değiştirir | **1/2** | [→](../05-characters/npcs/minor/notch.md) |
 
 
 **Yaratık:** [the Tallyman / Sayman](../02-lore/bestiary/the-tallyman.md) — CR 6,

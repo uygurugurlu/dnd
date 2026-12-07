@@ -9,14 +9,29 @@ in_world_elapsed: ⬜
 level_at_start: 4
 level_at_end: ⬜
 players_present: []
-status: prep
+status: played
 tags: [session, dm-only, stillreach, moonwell-cathedral, rumors, main-quest]
-updated: 2026-11-29
+updated: 2026-12-07
 ---
 
 # Session 07 — Ay Kuyusu'nun İzinde
 
 > **[DM ONLY]** · [Oturumlar](README.md) · [Önceki oturum](session-06-besinci-saat.md#oynandı) · [Ay Kuyusu Katedrali](../../../04-charaxis/regions/moonwell-cathedral/README.md)
+
+## Oynandı
+
+1. **Fare işi.** [Tuk](../../../04-charaxis/regions/stillreach/people.md#tuk)'un [Çuvalların Altında](../../../04-charaxis/regions/stillreach/session-07-encounters.md#çuvalların-altında) işini yalnız [Grimgor](../../../05-characters/player-characters/new-campaign/grimgor/README.md) ve [Roger](../../../05-characters/player-characters/new-campaign/roful-roger/README.md) aldı. Bodrumu temizlediler, **7 gp** kazandılar.
+2. **Gwyndor yalnız yola çıkıyor.** [Saelith](../../../05-characters/npcs/minor/the-first-communion/saelith.md) ona katedrale yalnız gelmesini söylemişti. [Gwyndor](../../../05-characters/player-characters/new-campaign/gwyndor/README.md) ekibi arkada bıraktı. [Kurt Ahırı](../../../04-charaxis/regions/stillreach/places.md#kurt-ahırı)'nın arkasındaki depodan bir kurt satın aldı.
+3. **Meczup.** Çıkarken orklardan kaçan Lorwynli changeling [Çentik](../../../05-characters/npcs/minor/notch.md)'i gördü. Önce orklara teslim etmeyi düşündü, sonra vazgeçip onu görünmez yaptı ve kaçırdı. Adını **Meczup** koydu. Meczup söyleneni anlıyor ama yalnız duyduğu cümleleri tekrarlıyor. İstediği kişinin kılığına girebiliyor.
+4. **Ekip yetişiyor.** Gwyndor'un gittiğini fark eden ekip yetişti. Herkes bir kurt alıp katedrale doğru yola çıktı.
+5. **Yolda pusu.** Uzaktan [Corvane Sull](../../../05-characters/npcs/minor/the-first-communion/corvane-sull.md) ile **Thessa**'yı gördüler. Grimgor *Augury* yaptı, cevap **kötüye alamet** çıktı. Gizlice saldırdılar. **Corvane ve Thessa öldü.**
+6. **Maske.** Meczup'a Corvane kılığına girmesini söylediler. Katedrale hiçbir şey olmamış gibi girdiler. İçeride Corvane'ı aramaya yeni başlamışlardı.
+7. **Gwyndor aşağıda.** Önden giren Gwyndor beklendiğine herkesi ikna etti. En alta inip [Dokuz](../../../05-characters/npcs/major/ysolde-marr/README.md)'un toplantısına katıldı. Saelith de odadaydı ve Gwyndor'dan söz etti. Dokuz, güvenini kanıtlaması için ondan [Kök](../quests/quest-the-root.md)'ü çalmasını istedi. **Gwyndor kabul etti.** Communion'la arası iyi görünüyor.
+8. **Bitiş.** Dışarıda Corvane kılığındaki Meczup'ta bir tuhaflık fark edildi. Changeling olduğunu anlamadılar ama bir sorun sezip onu aşağıya, Dokuz'un yanına getiriyorlar. Gwyndor hâlâ odada. Ekibin kalanı silahlarını bırakıp katedrale girdi. **Girişteler, henüz aşağı inmediler.**
+
+> **[DM ONLY]** Açılış → [Session 08 §1](session-08-kisas.md#1-açılış--kuyu-başı). Corvane ile Thessa'nın cesetleri Don-88 hacı yolunun yakınında ⬜ (gizlendi mi?). Corvane'ın çanı ve defteri kimde ⬜.
+
+## Hazırlık (oynanmadan önce yazıldı)
 
 ## 1. Hanın önü · 5–10 dk
 

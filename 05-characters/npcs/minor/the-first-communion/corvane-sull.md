@@ -8,7 +8,7 @@ alignment: neutral
 age: 31
 location: gezici — mezarlıklar, savaş alanları
 affiliation: The First Communion — Dinleyiciler
-status: alive
+status: dead
 cr: 4
 canon: homebrew
 doc_status: usable
@@ -16,10 +16,12 @@ tags: [npc, first-communion, tiefling, shadowfell, scout, ravonia, new-campaign,
 sources:
   - "SRD 5.2 (CC-BY-4.0) — stat block formatı s. 251–254; Tiefling: Fire Resistance, Darkvision"
   - "https://forgottenrealms.fandom.com/wiki/Shadowfell"
-updated: 2026-08-29
+updated: 2026-12-07
 ---
 
 # Corvane Sull — Dinleyici
+
+> ☠️ **Öldü, ~29 Uktar 1495.** Don-88 yolunda Thessa ile birlikte partinin pususunda öldürüldü. [Meczup](../notch.md) onun kılığında katedrale girdi. → [Session 07](../../../../06-campaigns/new-campaign/sessions/session-07-moonwell-trail.md#oynandı) · [Session 08](../../../../06-campaigns/new-campaign/sessions/session-08-kisas.md)
 
 > *Bir savaş alanında kaç kişinin öldüğünü sayabiliyor. Sorun şu ki
 > **onlar da onu sayıyor** ve o bunu hâlâ bir armağan sanıyor.*

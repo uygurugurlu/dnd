@@ -1,7 +1,7 @@
 ---
 type: character
 name: Çentik
-aliases: [Madenci]
+aliases: [Madenci, Meczup]
 species: Lorwyn Changeling
 class: Mine scout — CR 1/2
 alignment: neutral good
@@ -14,7 +14,7 @@ doc_status: usable
 tags: [npc, companion, shapeshifter, lorwyn, stillreach, new-campaign, statblock]
 sources:
   - https://magic.wizards.com/en/news/magic-story/planeswalkers-guide-to-lorwyn-eclipsed
-updated: 2026-11-29
+updated: 2026-12-07
 ---
 
 # Çentik — Lorwynli madenci
@@ -44,6 +44,15 @@ updated: 2026-11-29
 | [Gwyndor](../../player-characters/new-campaign/gwyndor/README.md) | Ona biçimini gösterip kendi hikâyesini dinlemesini isteyebilir. Gwyndor'ın avıyla bağlantısı şu anda açık. |
 
 > **[DM ONLY]** Bu karakter, Lorwyn biçim değiştiricilerinden uyarlanan bir kampanya NPC'si. Lorwyn'den Charaxis'e nasıl geldiği ve [ortak akıl](../../player-characters/new-campaign/gwyndor/04-dm-notes.md#shapeshifterlar) ile bağının ne olduğu açık kalır. İkisi de işe almanın şartı veya otomatik ödülü değildir.
+
+## Masada — Meczup *(Session 07'den beri)*
+
+- **Oynandığı hâliyle.** [Session 07](../../../06-campaigns/new-campaign/sessions/session-07-moonwell-trail.md#oynandı)'de orklardan kaçarken [Gwyndor](../../player-characters/new-campaign/gwyndor/README.md) onu görünmez yapıp kurtardı ve adını **Meczup** koydu. Masada kendi cümlesini kurmuyor: söyleneni anlıyor ama **yalnız duyduğu cümleleri tekrarlıyor.** İstediği kişinin kılığına girebiliyor.
+- **Tehlike.** Partinin konuştuklarını başka yerde, başka kulakların yanında tekrarlayabilir. Yankı tablosu → [Session 08 §1](../../../06-campaigns/new-campaign/sessions/session-08-kisas.md#meczupun-yankısı).
+- **Şu an.** [Corvane Sull](the-first-communion/corvane-sull.md) kılığında. Ay Kuyusu'nda şüphe üzerine Dokuz'un önüne getiriliyor.
+- **Peşindekiler.** Kaçtığı orklar ⬜ *(öneri: [Kırık Boynuz](../../../06-campaigns/new-campaign/factions-in-play/orc-factions.md#3-kırık-boynuz--barbarlar) sürgünleri; Kırık Bordür'de onu suçlayan Raider)*.
+
+> **[DM ONLY]** Yankı, [ortak akıl](../../player-characters/new-campaign/gwyndor/04-dm-notes.md#shapeshifterlar) ile bağının belirtisi olabilir ⬜: tekrarladığı cümlelerin bir kısmını **başka bir changeling'den** duymuş olması. Communion'dan [Nerath](the-first-communion/nerath.md) onu Grafting için ister.
 
 ## Statblock
 

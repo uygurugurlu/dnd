@@ -4,7 +4,7 @@ title: Oturumlar
 campaign: New Campaign
 canon: homebrew
 status: usable
-updated: 2026-11-29
+updated: 2026-12-07
 ---
 
 # Oturumlar
@@ -21,6 +21,7 @@ Oynanan oturumlar ve sıradaki hazırlık. Dosya adı `session-NN-<slug>.md`. He
 | [session-04-yedinci-kapi.md](session-04-yedinci-kapi.md) | **Yedinci Kapı** — Harper'lar Concord'a anlatıldı → **Concord Defteri** · Vesna öğrendi, hücreyi durdurdu, **vuruldu** · kapıdaki haydutlar · rünlere attune · L4. **Kapının önünde bitti** |
 | [session-05-kapagin-alti.md](session-05-kapagin-alti.md) | **Kapağın Altı** — Charaxis'e geçiş · **Fig takip edilmedi** (Grimgor konuştu: *"efendisi iyi biri"*) · donduran kuyuda **elementaller öldü** · Stillreach'e giriş. **Hanın kapısında bitti**; Calith, Sofra, küçük işler, Emanet Session 06'ya |
 | [session-06-besinci-saat.md](session-06-besinci-saat.md#oynandı) | **Beşinci Saat** — Han kavgası sokağa taştı. Tek Kulak kendini Kanlı Tankut olarak tanıttı, Vasili'yi yaraladı ve çatıdan düşerken kayboldu. Ekip hanın önünde kaldı. |
-| [session-07-moonwell-trail.md](session-07-moonwell-trail.md) | **Ay Kuyusu'nun İzinde** *(prep)* — Hanın önü, Stillreach söylentileri, küçük işler ve kuzeye çıkma kararı. Ardından [katedrale varış ve Dokuz'un toplantısı](moonwell-cathedral-dm-notes.md). |
+| [session-07-moonwell-trail.md](session-07-moonwell-trail.md#oynandı) | **Ay Kuyusu'nun İzinde** — Fare işi *(7 gp)*. Gwyndor yalnız yola çıktı, changeling'i kurtarıp **Meczup** dedi. Pusuda **Corvane ve Thessa öldü.** Meczup Corvane kılığında katedrale girdi. Gwyndor Dokuz'un toplantısında **Kök**'ü kabul etti. Meczup şüpheyle aşağı getirilirken bitti |
+| [session-08-kisas.md](session-08-kisas.md) | **Kısas** *(prep)* — Kuyu başında maske ve perde sayacı, perde düşerse Dokuz'un kısası, çıkış yolları, kuzeye üç kollu soğuk yol, Calith'in evinin önündeki Ninni Gölü'nde [Vethrisk](../../../02-lore/bestiary/vethrisk.md) *(Young White Dragon)*, Calith ile ilk tanışma |
 
 **Cyclus Kuyusu masada:** [Dövüş tablosu](../../../04-charaxis/regions/moonwell-cathedral/02-combat-reference.md) · [First Communion çizim promptları](first-communion-portrait-prompts.md)

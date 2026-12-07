@@ -1,7 +1,7 @@
 ---
 type: meta
 title: Değişiklik Kaydı
-updated: 2026-11-29
+updated: 2026-12-07
 ---
 
 # Değişiklik Kaydı
@@ -10,6 +10,8 @@ Evrende ne zaman ne değişti. Her önemli ekleme/karar buraya bir satır.
 Format: `- **YYYY-MM-DD** — açıklama. (etkilenen dosyalar)`
 
 ## 2026
+
+- **2026-12-07** — [Session 07](../06-campaigns/new-campaign/sessions/session-07-moonwell-trail.md#oynandı) oynandı: fare işi, Gwyndor'un yalnız yola çıkışı, changeling [Çentik](../05-characters/npcs/minor/notch.md)'in **Meczup** olması, pusuda [Corvane](../05-characters/npcs/minor/the-first-communion/corvane-sull.md) ve Thessa'nın ölümü, Gwyndor'un [Kök](../06-campaigns/new-campaign/quests/quest-the-root.md)'ü kabul etmesi. [Session 08 — Kısas](../06-campaigns/new-campaign/sessions/session-08-kisas.md) hazırlandı: kuyu başında perde sayacı ve yankı tablosu, Dokuz'un kısas bedelleri, çıkış yolları, kuzeye üç kollu yol, Ninni Gölü encounter'ı. Yeni yaratık: [Vethrisk](../02-lore/bestiary/vethrisk.md) (SRD Young White Dragon, **CR 6**, doğrulamalı), Calith'in evinin bekçisi. VTT: [TerrainTale · Ninni Gölü](https://terraintale.com/app/#scene=scene_533q3n5j0k36325v02) (`vtt/scenes/ninni-golu-s08.recipe.json`), modül *New Campaign — Session 08*. Session 08'e §0 DM ekranı eklendi. (session-07, session-08, vethrisk.md, notch.md, corvane-sull.md, latecomers-house.md, quest-the-root.md, 4× PC 03-development, 03-timeline, who-is-who, bestiary README, open-questions)
 
 - **2026-11-29** — [Session 07](../06-campaigns/new-campaign/sessions/session-07-moonwell-trail.md) için [Çentik](../05-characters/npcs/minor/notch.md) ve [Kendi Adına](../06-campaigns/new-campaign/quests/quest-in-their-own-name.md) yol arkadaşı görevi, Kurt Ahırı'nda [Kırık Bordür](../04-charaxis/regions/stillreach/session-07-encounters.md#kırık-bordür) ve Sofra'da [Çuvalların Altında](../04-charaxis/regions/stillreach/session-07-encounters.md#çuvalların-altında) hazırlandı.
 

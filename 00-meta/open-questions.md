@@ -581,6 +581,15 @@ Ana dosya: [`03-ager/planar-sites/portal-network.md`](../03-ager/planar-sites/po
 - [ ] Katedralden Geç Kalan'ın Evi'ne mesafe *(öneri: ~3 gün yaya ya da Fig'in kapısı)*
 - [ ] Kuyuya varınca **L5** verilsin mi?
 
+## Session 07–08 — Ay Kuyusu'nun İzinde *(oynandı)* · Kısas *(prep)*
+
+- [ ] **Corvane ve Thessa'nın cesetleri** gizlendi mi? Çan ve defter kimde? → [Session 07](../06-campaigns/new-campaign/sessions/session-07-moonwell-trail.md#oynandı)
+- [ ] **Meczup'u kovalayan orklar** kimdi? *(öneri: Kırık Boynuz)* · Rünü ya da soğuk koruması var mı? → [Çentik](../05-characters/npcs/minor/notch.md)
+- [ ] **Geç Kalan'ın Evi** sabit bir yerde mi, Fig'in götürdüğü yerde mi? S05'te Yedinci Kapı'nın kuzeyi, S08'de katedralin ~3 gün kuzeyi → [ev](../04-charaxis/regions/latecomers-house.md)
+- [ ] **Vethrisk'in yumurtası** Charaxis'e nasıl geldi? Ninni durursa *adult*'a mı döner? → [Vethrisk](../02-lore/bestiary/vethrisk.md)
+- [ ] **Thessa, Ilrien'in yeğeni** mi *(öneri)*? Kısasta Ilrien'in istediği bu
+- [ ] **Donmuş Kervan** hangi seferdi; defterdeki altmış yıllık tarih farkı ne? → [Session 08 §5](../06-campaigns/new-campaign/sessions/session-08-kisas.md#üç-kol)
+
 ## Session 06 — Beşinci Saat *(oynandı)*
 
 - [ ] **Hanın ardından** Maşa, Maya, Kürek ve Saelith nereye gitti? Çatıdaki fısıltıyı Tankut dışında duyan oldu mu?
