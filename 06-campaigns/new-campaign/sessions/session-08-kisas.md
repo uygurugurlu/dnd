@@ -120,6 +120,72 @@ Sıra katı değil. Her bölümün sonunda nereye açıldığı yazılı; masa n
 **Yer:** [Y2 — Ay Kuyusu](../../../04-charaxis/regions/moonwell-cathedral/01-dungeon.md#y2--ay-kuyusu). Toplantı bitmek üzere, harita taş masada. Gwyndor görevi kabul etmiş, Dokuz ona dönük.
 **Ton:** Sessiz, ağır. Kuyunun mavi-yeşil ışığı nabız gibi. Sesler Black Still kuralıyla bir adım uzaktan geliyor; burada kimse yüksek sesle konuşmuyor.
 
+### Dokuz'un konuşması — *toplantının sonu*
+
+> **Masada nasıl oynanır.** Oturumu bununla aç. Dokuz kuyunun uzak kenarında, yerinden hiç kıpırdamadan konuşur. Ses alçak ve tane tane. Parantezli yerlerde gerçekten sus, masa sessizliği duysun. Bağırma; en ağır cümleleri en alçak sesle söyle.
+> **Oyuncular ne öğrenir:** kim olduğu (üç yüz yıl Corellon'un rahibesi), neye inandığı (tanrılar susmadı, aramızdaki duvarı biz ördük), ne istediği (Vaha'daki İlk Ses'e ulaşmak, duvarı yıkmak), bedele nasıl baktığı (ödenir, ama kimin canına kıyıldığını unutmaz). Son cümleleri kısasın habercisi.
+
+*(Dokuz sağlam elini kaldırır. Haritanın üstündeki eller çekilir. Kuyunun ışığı bir an söner gibi olur.)*
+
+**DOKUZ** — Üç yüz kırk bir yaşındayım. Bunun üç yüz yılını bir tanrıyla konuşarak geçirdim.
+Övünmek için söylemiyorum. Konuşmanın ne demek olduğunu bilen biri olarak söylüyorum.
+
+Silvaerûn'da her sabah aynı taşın üstünde diz çöktüm. Tanrılar sustuğu sabah da çöktüm. Ertesi sabah da. Üç yüz sabah üst üste.
+Şehir bana *sabırlı* dedi. Sabırlı değildim. Kulak kesilmiştim.
+Ve bir sabah anladım. Sorun cevabın gelmemesi değildi. Duam hiç gitmiyordu. Bir yere çarpıp bana dönüyordu. Kendi sesimi geri duyuyordum.
+
+*(Susar.)*
+
+Sonra kapı kaydı. Dokuz gün… hiçbir yerde kaldım. Ne Ager'de, ne burada. Dikişin tam ortasında.
+Orada her şeyi bir arada gördüm. Ölüleri, perileri, gölgeleri, ateşi, suyu. Hepsi iç içe. Aralarındaki duvarlar kâğıt inceliğinde.
+Ve o duvarları kimin ördüğünü gördüm.
+
+Biz ördük.
+
+Korktuğumuz için ördük. Ölülerimiz başımızda beklemesin diye. Periler çocuklarımızı kaçırmasın diye. Gölge evimize girmesin diye. Taşı taşın üstüne koyduk, duayı duanın üstüne. Duvar öyle yükseldi ki tanrılarımız da öbür tarafta kaldı.
+
+Corellon susmadı. Corellon duvarın öbür yanında. Bizi bekliyor.
+
+Silvaerûn beni kapı dışarı etti. Küfrediyormuşum. Belki haklılar. Onların inandığına artık inanmıyorum. Ben gördüğüme inanıyorum.
+
+*(Çürük koluna bakmaz. Odadaki herkes bakar.)*
+
+Bu kolu merak ediyorsunuz. Sormuyorsunuz ama merak ediyorsunuz.
+Bir bedel ödendi. Yine ödenecek. Size bu yolun ucuz olduğunu söyleyen olmadı. Ben hiç söylemedim.
+
+Kırıkbağ'da bizden insanlar kaldı. Hâlâ içerideler. Hepsinin adını biliyorum. Tek tek.
+*(Mirel'e döner.)* Onları unutmadım, Mirel. Unuttuğum gün bu iş biter.
+
+Şimdi kuzeye bakın.
+Vahada biri bizi bekliyor. Kimi fırtına diyor ona, kimi kar, kimi gölge. Ben İlk Ses diyorum. Tanrılardan önce oradaydı. Duvarın ilk taşı onun üstüne konuldu.
+Kuzeyde sıcak bir evde, bir saksının içinde bir şarkı onu tutuyor. O düğüm çözülecek.
+Kök buraya gelecek. Kuyu açılacak. Biz geçeceğiz.
+Ve o gün, yüzyıllardır kendi sesimize dua etmemiz sona erecek.
+
+*(Uzun bir sessizlik.)*
+
+Bu dünyada ölüler çürümüyor. Biliyorsunuz. Stillreach'in depolarında dört bin kişi yatıyor.
+Ne bekliyorlar sizce?
+Bir kapının açılmasını. Hepimiz gibi.
+
+*(Gwyndor'a döner. İlk kez doğrudan ona.)*
+
+Aramızda yeni biri var. Sen ölümü gördün ve geri geldin. Duvarın ne kadar ince olduğunu senden iyi kimse bilemez.
+Bize elini uzatana biz de elimizi uzatırız.
+
+*(Sesi daha da alçalır.)*
+
+Biz bugüne kadar kimsenin canına kıymadık. Kıyan olursa, hesabı bu odada görülür.
+
+*(Kısa bir duraklama. Sonra hiçbir şey olmamış gibi.)*
+
+Gidin, hazırlanın. Corvane döndüğünde ölçüsünü bana getirsin.
+Seni her iki tarafta da görüyorum.
+
+**CEMAAT** *(alçak sesle, bir ağızdan)* — Seni her iki tarafta da görüyorum.
+
+> **Geçiş.** Cemaat daha dağılmadan Y1'in kemerinde ayak sesleri duyulur. Dokuz'un az önce adını andığı Corvane, iki Geçen'in arasında içeri girer.
+
 **Açılış resmi:** İki Geçen, aralarında **Corvane** ile Y1'in kemerinden girer. Kimse onu tutmuyor ama iki yanında yürüyorlar. Corvane'ın elinde **çan yok** ⬜ *(ekip cesetten aldıysa var)*. Başını yana eğiyor ama yanlış zamanda.
 
 ### Odada kim, ne biliyor
