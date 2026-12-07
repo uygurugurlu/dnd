@@ -45,7 +45,7 @@ Alçak, yuvarlak, taş bir kulübe: bir balıkçının yapacağı gibi. Sıvası
 |---|---|
 | 🔇 **Ses** | Burası **normal.** Kapıdan girer girmez sesiniz **kendi ağzınızdan** çıkıyor. Oyuncular bunu duysun |
 | 🔥 **Ocak** | Gerçek ateş. Odun yok; ne yanıyor, sorma |
-| 🍇 **Asma** | Saksıda tek kütük, tek salkım: [Calithra'nın bağından](../../03-ager/continents/ravonia/regions/calithra/history.md). Grimgor tanır: **toprak kokuyor.** *Charaxis'te tek toprak* |
+| 🍇 **Asma** | [Item sheet](../../08-rules/homebrew/items/first-vine-of-calithra.md) · [evdeki eşya kartları](../../06-campaigns/new-campaign/sessions/calith-house-item-cards.md). Saksıda tek kütük, tek salkım: [Calithra'nın bağından](../../03-ager/continents/ravonia/regions/calithra/history.md). Grimgor tanır: **toprak kokuyor.** *Charaxis'te tek toprak* |
 | 🪑 **Masa** | Dört uyumsuz sandalye. Beş kişisiniz |
 | 🎵 **Arp** | [Calith](../../05-characters/npcs/major/calith-auveran/README.md) ayakta, hep çalıyor |
 | 📜 **Duvar** | Kömürle çizilmiş bitmemiş bir nota dizisi: yetmiş dört yıl, aynı yerde bitiyor |

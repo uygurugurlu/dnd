@@ -425,6 +425,8 @@ Tam statblock → [Vethrisk](../../../02-lore/bestiary/vethrisk.md#statblock).
 
 İçeride [Calith Auveran](../../../05-characters/npcs/major/calith-auveran/README.md): kırçıl sakallı, yalınayak, küçük bir adam, ayakta arp çalıyor. Parmak uçları kanlı. Saksıda asma. Dört uyumsuz sandalye. Ekip **ilk kez** tanışıyor. Calith'in oynanışı ve cevapları → [S05 §3](session-05-kapagin-alti.md#3-geç-kalanın-evi). Ev kuralları → [Geç Kalan'ın Evi](../../../04-charaxis/regions/latecomers-house.md#kurallar).
 
+**Eşyalar ve Identify:** [Kök item sheet](../../../08-rules/homebrew/items/first-vine-of-calithra.md) · [Evdeki eşya kartları](calith-house-item-cards.md) *(arp, bilezikler, yüzük, Fig'in halkası, ocak, duvardaki notalar)*.
+
 **Yeni olan:**
 
 - Calith Vethrisk'i dışarıdan duydu. Sorulursa ona **Minik** dediğini söyler ve güler. Öldürüldüyse güldüğü yerde durur, şarkıya devam eder.

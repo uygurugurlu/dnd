@@ -2,7 +2,7 @@
 type: meta
 title: Homebrew — Sihirli Eşyalar
 status: stub
-updated: 2026-11-29
+updated: 2026-12-07
 ---
 
 # Homebrew — Sihirli Eşyalar
@@ -15,6 +15,7 @@ updated: 2026-11-29
 | [**Gallows Needle**](gallows-needle.md) *(Sözcü'nün İğnesi)* | ⬜ (öneri: rare) | yes | New Campaign — Vasili aldı (S03), Kanlı Tankut cebinden aldı (S06), son konum bilinmiyor | draft — günde 3 curse aktarımı; ayrıntılar ⬜ |
 | [**Watch Runes**](watch-runes.md) *(Nöbet Rünleri)* | uncommon | 1 gün *(masada)* | Parti — New Campaign, Session 04 | draft — 6 taş; 10 gün Charaxis havası/soğuğu |
 | [**Concord Ledger**](concord-ledger.md) *(Concord Defteri)* | ⬜ (öneri: very rare) | ⬜ (öneri: no) | Gwyndor — New Campaign, Session 04 | draft — tüm defterler bağlı; Unwoven işi; Identify boş |
+| [**The First Vine of Calithra**](first-vine-of-calithra.md) *(Kök)* · *Calith's Cutting* *(Filiz)* | artifact · very rare | no | New Campaign — Geç Kalan'ın Evi, ocağın yanı | usable — evin çapası, Identify kartı; Kök görevinin hedefi |
 | <!-- doldur --> | | | | |
 
 ## Sword of Zariel

@@ -24,4 +24,6 @@ Oynanan oturumlar ve sıradaki hazırlık. Dosya adı `session-NN-<slug>.md`. He
 | [session-07-moonwell-trail.md](session-07-moonwell-trail.md#oynandı) | **Ay Kuyusu'nun İzinde** — Fare işi *(7 gp)*. Gwyndor yalnız yola çıktı, changeling'i kurtarıp **Meczup** dedi. Pusuda **Corvane ve Thessa öldü.** Meczup Corvane kılığında katedrale girdi. Gwyndor Dokuz'un toplantısında **Kök**'ü kabul etti. Meczup şüpheyle aşağı getirilirken bitti |
 | [session-08-kisas.md](session-08-kisas.md) | **Kısas** *(prep)* — Kuyu başında maske ve perde sayacı, perde düşerse Dokuz'un kısası, çıkış yolları, kuzeye üç kollu soğuk yol, Calith'in evinin önündeki Ninni Gölü'nde [Vethrisk](../../../02-lore/bestiary/vethrisk.md) *(Young White Dragon)*, Calith ile ilk tanışma |
 
+**Geç Kalan'ın Evi masada:** [Eşya kartları ve Identify](calith-house-item-cards.md) · [Kök](../../../08-rules/homebrew/items/first-vine-of-calithra.md)
+
 **Cyclus Kuyusu masada:** [Dövüş tablosu](../../../04-charaxis/regions/moonwell-cathedral/02-combat-reference.md) · [First Communion çizim promptları](first-communion-portrait-prompts.md)

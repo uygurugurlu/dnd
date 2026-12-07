@@ -588,6 +588,8 @@ Ana dosya: [`03-ager/planar-sites/portal-network.md`](../03-ager/planar-sites/po
 - [ ] **Geç Kalan'ın Evi** sabit bir yerde mi, Fig'in götürdüğü yerde mi? S05'te Yedinci Kapı'nın kuzeyi, S08'de katedralin ~3 gün kuzeyi → [ev](../04-charaxis/regions/latecomers-house.md)
 - [ ] **Vethrisk'in yumurtası** Charaxis'e nasıl geldi? Ninni durursa *adult*'a mı döner? → [Vethrisk](../02-lore/bestiary/vethrisk.md)
 - [ ] **Thessa, Ilrien'in yeğeni** mi *(öneri)*? Kısasta Ilrien'in istediği bu
+- [ ] **Calith'in Ring of Spell Storing'i:** statblock'ta saklı büyü *Message*, ama cantrip yüzüğe giremez. Öneri: *Sending* (level 3), Selûne'ye → [eşya kartları](../06-campaigns/new-campaign/sessions/calith-house-item-cards.md#ring-of-spell-storing)
+- [ ] **Kök kuyuya bırakılırsa** geçit ne kadar açık kalır *(öneri: dokuz dakika)*? Grimgor asmadan filiz kesebilir mi? → [Kök](../08-rules/homebrew/items/first-vine-of-calithra.md)
 - [ ] **Donmuş Kervan** hangi seferdi; defterdeki altmış yıllık tarih farkı ne? → [Session 08 §5](../06-campaigns/new-campaign/sessions/session-08-kisas.md#üç-kol)
 
 ## Session 06 — Beşinci Saat *(oynandı)*

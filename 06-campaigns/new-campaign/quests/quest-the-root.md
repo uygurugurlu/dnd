@@ -28,6 +28,8 @@ updated: 2026-12-07
 - **Neden.** Marr, kökün İlk Ses'i tutan şarkının düğümü olduğuna inanıyor. Kökü suya bırakarak Vaha'ya bir geçiş açmayı ve bir sonraki Grafting'i orada hazırlamayı planlıyor.
 - **Karşılık.** Teslimde kuyudan **Vaha kıyısına geçiş**, her karaktere kuyuda **bir bakış** ve toplam **300 gp**. Parti geçiş sırasını konuşursa Dokuz aynı anda geçmeyi kabul eder.
 
+**Eşya:** [The First Vine of Calithra](../../../08-rules/homebrew/items/first-vine-of-calithra.md) *(item sheet, Identify kartı)*
+
 ## Gerçek Durum
 
 > **[DM ONLY]** Evde [Calith Auveran](../../../05-characters/npcs/major/calith-auveran/README.md) oturuyor ve 74 yıldır silüeti yavaşlatıyor. Kök evin çapası ⬜. Marr orada biri olduğunu **bilmiyor.** Ayrıntı ve sonuçlar → [katedral sırları](../../../04-charaxis/regions/moonwell-cathedral/05-secrets-dm-only.md#kök-görevinin-gerçeği).
