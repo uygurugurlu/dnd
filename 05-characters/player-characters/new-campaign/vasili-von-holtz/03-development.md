@@ -8,7 +8,7 @@ campaign: New Campaign
 canon: adapted
 status: draft
 tags: [pc, vasili-von-holtz, development, log]
-updated: 2026-11-29
+updated: 2026-12-16
 ---
 
 # Vasili von Holtz — Gelişim Günlüğü
@@ -65,6 +65,7 @@ updated: 2026-11-29
 | 5 | **~26–28 Uktar 1495** ⬜ | [Session 05](../../../../06-campaigns/new-campaign/sessions/session-05-kapagin-alti.md) | Yedinci Kapı'dan **Charaxis'e** geçtiler. [Fig](../../../npcs/minor/fig.md) kuzeye yürüdü; **takip etmediler.** Donduran kuyuda **elementalleri öldürdüler.** [Stillreach](../../../../04-charaxis/regions/stillreach/README.md)'e girdiler; bir hanın kapısında bitti | ⬜ [Rahadin](../../../npcs/minor/rahadin.md)'in ilk savaşı |
 | 6 | **~27–28 Uktar 1495** ⬜ | [Session 06](../../../../06-campaigns/new-campaign/sessions/session-06-besinci-saat.md#oynandı) | Kanlı Tankut, Vasili'yi tenha bir yerde sıkıştırdı, gözünden yaraladı ve bayılttı | Gözünde kalıcı bir yara kaldı. Gallows Needle cebinden alındı |
 | 7 | **~28–29 Uktar 1495** ⬜ | [Session 07](../../../../06-campaigns/new-campaign/sessions/session-07-moonwell-trail.md#oynandı) | Kurtla katedral yoluna çıktı; Corvane ve Thessa'nın öldürüldüğü pusuya katıldı | Rahadin'le birlikte silahsız, katedralin girişinde |
+| 8 | **~29 Uktar sonrası 1495** ⬜ | [Session 08](../../../../06-campaigns/new-campaign/sessions/session-08-kisas.md#oynandı) | Gwyndor'un laf sokmasına kinlendi. Gece onun kılığına girip herkesin içinde [Saelith](../../../npcs/minor/the-first-communion/saelith.md)'e hakaret etti, cinsel teklifte bulundu. Yolda Rahadin, Grimgor'u yarıktan kurtardı | Suç Gwyndor'un üstünde kaldı. Ekipte bilen var mı ⬜. Rahadin'e emri o mu verdi ⬜ |
 
 ## 3. Dönüm Noktaları
 
@@ -121,7 +122,7 @@ updated: 2026-11-29
 | **Kazanım** | 🧟 **[Rahadin](../../../npcs/minor/rahadin.md)** — zombie familiar · *Battle Familiar* | Respec | [Session 04](../../../../06-campaigns/new-campaign/sessions/session-04-yedinci-kapi.md) |
 | Eşya | 🪡 **[Gallows Needle](../../../../08-rules/homebrew/items/gallows-needle.md)** — günde 3 curse aktarımı *(attune ⬜)* | Gallows Speaker, Silik köy | [Session 03](../../../../06-campaigns/new-campaign/sessions/session-03-silik-koy.md) |
 | Yara / iz | Gözünde kalıcı yara | Kanlı Tankut, Kumpanya Hanı | [Session 06](../../../../06-campaigns/new-campaign/sessions/session-06-besinci-saat.md#oynandı) |
-| Borç / söz | <!-- doldur --> | | |
+| Borç / söz | Gwyndor'a bir **itiraf.** Yüzünü çaldı | Katedral, gece | [Session 08](../../../../06-campaigns/new-campaign/sessions/session-08-kisas.md#oynandı) |
 
 ## 7. Açık Uçlar
 

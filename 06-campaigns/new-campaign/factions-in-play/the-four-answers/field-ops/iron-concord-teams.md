@@ -7,7 +7,7 @@ canon: homebrew
 status: usable
 board_date: 20 Uktar 1495 DR
 tags: [iron-concord, field-ops, tracker, four-answers, ledger, concord-towers, new-campaign]
-updated: 2026-09-30
+updated: 2026-12-16
 ---
 
 # Iron Concord — Saha Kolları
@@ -65,11 +65,14 @@ makbuzu ve yerine geçecek adamı vardır. Bu tahtada bunun üç sonucu var:
 | **Sonraki hamle** | Kayıt zorunluluğunu liman mahallesine yaymak *(D+12'de red listesi çıkıyor)* |
 | **Ne olursa hareket eder** | Reddedilirse **kızmaz** — tekrar sorar. Brann'ı durduran tek şey bir üst emirdir |
 | **Partinin gördüğü iz** | Şehre giriş kuyruğu. İki saat. Ve kuyrukta kimse konuşmuyor |
+| ✏️ **D+19** | **Brann öldü** (D+13). Şehir kapalı, kayıt zorunlu. Masada yeni bir memur *(adı ⬜)*; Brann'ın nezaketi yok |
 
 > **[DM ONLY]** Brann'ın dosyası [The Ledger](../the-iron-concord.md#the-ledger)'ın
 > doğu kıyısı cildinin ilk sayfası. Kendisi bunun ne olduğunu bilmiyor ve
 > **bilmediği için** partiye her şeyi gösterir. Kampanyanın en cömert bilgi
 > kaynağı, en tehlikeli belgenin başındaki adam.
+
+> ✅ **Oldu (D+13, 25 Uktar 1495).** Parti Charaxis'teydi, kimse araya girmedi. Aşağıdaki hook tarihî.
 
 > **[HOOK]** Brann **D+13'te ölecek** *(→ [Calithra Kavşağı §5](calithra-standoff.md#5-saatler--parti-hiçbir-şey-yapmazsa))*.
 > Parti onu kurtarabilir. Kurtarırsa Concord şehri erken kapatır.

@@ -16,7 +16,7 @@ sources:
   - https://forgottenrealms.fandom.com/wiki/Red_Knight
   - https://forgottenrealms.fandom.com/wiki/Gond
   - https://forgottenrealms.fandom.com/wiki/Helm
-updated: 2026-11-05
+updated: 2026-12-16
 ---
 
 # The Iron Concord
@@ -427,7 +427,7 @@ kazanmaları.
 | **[Torvi Sedd](../../../../05-characters/npcs/minor/the-iron-concord/torvi-sedd.md)** | Dwarf, 118 | Baş Mühendis; Concord Towers programı, Hammerfall pazarlığı, construct hattı | 8 |
 | **[Rhoswen Marek](../../../../05-characters/npcs/minor/the-iron-concord/rhoswen-marek.md)** | Human, 38 | Yüzbaşı, taktik subayı. Kırk Gün'ün sol kanadı. **Savaşı zemini seçerek kazanıyor** | 7 |
 | **[Gruvv Ashani](../../../../05-characters/npcs/minor/the-iron-concord/gruvv-ashani.md)** | Orc, 34 | Çavuş; kalkan duvarı. Bir müfrezeyi ikiye katlayan adam | 6 |
-| **[Aleth Brann](../../../../05-characters/npcs/minor/the-iron-concord/aleth-brann.md)** | Human, 46 | Komiser, **Ledger**'ın başı. Sadık, dürüst, ve **hiçbir şeyden şüphelenmiyor** | 4 |
+| **[Aleth Brann](../../../../05-characters/npcs/minor/the-iron-concord/aleth-brann.md)** | Human, 46 | ☠️ **Öldü** (25 Uktar 1495). Komiser, **Ledger**'ın başı. Sadık, dürüst, ve **hiçbir şeyden şüphelenmiyor** | 4 |
 | **[Concord Ironclad](../../../../02-lore/bestiary/concord-ironclad.md)** | Construct | Hammerfall kazı makinesinin askerî varyantı. Kolonların iş gücü ve kalkanı | 4 |
 | ⬜ **Ashka** ✝ | — | Firari → [Unfettered Wind](the-unfettered-wind.md) | — |
 | ⬜ **Level Hand irtibatı** | — | Adı hiçbir kayıtta yok. Suppressor ticareti → [Selvarr Dhune](../../../../05-characters/npcs/minor/the-level-hand/selvarr-dhune.md) ona ulaşan tek kişi | — |

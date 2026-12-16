@@ -5,7 +5,7 @@ continent: Ravonia
 canon: homebrew
 status: draft
 tags: [calithra, taverns, locations, landmarks, harpers]
-updated: 2026-10-15
+updated: 2026-12-16
 ---
 
 # Calithra — Mekânlar
@@ -98,6 +98,8 @@ yani "üçüncü basamak" artık şehir şakasıdır (*"üçüncüyü bulan Cali
 > **[DM ONLY]** Çeşme akmıyorken kanalın içi kuru bir geçittir ve
 > [Merdiven Altı](#merdiven-altı--the-understair)'na açılır. Harpers'ın buluşma saati
 > bu yüzden **sabahtır** — şehrin uyumadığı tek saat.
+
+> **22 Uktar 1495'ten beri:** çeşmenin duvarında bir çivi var. Altındaki kâğıtta [Aleth Brann](../../../../../05-characters/npcs/minor/the-iron-concord/aleth-brann.md)'ın adı ve *“Üç gün”* yazıyordu. Kâğıt gitti, çivi duruyor.
 
 ## Kırmızı Perde — *The Red Curtain*
 

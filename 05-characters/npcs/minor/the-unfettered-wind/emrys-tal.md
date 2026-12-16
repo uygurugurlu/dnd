@@ -6,7 +6,7 @@ species: Gnome
 class: Sahteci / kilit ustası — CR 4
 alignment: chaotic neutral
 age: 121
-location: gezici — lonca arşivleri, kayıt masaları, gümrükler
+location: yolda — Surfwale'den Ravonia'ya
 affiliation: The Unfettered Wind
 status: alive
 cr: 4
@@ -15,7 +15,7 @@ doc_status: usable
 tags: [npc, unfettered-wind, gnome, forger, infiltrator, ravonia, new-campaign, statblock]
 sources:
   - "SRD 5.2 (CC-BY-4.0) — stat block formatı s. 251–254; Gnome: Gnome Cunning"
-updated: 2026-08-29
+updated: 2026-12-16
 ---
 
 # Emrys Tal — Kâtip
@@ -69,7 +69,8 @@ Bir tek konuda sesi düşüyor: 1489'da imzaladığı tahliye emri.
 | 1490 | İstifa eder. Kimse sebebini sormaz; yüz on altı yaşındadır ve emeklilik normaldir |
 | **1492–1495** | [Mürai savaşı](../../../../06-campaigns/new-campaign/01-premise.md#mürai-savaşı). Emrys savaşa gitmez; savaşın **kâğıt işini** dışarıdan izler ve müsadere emirlerini toplar |
 | **1494 DR** | Kuyruklu yıldızlar; tanrılar susar. Emrys'in ilgisini çeken tek şey: **kayıtlar tutarsızlaşıyor** |
-| **1495 DR** | [Lirion](../../../../06-campaigns/new-campaign/05-world-seeds.md#3-lirion--aşıklar-yarığının-bard-şehri)'da Vane'i dinler. Vane'in ilk cümlesi ona yeter: *"İyi bir kral da bir kraldır."* **Şimdi.** |
+| **1495 DR** | [Lirion](../../../../06-campaigns/new-campaign/05-world-seeds.md#3-lirion--aşıklar-yarığının-bard-şehri)'da Vane'i dinler. Vane'in ilk cümlesi ona yeter: *"İyi bir kral da bir kraldır."* |
+| **24–30 Uktar 1495** | Konvoya sahte belgeyle girişi o sağladı. Sandığın irsaliyesindeki Concord numarasını doğrulatmak için Ravonia'daki mühürcülere gidiyor. [Defter](../../../../06-campaigns/new-campaign/factions-in-play/the-four-answers/field-ops/README.md#6-hareket-defteri). **Şimdi.** |
 
 ### Tanrıların sessizliğine cevabı
 

@@ -11,7 +11,7 @@ sources:
   - https://forgottenrealms.fandom.com/wiki/Standing_Stone
   - https://forgottenrealms.fandom.com/wiki/History_of_the_Dalelands
   - https://www.gameedu.eu/explore/forgotten-realms/location/standing-stone/
-updated: 2026-08-12
+updated: 2026-12-16
 ---
 
 # The Standing Stone
@@ -139,6 +139,8 @@ Bunun neden bu vadi olduğu sorusuna Calithralıların verdiği cevap basittir:
 ### 1495 DR — Şimdi
 
 Taş duruyor. Runeler okunuyor. Antlaşma teknik olarak yürürlükte.
+
+19 Uktar'dan beri düzlükte bir Iron Concord kayıt masası var. 25 Uktar'da masanın başındaki [Aleth Brann](../../../../../05-characters/npcs/minor/the-iron-concord/aleth-brann.md) burada öldürüldü. Masa kalkmadı, yerine başka bir memur oturdu.
 
 Kimse artık kimin tarafı olduğunu bilmiyor.
 

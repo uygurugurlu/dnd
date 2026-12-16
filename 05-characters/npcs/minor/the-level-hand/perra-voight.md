@@ -15,7 +15,7 @@ doc_status: usable
 tags: [npc, level-hand, sparkhold, karsovia, new-campaign, statblock]
 sources:
   - "SRD 5.2 (CC-BY-4.0) — stat block formatı s. 251–254, XP/PB by CR s. 253"
-updated: 2026-08-29
+updated: 2026-12-16
 ---
 
 # Perra Voight — Ölçüm Kurulları'nın başı
@@ -70,7 +70,8 @@ Perra da yüksüz.)*
 | 1492 DR | [Mürai savaşı](../../../../06-campaigns/new-campaign/01-premise.md#mürai-savaşı) başlar. Kotaları iki katına çıkarma emrini **uygular** — ve altı ayda yüz on dört ölüm sayar |
 | **1493** | İstifa eder. Ertesi hafta Level Hand'e katılır. Yanında **yirmi iki yıllık arşivin kopyası** vardır |
 | **1494 DR** | Kuyruklu yıldızlar; tanrılar susar. Perra bunu bir teoloji krizi olarak değil, bir **veri anomalisi** olarak yaşar: yük verimi düşüyor ve sebebi tabloda yok |
-| **1495 DR** | Ölçüm Kurulları'nın başı. Kıtadaki en eksiksiz caster listesinin sahibi. **Şimdi.** |
+| **1495 DR** | Ölçüm Kurulları'nın başı. Kıtadaki en eksiksiz caster listesinin sahibi. |
+| **23 Uktar 1495** | Kayıp yükün hesabını [Rooke](../../major/halden-rooke/README.md)'a **sormadan** Sparkhold'un duvarlarına astı: yükün bir kısmı Concord kulelerine gidiyor. Şehirde kahraman, karargâhta sorun. [Defter](../../../../06-campaigns/new-campaign/factions-in-play/the-four-answers/field-ops/README.md#6-hareket-defteri). **Şimdi.** |
 
 ## Kişilik
 

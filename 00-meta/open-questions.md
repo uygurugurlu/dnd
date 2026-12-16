@@ -1,7 +1,7 @@
 ---
 type: meta
 title: Açık Sorular
-updated: 2026-11-29
+updated: 2026-12-16
 ---
 
 # Açık Sorular
@@ -501,7 +501,7 @@ Ana dosya: [`03-ager/planar-sites/portal-network.md`](../03-ager/planar-sites/po
       **(3)** [The Unwoven](../02-lore/magic/the-unwoven.md)/kuyruklu yıldız nabzı · **(4)** [Vahadaki silüet](../06-campaigns/new-campaign/01-premise.md).
       ⚠️ Mevcut *ilahi savaş sonrası kıtaların yaklaştırılması* satırıyla ([history-overview](../03-ager/00-overview/history-overview.md)) uyum gerekiyor
 - [ ] ⭐ **Shapeshifter'ların ortak aklı ne?** *(Gwyndor Religion Nat 20)* → [Gwyndor DM notları](../05-characters/player-characters/new-campaign/gwyndor/04-dm-notes.md#shapeshifterlar). Dini ne, neye tapıyorlar?
-- [ ] **Gwyndor shapeshifter'ları neden avlıyor?** Ölümüyle/Kırk Gün'le bağı?
+- [x] ✅ **Gwyndor shapeshifter'ları neden avlıyor?** Ailesini bir shapeshifter katletti *(DM, 2026-12-16)*. Ayrıntısı → [Session 08–09](#session-08--session-09-hazırlığı-2026-12-16)
 - [x] ✅ **Calith nerede?** Black Still, Charaxis *(DM, 2026-11-05)* → [Calith Auveran](../05-characters/npcs/major/calith-auveran/README.md)
 - [ ] **Moondust'ı Son Mektup Fırını'ndaki ekmeğe kim koydu?** Marto mu, Gharuk Kumpanyası mı, kaza mı? Grimgor'ın tepkisi
 - [ ] **Stane, Gwyndor'dan ne istiyor?** *(öneri: paladin aurası — Vashka'nın susan tanrısı)*
@@ -605,3 +605,19 @@ Ana dosya: [`03-ager/planar-sites/portal-network.md`](../03-ager/planar-sites/po
 - [ ] **Rask Dorin**'in akıbeti *(haydutlar öldü; o da mı?)*
 - [ ] Vesna'nın dönüş ödülü *(öneri: 100 gp/kişi)*
 
+## Session 08 / Session 09 hazırlığı *(2026-12-16)*
+
+- [ ] ⭐ **Gwyndor'un ailesi:** kimler, adları, nerede, ne zaman? *(Ardan)* Katil hâlâ onun yüzünü mü taşıyor *(öneri)*?
+- [ ] ⭐ **Yeminin tam cümlesi:** *“yardım edeceğim”* mi, *“kökü getireceğim”* mi? Bozarsa bedeli ne?
+- [ ] **Meczup** Session 08 sonunda nerede? Maskesi düştü mü?
+- [ ] **Corvane ile Thessa'nın cesetleri** bulundu mu? Dokuz biliyor mu?
+- [ ] **Yarıktaki örümcekler** hangi tür? Katedrale vardıklarında ne oldu?
+- [ ] **Rahadin'e emri Vasili mi verdi?** Nasıl uçtu *(büyü mü)*?
+- [ ] **Vasili'nin Gwyndor kılığında yaptığını** ekipte bilen var mı?
+- [ ] **Calith komployu nasıl biliyordu?** *(öneri: kuyu ile ninni aynı suya değiyor)*
+- [ ] **Hediyeler:** Gem of Seeing · Pearl of Power · Amulet of Proof · fincan. Onay?
+- [ ] **Roger'ın teslim etmediği paket** ne? *(Burak)*
+- [x] ✅ **Saha Tahtası D+19:** Brann'ın ölümü ve Level Hand / Wind hamleleri kanon *(DM, 2026-12-16)* → [tahta](../06-campaigns/new-campaign/factions-in-play/the-four-answers/field-ops/README.md)
+- [ ] **Calithra'daki yeni kayıt memuru** kim? Sahneye girerse statblock ister
+- [ ] **Iron Concord kolları** (IC-0, 2, 3, 4) D+19'da nerede? Vashka Calithra'ya geldi mi?
+- [x] ✅ **Saat 4 (Sparkhold):** iki dilim doldu *(DM, 2026-12-16)* → [saatler](../06-campaigns/new-campaign/06-clocks.md)

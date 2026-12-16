@@ -5,7 +5,7 @@ campaign: New Campaign
 canon: homebrew
 status: stub
 tags: [timeline]
-updated: 2026-11-29
+updated: 2026-12-16
 ---
 
 # Zaman Çizelgesi
@@ -41,6 +41,8 @@ updated: 2026-11-29
 | **17 Uktar 1495** | [Iron Concord](factions-in-play/the-four-answers/the-iron-concord.md)'un Sekizinci Kolu Kırıkbağ'a kordon kurar |
 | **19 Uktar 1495** | Concord, [Standing Stone](../../03-ager/continents/ravonia/regions/calithra/standing-stone.md) düzlüğünde **kayıt masasını** açar — kimsenin kaydedilmediği şehirde |
 | **20 Uktar 1495** | ★ **Kampanya başlıyor** — barış **aylık**, yaralar açık. Dört faction aynı vadide → [Calithra Kavşağı](factions-in-play/the-four-answers/field-ops/calithra-standoff.md) |
+| **22–26 Uktar 1495** | *(sahne dışı)* [Unfettered Wind](factions-in-play/the-four-answers/the-unfettered-wind.md) [Aleth Brann](../../05-characters/npcs/minor/the-iron-concord/aleth-brann.md)'ı ilan eder ve 25 Uktar'da **öldürür.** Concord Calithra'yı kapatır |
+| **23–28 Uktar 1495** | *(sahne dışı)* Perra Voight kayıp yükün hesabını asar, Sparkhold **greve** gider. Surfwale'de Concord konvoyu soyulur, Level Hand'in sandığı Wind'in eline geçer → [Hareket Defteri](factions-in-play/the-four-answers/field-ops/README.md#6-hareket-defteri) |
 
 ### Zincir
 
@@ -74,6 +76,7 @@ updated: 2026-11-29
 | 5 | [Kapağın Altı](sessions/session-05-kapagin-alti.md) | ~26–28 Uktar 1495 DR ⬜ | Yedinci Kapı'dan **Charaxis'e geçildi.** [Fig](../../05-characters/npcs/minor/fig.md) kuzeye yürüdü; Grimgor onunla konuştu (*efendisi iyi biri; adı yok*), parti **takip etmedi:** Calith ile tanışılmadı. Donduran kuyuda **elementaller öldürüldü.** [Stillreach](../../04-charaxis/regions/stillreach/README.md)'e girildi; **bir hanın kapısında bitti** |
 | 6 | [Beşinci Saat](sessions/session-06-besinci-saat.md#oynandı) | ~27–28 Uktar 1495 DR ⬜ | Tek Kulak, Kumpanya Hanı'nda Maşa, Maya ve Kürek'i tanıdı ve saldırdı. Dışarıda Gwyndor kurt biçimindeki Saelith'e vurdu. Ekip Tek Kulak'ı zapt etti. Kendini **Kanlı Tankut** olarak tanıtan Tek Kulak daha sonra Vasili'yi gözünden kalıcı biçimde yaralayıp bayılttı. Ekip Tankut'u çatıda yere indirdi. Tankut düşerken kayboldu. **Ekip hanın önünde kaldı.** |
 | 7 | [Ay Kuyusu'nun İzinde](sessions/session-07-moonwell-trail.md#oynandı) | ~28–29 Uktar 1495 DR ⬜ | Grimgor ve Roger fare işini yaptı *(7 gp)*. Gwyndor yalnız yola çıktı, orklardan kaçan changeling'i kurtarıp **Meczup** adını verdi. Ekip yetişti, kurtlarla kuzeye çıktı. Grimgor'un *Augury*'si kötüye alamet çıktı, pusuda **Corvane ve Thessa öldü.** Meczup Corvane kılığında katedrale girdi. Gwyndor Dokuz'un toplantısına katıldı ve **Kök görevini kabul etti.** Meczup şüphe üzerine aşağı getiriliyor; ekibin kalanı girişte |
+| 8 | [Kısas](sessions/session-08-kisas.md#oynandı) | ~29 Uktar sonrası 1495 DR ⬜ | Ekip Dokuz'la birebir konuşup anlaştı; **Gwyndor varlığı üzerine yardım yemini etti.** Sonra aralarında konuşup, *Augury*'nin de desteğiyle, Dokuz'un niyetinden şüphe ettiler. Grimgor esir **phase spider'ları örgütlemeye** başladı. Vasili, Gwyndor'un kılığında Saelith'e hakaret etti: Gwyndor hakkında **söylenti.** Stillreach'te kurtlar geri alındı. Yolda Rahadin Grimgor'u yarıktan kurtardı. **Calith'in evinin önünde, ejderhayı gördükleri anda bitti** |
 
 > Her session sonrası: `sessions/session-NN-<slug>.md` aç, bu tabloya satır ekle,
 > değişen dünya dosyalarını güncelle, `00-meta/changelog.md`'ye satır at.

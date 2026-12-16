@@ -6,7 +6,7 @@ species: Halfling (lightfoot)
 class: Sokak örgütleyicisi — CR 1
 alignment: neutral good
 age: 20
-location: Sparkhold — Low Ward
+location: yolda — Lirion'dan Ravonia'ya
 affiliation: The Level Hand
 status: alive
 cr: 1
@@ -15,7 +15,7 @@ doc_status: usable
 tags: [npc, level-hand, halfling, sparkhold, karsovia, new-campaign, statblock]
 sources:
   - "SRD 5.2 (CC-BY-4.0) — stat block formatı s. 251–254; Halfling: Brave, Halfling Nimbleness, Lucky"
-updated: 2026-08-29
+updated: 2026-12-16
 ---
 
 # Tem "Kâğıt" Ossary
@@ -66,7 +66,8 @@ saklıyor demektir ve saklamayı beceremiyor.
 | 1493 | Dessa'nın kotası savaş sebebiyle iki katına çıkar. Tem ilk broşürünü o hafta dağıtır |
 | **1494 DR** | Kuyruklu yıldızlar; tanrılar susar. Dessa **hayatta** — ama artık ayakta duramıyor. Tem onu her sabah taşıyor |
 | 1494 | [Nyrra Delsaeth](nyrra-delsaeth.md) onu bir mitingde fark eder ve örgüte alır |
-| **1495 DR** | Low Ward'ın üç meydanını o topluyor. Hareketin masum yüzü. **Şimdi.** |
+| **1495 DR** | Low Ward'ın üç meydanını o topluyor. Hareketin masum yüzü. |
+| **29 Uktar 1495** | Lirion'a afiş astı, Ravonia'ya doğru yola çıktı. [Defter](../../../../06-campaigns/new-campaign/factions-in-play/the-four-answers/field-ops/README.md#6-hareket-defteri). **Şimdi.** |
 
 ### Tanrıların sessizliğine cevabı
 

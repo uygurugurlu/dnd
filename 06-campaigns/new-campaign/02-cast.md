@@ -5,7 +5,7 @@ campaign: New Campaign
 canon: homebrew
 status: draft
 tags: [cast, npc]
-updated: 2026-11-29
+updated: 2026-12-16
 ---
 
 # Kadro
@@ -75,7 +75,7 @@ formatı ve dosya içi CR doğrulaması var.
 | [Torvi Sedd](../../05-characters/npcs/minor/the-iron-concord/torvi-sedd.md) | Dwarf, 118 | Baş Mühendis; kuleler + construct'lar | 8 |
 | [Rhoswen Marek](../../05-characters/npcs/minor/the-iron-concord/rhoswen-marek.md) | Human, 38 | Yüzbaşı; zemini o seçer | 7 |
 | [Gruvv Ashani](../../05-characters/npcs/minor/the-iron-concord/gruvv-ashani.md) | Orc, 34 | Çavuş; kalkan duvarı | 6 |
-| [Aleth Brann](../../05-characters/npcs/minor/the-iron-concord/aleth-brann.md) | Human, 46 | Komiser; the Ledger | 4 |
+| [Aleth Brann](../../05-characters/npcs/minor/the-iron-concord/aleth-brann.md) | Human, 46 | Komiser; the Ledger. ☠️ **Öldü** (25 Uktar 1495) | 4 |
 | [Concord Ironclad](../../02-lore/bestiary/concord-ironclad.md) | Construct | Hammerfall savaş makinesi | 4 |
 
 **[First Communion](factions-in-play/the-four-answers/the-first-communion.md)** — *druidler; elf, dragonborn, tiefling*

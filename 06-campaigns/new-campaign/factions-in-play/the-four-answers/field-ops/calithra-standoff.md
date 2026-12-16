@@ -10,7 +10,7 @@ tags: [calithra, four-answers, first-communion, iron-concord, level-hand, unfett
 sources:
   - https://forgottenrealms.fandom.com/wiki/Feywild
   - https://forgottenrealms.fandom.com/wiki/Shadowfell
-updated: 2026-08-30
+updated: 2026-12-16
 ---
 
 # Calithra Kavşağı
@@ -264,6 +264,10 @@ ve onu getiren gemi Concord'un kendi tedarik hattından çıktı.
 
 > Bu tablo bir senaryo değil, bir **basınç.** Parti her müdahalede bir satırı
 > siler ve **sildiği satırın yerine ne geldiğini görür.**
+
+> ✅ **Ne oldu (DM kanonu, 2026-12-16):** D+10 ilanı, **D+13 Brann'ın ölümü** ve D+14'te şehrin kapanması tabloya uydu.
+> **D+16 değişti:** sandık limana hiç inmedi. [Ashka ve Emrys](unfettered-wind-teams.md#uw-3--gedik) onu D+12'de Surfwale'de aldı; Selvarr kapalı şehirde arıyor.
+> D+11 *(Torvi)*, D+12 *(red listesi)*, D+15 *(Nerath)* ve D+19 *(Vashka)* satırları henüz karara bağlanmadı ⬜. → [Hareket Defteri](README.md#6-hareket-defteri)
 
 ### Çarpışma noktaları
 

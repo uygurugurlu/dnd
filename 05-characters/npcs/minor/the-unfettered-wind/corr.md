@@ -6,7 +6,7 @@ species: İnsan
 class: Nişancı — CR 7
 alignment: chaotic neutral
 age: 39
-location: gezici — ilan edilen hedefin bulunduğu şehir
+location: yolda — Calithra'dan Ravonia'ya
 affiliation: The Unfettered Wind
 status: alive
 cr: 7
@@ -16,7 +16,7 @@ tags: [npc, unfettered-wind, sniper, firearms, barutdere, new-campaign, statbloc
 sources:
   - "SRD 5.2 (CC-BY-4.0) — stat block formatı s. 251–254; Rogue/Assassin deseni s. 255"
   - "DMG 2024 — Firearms opsiyonel kuralı (08-rules/house-rules)"
-updated: 2026-08-29
+updated: 2026-12-16
 ---
 
 # Corr — İlan Edilen El
@@ -69,7 +69,8 @@ ve kimse ona söylemiyor.
 | 1493 | Ravonia bir müsadere kolu gönderir: barut ve silah. Kasaba direnmez, verir. Corr o gün kasabadan çıkar |
 | **1494 DR** | Kuyruklu yıldızlar; tanrılar susar. Corr bunu duyar ve **hiçbir tepki vermez** |
 | **1495 DR** | Vane, [Northcurrent](../../../../03-ager/continents/ravonia/sites/northcurrent.md)'tan çıktıktan üç ay sonra Barutdere'ye gelir. Corr'a ideoloji anlatmaz; ona **bir isim ve bir tarih** verir. Corr kabul eder |
-| **1495 DR** | Hareketin tek profesyoneli. On bir ilan, on bir ölü. **Şimdi.** |
+| **1495 DR** | Hareketin tek profesyoneli. On bir ilan, on bir ölü. |
+| **25 Uktar 1495** | On ikinci ilan, on ikinci ölü: [Aleth Brann](../the-iron-concord/aleth-brann.md), Calithra. Serane'in üç gün gerisinden Ravonia'ya geliyor. [Defter](../../../../06-campaigns/new-campaign/factions-in-play/the-four-answers/field-ops/README.md#6-hareket-defteri). **Şimdi.** |
 
 ### Tanrıların sessizliğine cevabı
 

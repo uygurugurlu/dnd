@@ -16,7 +16,7 @@ tags: [npc, level-hand, drow, sparkhold, karsovia, new-campaign, statblock]
 sources:
   - "SRD 5.2 (CC-BY-4.0) — stat block formatı s. 251–254; Drow: Darkvision 120 ft., Fey Ancestry, innate *Dancing Lights* / *Faerie Fire* / *Darkness*"
   - "https://forgottenrealms.fandom.com/wiki/Drow"
-updated: 2026-08-29
+updated: 2026-12-16
 ---
 
 # Nyrra Delsaeth — "the Voice"
@@ -69,7 +69,8 @@ Baş başa kaldığında bambaşka biri: hızlı, alaycı, sabırsız. Bunu sade
 | 1489 | [Halden Rooke](../../major/halden-rooke/README.md) ile bir şebeke temyiz kuyruğunda tanıştı. İkisi de aynı formu dolduruyordu |
 | 1492 DR | [Mürai savaşı](../../../../06-campaigns/new-campaign/01-premise.md#mürai-savaşı) başlar; kotalar iki katına çıkar. Nyrra broşürleri dağıtan ilk ağı kurar |
 | **1494 DR** | Kuyruklu yıldızlar; tanrılar susar. Rooke Cold Ward'dan **değişmiş** döner. Nyrra farkı üç gün içinde anlar |
-| **1495 DR** | Her Unmaking'de kalabalığa **o** konuşuyor. Rooke sadece elini kaldırıyor. **Şimdi.** |
+| **1495 DR** | Her Unmaking'de kalabalığa **o** konuşuyor. Rooke sadece elini kaldırıyor. |
+| **26 Uktar 1495** | [Perra](perra-voight.md)'nın hesabının yarattığı öfkeyi greve çevirdi: yarım Sparkhold yük vermiyor. Sırada Ravonia'da bir miting var. [Defter](../../../../06-campaigns/new-campaign/factions-in-play/the-four-answers/field-ops/README.md#6-hareket-defteri). **Şimdi.** |
 
 ## Kişilik
 

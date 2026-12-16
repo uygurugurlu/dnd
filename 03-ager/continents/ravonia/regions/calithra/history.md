@@ -12,7 +12,7 @@ sources:
   - https://forgottenrealms.fandom.com/wiki/Milil
   - https://forgottenrealms.fandom.com/wiki/Lliira
   - https://forgottenrealms.fandom.com/wiki/Tymora
-updated: 2026-08-12
+updated: 2026-12-16
 ---
 
 # Calithra — Tarih ve Kuruluş
@@ -133,6 +133,7 @@ ters çevrilmiş bir kiremit ve **bitmemiş bir şarkı**dır.
 | **1492–1495** | **[Mürai savaşı](../../../../../06-campaigns/new-campaign/01-premise.md#mürai-savaşı).** Ravonia ↔ Karsovia. Calithra savaşa girmez — ama savaştan **kaçanların** yarısı buraya gelir. Şehir üç yılda şişer. |
 | **1494** | Kuyruklu yıldızlar gelir. Tanrılar susar. **Savaşın ortasında.** Calithra'da **hiçbir şey değişmez** gibi görünür. |
 | **1495** | **Ravonia yenilir; ordular dağıtılır.** Calithra'ya bu sefer **terhis edilmiş askerler** gelir. |
+| **25–26 Uktar 1495** | [The Iron Concord](../../../../../06-campaigns/new-campaign/factions-in-play/the-four-answers/the-iron-concord.md)'un kayıt memuru [Aleth Brann](../../../../../05-characters/npcs/minor/the-iron-concord/aleth-brann.md), adı üç gün önce çeşmeye çivilendikten sonra öldürülür. Ertesi gün Concord şehri kapatır. **Calithra'da ilk kez ad vermek zorunlu.** |
 | **1495** | **Şimdi.** |
 
 > ✅ Tarihler [ana zaman çizelgesiyle](../../../../../02-lore/history/timeline-master.md)

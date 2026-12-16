@@ -6,7 +6,7 @@ canon: homebrew
 status: usable
 tags: [surfwale, fortress, lovers-cut, karsovia-kitasi]
 source: Dünya haritası (07-maps/ager/world-ager-aeltharys.jpg)
-updated: 2026-08-30
+updated: 2026-12-16
 ---
 
 # Surfwale
@@ -65,6 +65,12 @@ vincini geri istiyor.
 tuttu. 1492'nin sonunda, boğazdaki ilk büyük gece baskınında kaptan onları bataryaya
 çağırdı; kapının başı bir gece boş kaldı ve sabah kapı **açık** bulundu. O dört kişi
 1493'te Ravonia'ya geçti → [Uykusuzlar](../../../../06-campaigns/chains-of-the-burning-compact/factions-in-play/the-unsleeping/README.md) (CotBC).
+
+## 1495 — Soyulan konvoy
+
+24 Uktar 1495'te limandaki bir Iron Concord ikmal konvoyu soyuldu. Kule parçaları denize döküldü, bir sandık kayboldu. Kaptan Brackwater'a göre giriş belgeleri kusursuzdu.
+
+> **[DM ONLY]** [Ashka](../../../../05-characters/npcs/minor/the-unfettered-wind/ashka.md) ve [Emrys Tal](../../../../05-characters/npcs/minor/the-unfettered-wind/emrys-tal.md). Sandık Ashka'da, Surfwale'de; irsaliye Emrys'le Ravonia yolunda. → [Saha hücreleri](../../../../06-campaigns/new-campaign/factions-in-play/the-four-answers/field-ops/unfettered-wind-teams.md#uw-3--gedik)
 
 ## Kampanya Kancaları
 

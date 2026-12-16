@@ -5,7 +5,7 @@ campaign: New Campaign
 canon: homebrew
 status: draft
 tags: [seeds, locations, factions, worldbuilding]
-updated: 2026-08-11
+updated: 2026-12-16
 ---
 
 # Dünya Tohumları
@@ -236,6 +236,8 @@ büyünün zayıfladığını sayılarla biliyor.**
 
 > **[HOOK]** Yük vermeyi reddetmek suç. Vermek gitgide daha çok yoruyor.
 > Şehirde büyücü grevi başlıyor.
+>
+> ✅ **26 Uktar 1495:** grev başladı, şehrin yarısı yük vermiyor. Sebep, [Perra Voight](../../05-characters/npcs/minor/the-level-hand/perra-voight.md)'in duvarlara astığı hesap: yükün bir kısmı Concord Towers'a gidiyor.
 
 > **[DM ONLY]** Sparkhold'un gerçek problemi düşen verim değil, **artan talep**.
 > Birileri şehrin şebekesinden çekilen yükü başka bir yere yönlendiriyor.

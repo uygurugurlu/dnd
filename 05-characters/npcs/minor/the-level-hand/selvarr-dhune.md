@@ -6,7 +6,7 @@ species: Drow (elf)
 class: Baskın komutanı / rogue — CR 7
 alignment: lawful evil
 age: 149
-location: Sparkhold — Cold Ward (gezici)
+location: Calithra limanı — Ravonia
 affiliation: The Level Hand — "the Hand" (silahlı çekirdek)
 status: alive
 cr: 7
@@ -16,7 +16,7 @@ tags: [npc, level-hand, drow, rogue, sparkhold, karsovia, new-campaign, statbloc
 sources:
   - "SRD 5.2 (CC-BY-4.0) — stat block formatı s. 251–254; Rogue deseni (Assassin, s. 255) — Evasion, Cunning Action, Uncanny Dodge"
   - "https://forgottenrealms.fandom.com/wiki/Drow"
-updated: 2026-08-29
+updated: 2026-12-16
 ---
 
 # Selvarr Dhune — "the Ninth Glove"
@@ -69,7 +69,8 @@ sinirlendirmekten hoşlanıyor ve bunu hiç itiraf etmiyor.
 | 1493 | [Halden Rooke](../../major/halden-rooke/README.md)'un ilk broşürünü okur ve — kendi ifadesiyle — *"ilk kez birinin doğru sayıyı yazdığını"* görür |
 | **1494 DR** | Kuyruklu yıldızlar; tanrılar susar. Selvarr bunu **umursamaz** ve bu, Rooke'un ondan hoşlanmasının sebebidir |
 | 1494 | Silahlı çekirdeğin ilk hücresini kurar. Bir yılda dokuz hücreye çıkar |
-| **1495 DR** | Sayım defterindeki isimleri **toplayan** adam. **Şimdi.** |
+| **1495 DR** | Sayım defterindeki isimleri **toplayan** adam. |
+| **28 Uktar 1495** | Calithra'da suppressor sandığını almaya gitti. **Sandık gelmedi.** Kapalı şehirde onu arıyor. [Defter](../../../../06-campaigns/new-campaign/factions-in-play/the-four-answers/field-ops/README.md#6-hareket-defteri). **Şimdi.** |
 
 ### Tanrıların sessizliği ona ne yaptı
 

@@ -8,7 +8,7 @@ campaign: New Campaign
 canon: homebrew
 status: draft
 tags: [pc, grimgor, development, log, malar]
-updated: 2026-11-12
+updated: 2026-12-16
 ---
 
 # Grimgor — Gelişim Günlüğü
@@ -59,6 +59,7 @@ updated: 2026-11-12
 | 4 | **~23–25 Uktar 1495** ⬜ | [Session 04](../../../../06-campaigns/new-campaign/sessions/session-04-yedinci-kapi.md) | Stane'e Harper'ları anlattılar; Vesna'ya da anlattılar. Vesna hücreyi durdurdu, boğazda 2 ok yedi. Kapı önündeki haydutlar öldü; 1 gün [rünlere](../../../../08-rules/homebrew/items/watch-runes.md) attune. **Level 4.** | ⬜ Otoriteye bilgi veren bir partide durdu. *Seyirci suçludur* diyen biri bu sahneyi nasıl okudu? |
 | 5 | **~26–28 Uktar 1495** ⬜ | [Session 05](../../../../06-campaigns/new-campaign/sessions/session-05-kapagin-alti.md) | Yedinci Kapı'dan **Charaxis'e** geçti: *Shae'Khar,* ayın üstü. ⭐ **[Fig](../../../npcs/minor/fig.md) ile *Speak with Animals* üzerinden konuştu:** Fig efendisinin kim olduğunu söylemedi, ama **iyi biri** olduğuna ikna etti. Parti yine de **takip etmedi.** Donduran kuyuda **elementalleri öldürdüler.** [Stillreach](../../../../04-charaxis/regions/stillreach/README.md)'e girdiler; bir hanın kapısında bitti | Kedinin sözüne inandı ama peşinden gitmedi. [Calith](../../../npcs/major/calith-auveran/README.md) ve *kim yaptı* sorusu hâlâ **kapının öbür yanında;** Fig'in kapısı açık ⬜ |
 | 7 | **~28–29 Uktar 1495** ⬜ | [Session 07](../../../../06-campaigns/new-campaign/sessions/session-07-moonwell-trail.md#oynandı) | Roger'la Sofra'nın bodrumundaki fareleri temizledi *(7 gp)*. Kurtla katedral yoluna çıktı. Corvane ve Thessa'yı görünce **Augury** yaptı: **kötüye alamet.** Saldırı kararı bu cevapla alındı; ikisi de öldü | Kehaneti ilk kez birinin ölümüne gerekçe yaptı. Silahsız, katedralin girişinde |
+| 8 | **~29 Uktar sonrası 1495** ⬜ | [Session 08](../../../../06-campaigns/new-campaign/sessions/session-08-kisas.md#oynandı) | *Augury*'siyle Dokuz'un niyetini yokladı. Galerideki phase spider'larla konuştu: nöbetçi diye **esir** tutuluyorlar. Onları örgütlemeye başladı. Yolda buz yarığına düşerken [Rahadin](../../../npcs/minor/rahadin.md) onu uçarak kurtardı. Aşağıdaki örümceklere katedralin yerini gösterdi: dostları orada, gidip yağmalasınlar | İlk kez bir şeyi **başlatan** o. Sevmediği ölüye can borçlu |
 
 ## 3. Dönüm Noktaları
 
@@ -112,7 +113,8 @@ updated: 2026-11-12
 | **Kazanım** | Druid güçleri | Oyun | — |
 | Eşya | <!-- doldur --> | | |
 | Yara / iz | <!-- doldur --> | | |
-| Borç / söz | <!-- doldur --> | | |
+| Borç / söz | Canını [Rahadin](../../../npcs/minor/rahadin.md)'e borçlu | Buz yarığı | [Session 08](../../../../06-campaigns/new-campaign/sessions/session-08-kisas.md#oynandı) |
+| Borç / söz | Katedraldeki phase spider'lara özgürlük sözü ⬜ *(açıkça verildi mi?)* | Galeri | [Session 08](../../../../06-campaigns/new-campaign/sessions/session-08-kisas.md#oynandı) |
 | Ün / itibar | <!-- doldur --> | | |
 
 ## 7. Açık Uçlar

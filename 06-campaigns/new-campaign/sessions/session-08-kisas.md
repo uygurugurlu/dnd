@@ -9,14 +9,30 @@ in_world_elapsed: ⬜
 level_at_start: 4
 level_at_end: ⬜
 players_present: [Ardan, Koray, Erdem, Burak]
-status: prep
+status: played
 tags: [session, dm-only, moonwell-cathedral, first-communion, meczup, black-still, travel, calith-auveran, dragon, encounter, vtt]
-updated: 2026-12-07
+updated: 2026-12-16
 ---
 
 # Session 08 — Kısas
 
 > **[DM ONLY]** · [Oturumlar](README.md) · [Önceki: Session 07](session-07-moonwell-trail.md#oynandı) · [Kuyu başı kadrosu](moonwell-cathedral-dm-notes.md#3-kuyu-başı--toplantı-kadrosu) · [Dövüş tablosu](../../../04-charaxis/regions/moonwell-cathedral/02-combat-reference.md) · [Kök](../quests/quest-the-root.md) · [Vethrisk](../../../02-lore/bestiary/vethrisk.md)
+
+## Oynandı
+
+1. **Kuyu başı.** Akış [hazırlıktaki](#1-açılış--kuyu-başı) sırayla gitti: tanışma, sonra [Dokuz'un konuşması](#dokuzun-konuşması--toplantının-sonu). Ardından ekip [Dokuz](../../../05-characters/npcs/major/ysolde-marr/README.md)'la birebir konuşmak istedi.
+2. **Anlaşma ve yemin.** Dokuz'la anlaştılar. [Gwyndor](../../../05-characters/player-characters/new-campaign/gwyndor/README.md) ona yardım edeceğine **varlığı üzerine yemin etti.** Dokuz da ona bir yol gösterdi: birlikte bir **Grafting ritüeli** yaparlarsa shapeshifter'lar ve kendi kimliği hakkındaki doğru cevaba ulaşabilirler.
+3. **Ekip kendi arasında konuşuyor.** Dokuz'un iyi bir iş peşinde olmadığında anlaştılar. [Grimgor](../../../05-characters/player-characters/new-campaign/grimgor/README.md)'un *Augury*'si de bunu destekledi.
+4. **Phase spider'lar.** Grimgor [galerideki](../../../04-charaxis/regions/moonwell-cathedral/01-dungeon.md#u1--galeri) phase spider'larla konuştu. Nöbetçi diye, esir gibi tutulduklarını öğrendi ve onları **örgütlemeye başladı.**
+5. **Gece, çalınan yüz.** [Vasili](../../../05-characters/player-characters/new-campaign/vasili-von-holtz/README.md), kendisine laf sokan Gwyndor'a kinlenmişti. Gwyndor'un kılığına girip herkesin içinde [Saelith](../../../05-characters/npcs/minor/the-first-communion/saelith.md)'e hakaret etti ve cinsel teklifte bulundu. Katedralde Gwyndor'un aleyhine bir **söylenti** başladı.
+6. **Stillreach.** Katedralden sonra şehre dönüp kaybolan kurtlarını geri aldılar. Kökü çalıp Dokuz'a götürmek niyetiyle kuzeye, [Calith](../../../05-characters/npcs/major/calith-auveran/README.md)'in evine çıktılar.
+7. **Yarık.** Yolda buz kırıldı. Grimgor içine düşmek üzereyken [Rahadin](../../../05-characters/npcs/minor/rahadin.md) uçarak onu kurtardı. Grimgor aşağıda **örümcekler** gördü, onlara katedralin yerini gösterdi: dostları orada hapis, gidip yağmalasınlar.
+8. **Bitiş.** Uzaktan [Fig](../../../05-characters/npcs/minor/fig.md)'i gördüler. Kapıdaki ejderhayı ([Vethrisk](../../../02-lore/bestiary/vethrisk.md)) fark etmeden çok yakınına kadar sokuldular. **Ejderhayı gördükleri anda oturum bitti.**
+
+> **[DM ONLY]** Açılış → [Session 09 §1](session-09-biliyordum.md#1-açılış--minik). Ekip büyük ihtimalle Calith'in tarafına geçecek; hazırlık buna yaslanıyor, öbür dallar da yazılı.
+> **Boşta kalanlar ⬜:** Meczup'un maskesi nasıl sonuçlandı, şu an nerede? · Corvane ve Thessa'nın cesetleri bulundu mu? · Yeminin **tam cümlesi** neydi? · Vasili'nin yaptığını ekipte bilen var mı? · Phase spider örgütlenmesi nerede kaldı? · Yarıktaki örümceklerin türü ne?
+
+## Hazırlık (oynanmadan önce yazıldı)
 
 **Bu oturumun işi üç şey:** maskenin kuyu başında tutup tutmadığı · kuzeye giden soğuk yol · Calith'in evinin bekçisi.
 Sıra katı değil. Her bölümün sonunda nereye açıldığı yazılı; masa nereye giderse oradan devam et.
@@ -449,16 +465,16 @@ Tam statblock → [Vethrisk](../../../02-lore/bestiary/vethrisk.md#statblock).
 
 | # | Ne | Not |
 |---|---|---|
-| 1 | Perde düştü mü? Sayaç kaçta kaldı? | ⬜ / 5 |
-| 2 | Saelith ne yaptı? | ⬜ |
-| 3 | Kısas: hangi bedel? Rehin kim? | ⬜ |
+| 1 | Perde düştü mü? Sayaç kaçta kaldı? | ⬜ Anlaşmayla ayrıldılar |
+| 2 | Saelith ne yaptı? | Gwyndor'un kılığındaki Vasili'den hakaret gördü. Gwyndor sanıyor |
+| 3 | Kısas: hangi bedel? Rehin kim? | ⬜ Bilinen: Gwyndor'un yardım yemini |
 | 4 | Corvane ve Thessa'nın cesetleri bulundu mu? | ⬜ |
 | 5 | Corvane'ın çanı ve defteri kimde? | ⬜ |
 | 6 | Meczup'un rünü / soğuk koruması var mı? | ⬜ |
 | 7 | Rün sayacı | ⬜ / 10 gün |
-| 8 | Kurtlardan kaçı kaldı? | ⬜ |
-| 9 | Vethrisk: uyandı mı, dalış mı, öldü mü? | ⬜ |
-| 10 | Kök: alındı mı, Calith'e söylendi mi? | ⬜ |
+| 8 | Kurtlardan kaçı kaldı? | Kaybolanlar Stillreach'te geri alındı |
+| 9 | Vethrisk: uyandı mı, dalış mı, öldü mü? | Yeni görüldü. Session 09'un açılışı |
+| 10 | Kök: alındı mı, Calith'e söylendi mi? | Henüz eve girilmedi |
 
 ## VTT sahnesi
 
@@ -468,6 +484,6 @@ Donmuş göl, kuzey kıyısında taş kulübe ve ince duman, basınç sırtları
 
 ## Güncellenecek dosyalar *(oynandıktan sonra)*
 
-- [ ] `03-timeline.md` · 4× PC `03-development.md` · [Çentik / Meczup](../../../05-characters/npcs/minor/notch.md)
-- [ ] [First Communion](../factions-in-play/the-four-answers/the-first-communion.md) *(Corvane ve Thessa)* · [Saelith](../../../05-characters/npcs/minor/the-first-communion/saelith.md) · [Ilrien](../../../05-characters/npcs/minor/the-first-communion/ilrien.md)
-- [ ] [Kök](../quests/quest-the-root.md) · [Vethrisk](../../../02-lore/bestiary/vethrisk.md) · [Geç Kalan'ın Evi](../../../04-charaxis/regions/latecomers-house.md) · [06-clocks.md](../06-clocks.md) · `00-meta/changelog.md`
+- [x] `03-timeline.md` · 4× PC `03-development.md` · [Çentik / Meczup](../../../05-characters/npcs/minor/notch.md)
+- [x] [First Communion](../factions-in-play/the-four-answers/the-first-communion.md) *(Corvane ve Thessa)* · [Saelith](../../../05-characters/npcs/minor/the-first-communion/saelith.md) · [Ilrien](../../../05-characters/npcs/minor/the-first-communion/ilrien.md)
+- [x] [Kök](../quests/quest-the-root.md) · [Vethrisk](../../../02-lore/bestiary/vethrisk.md) · [Geç Kalan'ın Evi](../../../04-charaxis/regions/latecomers-house.md) · [06-clocks.md](../06-clocks.md) · `00-meta/changelog.md`

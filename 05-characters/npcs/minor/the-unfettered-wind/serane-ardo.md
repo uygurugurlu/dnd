@@ -6,7 +6,7 @@ species: Aasimar
 class: İlancı / müzakereci — CR 5
 alignment: chaotic good
 age: 34
-location: gezici — ilan panoları, meydanlar, konak kapıları
+location: yolda — Calithra'dan Ravonia'ya
 affiliation: The Unfettered Wind
 status: alive
 cr: 5
@@ -15,7 +15,7 @@ doc_status: usable
 tags: [npc, unfettered-wind, aasimar, negotiator, lirion, aurelium, new-campaign, statblock]
 sources:
   - "SRD 5.2 (CC-BY-4.0) — stat block formatı s. 251–254; Aasimar: Celestial Resistance (Necrotic/Radiant), Darkvision"
-updated: 2026-08-29
+updated: 2026-12-16
 ---
 
 # Serane Ardo — İlan
@@ -68,7 +68,8 @@ bir ricanın kabul edilebilmesi için birinin **verecek makamda** olması gereki
 | **1492 DR** | [Mürai savaşı](../../../../06-campaigns/new-campaign/01-premise.md#mürai-savaşı). Konsey savaşı yönetenlerle yemek yer; Serane yaralı taşır |
 | **1494 DR** | Kuyruklu yıldızlar; **tanrılar susar.** Serane'in aasimar ışığı **sönmez** — ve bu, hayatının en sarsıcı günü olur |
 | 1495 DR | Koltuğunu iade eder. Konsey kabul etmez: *"Bir aasimar koltuğu iade edemez."* Serane şehirden çıkar |
-| **1495 DR** | [Lirion](../../../../06-campaigns/new-campaign/05-world-seeds.md#3-lirion--aşıklar-yarığının-bard-şehri)'da Vane'i dinler. **Şimdi.** |
+| **1495 DR** | [Lirion](../../../../06-campaigns/new-campaign/05-world-seeds.md#3-lirion--aşıklar-yarığının-bard-şehri)'da Vane'i dinler. |
+| **22–25 Uktar 1495** | [Aleth Brann](../the-iron-concord/aleth-brann.md)'ın adını Calithra'da çeşmeye çiviledi. Ona gitme şansı verdi; Brann kalkmadı. Şimdi Ravonia yolunda. [Defter](../../../../06-campaigns/new-campaign/factions-in-play/the-four-answers/field-ops/README.md#6-hareket-defteri). **Şimdi.** |
 
 ### Tanrıların sessizliğine cevabı — karakterin merkezi
 

@@ -15,7 +15,7 @@ doc_status: usable
 tags: [npc, unfettered-wind, half-orc, lirion, cell-leader, new-campaign, statblock]
 sources:
   - "SRD 5.2 (CC-BY-4.0) — stat block formatı s. 251–254; Orc: Relentless Endurance"
-updated: 2026-08-29
+updated: 2026-12-16
 ---
 
 # Kesh Duva — Alt Katman
@@ -69,7 +69,8 @@ bu yüzden izliyor.
 | **1492 DR** | [Mürai savaşı](../../../../06-campaigns/new-campaign/01-premise.md#mürai-savaşı). Lirion tarafsız kalır; alt katman savaşa **erzak taşıyıcısı** olarak satılır |
 | **1494 DR** | Kuyruklu yıldızlar; tanrılar susar. Lirion patlar — *"otorite boşluğu bu şehrin uzmanlık alanı"* |
 | 1494 | Vane [Northcurrent](../../../../03-ager/continents/ravonia/sites/northcurrent.md)'tan çıkar ve Lirion'a döner. Kesh onu **çocukluğundan** tanıyor ve ilk hücreyi kuran kişi olur |
-| **1495 DR** | Kıtanın en aktif hücresi. On bir ilandan dördünü onun hücresi hazırladı. **Şimdi.** |
+| **1495 DR** | Kıtanın en aktif hücresi. On bir ilandan dördünü onun hücresi hazırladı. |
+| **23 Uktar 1495** | Üç hücre lideriyle Vane'den habersiz konuştu: iki *evet,* bir sessizlik. [Brann](../the-iron-concord/aleth-brann.md)'ın ölümünden sonra sorusu değişti: *"Kimi kurtardık?"* [Defter](../../../../06-campaigns/new-campaign/factions-in-play/the-four-answers/field-ops/README.md#6-hareket-defteri). **Şimdi.** |
 
 ### Tanrıların sessizliğine cevabı
 

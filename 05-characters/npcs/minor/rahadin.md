@@ -16,7 +16,7 @@ tags: [npc, undead, zombie, familiar, vasili-von-holtz, necromancer, battle-fami
 sources:
   - "SRD 5.2 (CC-BY-4.0) — Zombie statblock, Find Familiar"
   - "Arcana Unleashed — Necromancer Wizard (Lv 3: Find Familiar zombie/skeleton formu), Battle Familiar (2. seviye). Kitap metni elimizde yok; özet: https://dungeonmister.com/guides/classes-in-dungeons-dragons/necromancer-wizard-dnd-2024/ · https://dungeonmister.com/guides/spells/battle-familiar-dnd-2024/"
-updated: 2026-11-05
+updated: 2026-12-16
 ---
 
 # Rahadin
@@ -62,6 +62,7 @@ Konuşmaz. Vasili onun yerine konuşur: *"Rahadin bu tavrı onaylamıyor."*
 |---|---|
 | ⬜ | Bedenin sahibi yaşadı, öldü |
 | **1495, ~24 Uktar ⬜** | [Session 04](../../../06-campaigns/new-campaign/sessions/session-04-yedinci-kapi.md#12-oynandı--ne-oldu): Yedinci Kapı'nın önünde, seviye atlarken Vasili bedeni kaldırdı ve **adını verdi** |
+| **1495, ~30 Uktar ⬜** | [Session 08](../../../06-campaigns/new-campaign/sessions/session-08-kisas.md#oynandı): kuzey yolunda buz kırıldı. Rahadin **uçarak** [Grimgor](../../player-characters/new-campaign/grimgor/README.md)'u yarıktan çıkardı. Vasili emretti mi ⬜ |
 
 ## Kişilik
 
@@ -79,7 +80,7 @@ Yok. Kişilik **atfedilir.** Bu şakanın tamamıdır ve şaka bir süre sonra �
 |---|---|
 | [Vasili von Holtz](../../player-characters/new-campaign/vasili-von-holtz/README.md) | Efendi |
 | [Gwyndor](../../player-characters/new-campaign/gwyndor/README.md) | Ona bakıp durur: *ikisi de ölü, biri ayakta yemin ediyor* |
-| [Grimgor](../../player-characters/new-campaign/grimgor/README.md) | Sevmez. Hayvan formundayken yanına yaklaşmaz |
+| [Grimgor](../../player-characters/new-campaign/grimgor/README.md) | Sevmez. Hayvan formundayken yanına yaklaşmaz. S08'de canını ona borçlandı |
 | [Emmer Tolland](../../../04-charaxis/regions/stillreach/people.md#emmer-tolland) | *"Bunun kaydı var mı?"* |
 
 ---

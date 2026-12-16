@@ -1,7 +1,7 @@
 ---
 type: meta
 title: Değişiklik Kaydı
-updated: 2026-12-07
+updated: 2026-12-16
 ---
 
 # Değişiklik Kaydı
@@ -10,6 +10,10 @@ Evrende ne zaman ne değişti. Her önemli ekleme/karar buraya bir satır.
 Format: `- **YYYY-MM-DD** — açıklama. (etkilenen dosyalar)`
 
 ## 2026
+
+- **2026-12-16** — ☠️ **DM kanonu: [Aleth Brann](../05-characters/npcs/minor/the-iron-concord/aleth-brann.md) 25 Uktar 1495'te öldü,** Concord Calithra'yı kapattı. Level Hand *(Sparkhold grevi, kayıp sandık)* ve Unfettered Wind *(Surfwale konvoyu)* hamleleri onaylandı. Saat 6'nın 1. dilimi, Saat 4'ün *(Sparkhold)* ilk iki dilimi doldu. (saha tahtası ve ekip dosyaları, 11 NPC, Calithra, Surfwale, saatler, zaman çizelgesi)
+
+- **2026-12-16** — [Session 08](../06-campaigns/new-campaign/sessions/session-08-kisas.md#oynandı) oynandı: Gwyndor'un Dokuz'a yemini, örgütlenen phase spider'lar, Vasili'nin Gwyndor kılığında yaptığı, buz yarığı. [Session 09 — Biliyordum](../06-campaigns/new-campaign/sessions/session-09-biliyordum.md) hazırlandı. Yeni yaylar: [Kökün Sonları](../06-campaigns/new-campaign/arcs/root-endings.md), [Ravonia Yolu](../06-campaigns/new-campaign/arcs/ravonia-yolu.md). [Saha Tahtası](../06-campaigns/new-campaign/factions-in-play/the-four-answers/field-ops/README.md) D+19'a ilerletildi. **DM kanonu:** Calith komployu biliyordu, uzlaşma dener; Gwyndor'un ailesini bir shapeshifter katletti. (4 PC günlüğü, Saelith, Ysolde Marr, Calith, Rahadin, Katedral, Kök görevi)
 
 - **2026-12-07** — Calith'in evi için Identify'a hazır eşya kartları: homebrew [The First Vine of Calithra](../08-rules/homebrew/items/first-vine-of-calithra.md) *(Kök, artifact; Filiz, very rare)* ve [evdeki eşyalar](../06-campaigns/new-campaign/sessions/calith-house-item-cards.md) *(Ollamh Harp, Bracers of Defense, Ring of Spell Storing, Fig'in halkası, ocak, duvardaki notalar)*. Session 08'e Dokuz'un toplantı sonu konuşması eklendi. ⚠️ Calith'in yüzüğündeki *Message* cantrip olduğu için yüzüğe giremez; öneri *Sending* ([open-questions](open-questions.md)).
 

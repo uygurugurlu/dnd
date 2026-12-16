@@ -3,7 +3,7 @@ type: meta
 title: Kim Kimdir
 canon: mixed
 status: usable
-updated: 2026-11-29
+updated: 2026-12-16
 ---
 
 # Kim Kimdir
@@ -161,7 +161,7 @@ Unwoven'ın seçtiği dört lider →
 | [Torvi Sedd](../05-characters/npcs/minor/the-iron-concord/torvi-sedd.md) | Dwarf | Baş Mühendis; Concord Towers + construct'lar | 8 |
 | [Rhoswen Marek](../05-characters/npcs/minor/the-iron-concord/rhoswen-marek.md) | Human | Yüzbaşı, taktik subayı; zemini o seçer | 7 |
 | [Gruvv Ashani](../05-characters/npcs/minor/the-iron-concord/gruvv-ashani.md) | Orc | Çavuş; kalkan duvarı | 6 |
-| [Aleth Brann](../05-characters/npcs/minor/the-iron-concord/aleth-brann.md) | Human | Komiser; **the Ledger**'ın başı | 4 |
+| [Aleth Brann](../05-characters/npcs/minor/the-iron-concord/aleth-brann.md) | Human | Komiser; **the Ledger**'ın başı. ☠️ **Öldü** (25 Uktar 1495) | 4 |
 | [Concord Ironclad](../02-lore/bestiary/concord-ironclad.md) | Construct | Hammerfall yapımı savaş makinesi | 4 |
 
 **[The First Communion](../06-campaigns/new-campaign/factions-in-play/the-four-answers/the-first-communion.md)** — druidler; elfler, dragonbornlar, tieflingler

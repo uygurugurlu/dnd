@@ -16,7 +16,7 @@ tags: [npc, major, first-communion, charaxis, moonwell-cathedral, sorcerer]
 sources:
   - Campaign faction notes, The First Communion
   - DM, 2026-11-29 — görünüş ve fedanın bedeli
-updated: 2026-11-29
+updated: 2026-12-16
 ---
 
 # Ysolde Marr — Dokuz
@@ -56,6 +56,7 @@ Diğerleri masanın çevresine toplanırken o birkaç adım ötede durur, yakla�
 | [Ilrien](../../minor/the-first-communion/ilrien.md) | Öğrencisi ve en güvendiği kurye. Yazdıklarını herkesten önce okur. |
 | [Nerath](../../minor/the-first-communion/nerath.md) | Eskiden öğrencisiydi. Grafting konusunda yeteneğine güvenir ve hazırlığını denetlemek ister. |
 | [Mirel Ashvane](../../minor/the-first-communion/mirel-ashvane.md) | Toplantıda can kaybı ve tahliye konuşulacaksa sözü ona verir. |
+| [Gwyndor](../../../player-characters/new-campaign/gwyndor/README.md) | Ona yardım edeceğine varlığı üzerine yemin etti. Marr ona birlikte yapılacak bir Grafting ritüelinin shapeshifter'lar ve kimliği hakkında doğru cevabı verebileceğini söyledi. [Session 08](../../../../06-campaigns/new-campaign/sessions/session-08-kisas.md#oynandı) |
 
 ## Amaç ve kaynaklar
 

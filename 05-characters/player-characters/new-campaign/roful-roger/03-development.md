@@ -8,7 +8,7 @@ campaign: New Campaign
 canon: homebrew
 status: draft
 tags: [pc, roful-roger, development, log, monk, night-hag]
-updated: 2026-11-12
+updated: 2026-12-16
 ---
 
 # Roful Roger — Gelişim Günlüğü
@@ -56,6 +56,7 @@ updated: 2026-11-12
 | 4 | **~23–25 Uktar 1495** ⬜ | [Session 04](../../../../06-campaigns/new-campaign/sessions/session-04-yedinci-kapi.md) | Stane'e Harper'ları anlattılar; Vesna'ya da anlattılar. Vesna hücreyi durdurdu, boğazda 2 ok yedi. Kapı önündeki haydutlar öldü; 1 gün [rünlere](../../../../08-rules/homebrew/items/watch-runes.md) attune. **Level 4.** ⚓ Vesna'yı **kendi teknesiyle** taşıdı; oklar onun güvertesine düştü | Bir daha *"sadece taşıyorum"* diyemez. Kurye olmayı burada da hatırladı |
 | 5 | **~26–28 Uktar 1495** ⬜ | [Session 05](../../../../06-campaigns/new-campaign/sessions/session-05-kapagin-alti.md) | Yedinci Kapı'dan **Charaxis'e** geçtiler. [Fig](../../../npcs/minor/fig.md) kuzeye yürüdü; **takip etmediler.** Donduran kuyuda **elementalleri öldürdüler.** [Stillreach](../../../../04-charaxis/regions/stillreach/README.md)'e girdiler; bir hanın kapısında bitti | ⬜ |
 | 7 | **~28–29 Uktar 1495** ⬜ | [Session 07](../../../../06-campaigns/new-campaign/sessions/session-07-moonwell-trail.md#oynandı) | Grimgor'la fare işini yaptı *(7 gp)*. Kurtla katedral yoluna çıktı; Corvane ve Thessa'nın öldürüldüğü pusuya katıldı | Silahsız, katedralin girişinde. Ellerinde hâlâ tiefling kanı kokusu ⬜ |
+| 8 | **~29 Uktar sonrası 1495** ⬜ | [Session 08](../../../../06-campaigns/new-campaign/sessions/session-08-kisas.md#oynandı) | Dokuz'la konuşmaya ve ekibin kararına katıldı. Kuzeye, Calith'in evine yürüdü | Ninni Gölü'nün kıyısında, ejderhanın dibinde. Kendi yarım işi henüz konuşulmadı |
 
 ## 3. Dönüm Noktaları
 

@@ -7,7 +7,7 @@ location: Charaxis — Don-88, yol dışı 2 mil; Black Still sınırı
 canon: homebrew
 status: usable
 tags: [charaxis, black-still, moonwell-cathedral, selune, first-communion, bearfolk, unwoven, raw-magic, dungeon, main-quest, new-campaign]
-updated: 2026-11-29
+updated: 2026-12-16
 ---
 
 # Ay Kuyusu Katedrali — *Kara Katedral*
@@ -93,7 +93,7 @@ cinematic film still from a grimdark fantasy epic, shot on 35mm anamorphic, extr
 |---|---|---|
 | **Dış** | Hacı yolu, ön avlu, batı kapısı | 3 bekçi |
 | **Nef katı** | Narteks, büyük nef, dört evre şapeli, ocak, apsis | 5 bekçi; silüet |
-| **Üst kat** | Galeri, yazıhane, çan kulesi | Phase Spider'lar; bir Geçen gözcü |
+| **Üst kat** | Galeri, yazıhane, çan kulesi | Esir tutulan Phase Spider'lar *(S08'den beri örgütleniyorlar)*; bir Geçen gözcü |
 | **Kripta** | Rahipler mahzeni, kemik koro, su kemeri | On iki rahip; kuyudan doğanlar |
 | **Kuyu** | Communion kampı, Ay Kuyusu | Marr, Ilrien, cemaat |
 

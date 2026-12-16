@@ -5,9 +5,9 @@ campaign: New Campaign
 faction: The Level Hand
 canon: homebrew
 status: usable
-board_date: 20 Uktar 1495 DR
+board_date: "D+19, Feast of the Moon 1495 DR ⬜"
 tags: [level-hand, field-ops, tracker, four-answers, sparkhold, posters, new-campaign]
-updated: 2026-08-30
+updated: 2026-12-16
 ---
 
 # Level Hand — Saha Hücreleri
@@ -48,6 +48,7 @@ Level Hand'in iki gövdesi var ve tahtada **ayrı** tutulur:
 | **Sonraki hamle** | ⬜ DM. Yük grevi olgunlaşırsa Sparkhold'un şebeke kurulu en doğal hedef |
 | **Ne olursa hareket eder** | Sorcerer olduğu **ifşa edilirse.** Bunu bilen tek kişi Nyrra |
 | **Partinin gördüğü iz** | Cold Ward'a giren dilenci sayısı bir yıldır artıyor ve hiçbiri dilenmiyor |
+| ✏️ **D+19** | Perra'nın hesabını okudu ve sustu: Concord'la gizli hattı bilen tek lider o. Undead bir paladinin haberini aldı, konuşmak istiyor. **Hedef önerisi:** Aurelium Akademisi → [Ravonia Yolu §5](../../../arcs/ravonia-yolu.md#5-öbür-iki-cevap-ne-yapıyor) |
 
 ---
 
@@ -63,6 +64,7 @@ Level Hand'in iki gövdesi var ve tahtada **ayrı** tutulur:
 | **Sonraki hamle** | Grev tarihini ilan etmek |
 | **Ne olursa hareket eder** | Rooke'a bir şey olursa. Nyrra hareketin gerçek yöneticisidir ve bunu kendisi de bilmiyor |
 | **Partinin gördüğü iz** | Sparkhold'da bir meydan konuşması. Konuşmada tek bir tehdit yok ve **daha çok korkutuyor** |
+| ✏️ **D+19** | Grev başladı. Mitingi **Midwinter'a, Ravonia'ya** taşıyor; orada tabanı yok ama terhis edilmiş askerler var |
 
 ---
 
@@ -78,6 +80,7 @@ Level Hand'in iki gövdesi var ve tahtada **ayrı** tutulur:
 | **Sonraki hamle** | Teslimatı [Aşağıdaki Ciddi Yer](../../../../../03-ager/continents/ravonia/regions/calithra/places.md#aşağıdaki-ciddi-yer--the-serious-place-below)'in arka kapısından almak *(D+16)* |
 | **Ne olursa hareket eder** | Sandık kaybolursa, gecikirse ya da **başkası tarafından açılırsa** Selvarr o şehirde kalır ve aramaya başlar |
 | **Partinin gördüğü iz** | → [afiş kodu](calithra-standoff.md#4-afişler). Duvarda avuç içi ve beş parmak |
+| ✏️ **D+19** | **Sandık gelmedi.** Selvarr Calithra limanında kaldı, arıyor. Rooke'a hâlâ *"hücre kuruyorum"* yazıyor |
 
 > **[DM ONLY]** ⭐ **Kampanyanın en değerli evrakı bu sandığın irsaliyesidir.**
 > Üstünde bir Concord tahsisat numarası var. O numara,
@@ -101,6 +104,7 @@ Level Hand'in iki gövdesi var ve tahtada **ayrı** tutulur:
 | **Sonraki hamle** | Lirion'a geçmek |
 | **Ne olursa hareket eder** | Bir afişi kaldıran birini görürse **konuşmaya gelir.** Kavga etmez, ikna eder |
 | **Partinin gördüğü iz** | Calithra'da on bir duvarda tek bir gri el |
+| ✏️ **D+19** | Lirion'u bitirdi, Ravonia yolunda. Selvarr'dan talimat gelmediği için ilk kez **kendi seçtiği** duvarlara asacak |
 
 > **[DM ONLY]** Tem, taşıdığı şeyin bir posta kutusu olduğunu **bilmiyor.**
 > Selvarr ona sadece *"afişi şu duvara, avuç içi, beş parmak"* diyor ve Tem
@@ -123,6 +127,7 @@ Level Hand'in iki gövdesi var ve tahtada **ayrı** tutulur:
 | **Sonraki hamle** | Hesabı çıkarıp **Rooke'a sormadan** yayımlamak |
 | **Ne olursa hareket eder** | Rakamlar tuttuğunda. Ve tutacaklar |
 | **Partinin gördüğü iz** | Sparkhold'da elden ele dolaşan, imzasız, tek sayfalık bir hesap cetveli |
+| ✏️ **D+19** | Hesabı astı. Şehirde kahraman, karargâhta sorun. Şimdi yükün gittiği kuleyi arıyor |
 
 > **[HOOK]** Perra'nın aradığı cevap [Concord Towers](../the-iron-concord.md#concord-towers).
 > Yani Level Hand'in ölçüm kurulu, farkında olmadan **Concord'un kulelerini

@@ -5,7 +5,7 @@ canon: homebrew
 doc_status: draft
 dm_only: true
 tags: [calith-auveran, dm-only, secrets, vesna, harpers, unwoven, malar, selune, ledger, new-campaign]
-updated: 2026-11-05
+updated: 2026-12-16
 ---
 
 # 🔒 Calith Auveran — Sırlar
@@ -91,6 +91,19 @@ Nasıl biliyor: ⬜ *(öneri)* Selûne ona son kez 1493'te sesini ulaştırdı. 
 |---|---|
 | *"Harper'ları Concord'a anlattık."* | *"Biliyorum; Fig orada. Ve sonra Vesna'ya söylediniz. İkincisini kimse yapmazdı."* |
 | *"İki ok yedi."* | ⭐ **Tökezleme.** *"...Kaçı öldürür iki ok, yaşlı bir kadını?"* Bilmiyor. **Soruyor.** Bu ilk soru |
+
+## Komployu biliyordu
+
+> ✅ **DM kanonu (2026-12-16):** Ekip [Dokuz](../ysolde-marr/README.md)'un kök planını açarsa Calith *“biliyordum”* der. Karşı saldırıya geçmez, kendi uzlaşmasını dener. [Vasili](../../../player-characters/new-campaign/vasili-von-holtz/README.md)'nin güç açlığını sevmez ve tersler.
+
+| ⬜ Öneri | Ne |
+|---|---|
+| **Nasıl biliyor** | Kuyu ile ninni aynı suya değiyor; kuyu başında konuşulanlar eve geliyor |
+| **Marr'ı tanıyor** | Silvaerûn'dan, gençliğinden. Ona Dokuz değil Ysolde der |
+| **Ana fikri** | *Kapı açılınca önce eşikte bekleyen girer.* Her PC'nin eşiğinde başka biri var |
+| **Teklifi** | Kök evde kalır, Filiz gider; Marr bir gece ninniyi dinler; Midwinter'a kadar Grafting yok |
+
+Konuşma, hediyeler ve terazi → [Session 09](../../../../06-campaigns/new-campaign/sessions/session-09-biliyordum.md#3-biliyordum) · sonuçları → [Kökün sonları](../../../../06-campaigns/new-campaign/arcs/root-endings.md)
 
 ## Dördüncü sandalye
 

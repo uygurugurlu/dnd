@@ -17,7 +17,7 @@ sources:
   - "SRD 5.2 (CC-BY-4.0) — stat block formatı s. 251–254, XP/PB by CR s. 253"
   - "https://forgottenrealms.fandom.com/wiki/Weave"
   - "https://forgottenrealms.fandom.com/wiki/Mystra"
-updated: 2026-08-29
+updated: 2026-12-16
 ---
 
 # Halden Rooke — "the Hand"
@@ -80,7 +80,8 @@ kalabalığın kendisini duymasını bekler.
 | 1493 | Sendikayı kurar. Broşür yazar. Broşürleri yasaklanır |
 | 1493 | Ablasının dosyasını arşivden çalar ve rakamların **düzeltilmiş** olduğunu görür |
 | **1494 DR** | Kuyruklu yıldızlar; gök kızarır; **tanrılar cevap vermeyi keser.** Halden Cold Ward'a **ölmeye** gider — ve [Unwoven](../../../../02-lore/magic/the-unwoven.md) onu orada bulur |
-| **1495 DR** | Savaş biter, Ravonia yenilir, kıta sahipsiz kalır. Level Hand bir yılda on binlere ulaşır. **Şimdi.** |
+| **1495 DR** | Savaş biter, Ravonia yenilir, kıta sahipsiz kalır. Level Hand bir yılda on binlere ulaşır. |
+| **Uktar 1495 sonu** | [Perra](../../minor/the-level-hand/perra-voight.md)'nın hesabını okudu ve sustu: Concord'la gizli hattı bilen o. Undead bir paladinin haberini aldı, onunla konuşmak istiyor. [Defter](../../../../06-campaigns/new-campaign/factions-in-play/the-four-answers/field-ops/README.md#6-hareket-defteri). **Şimdi.** |
 
 ### Cold Ward — seçilme
 

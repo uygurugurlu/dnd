@@ -8,7 +8,7 @@ status: active
 level_range: 5-6
 canon: homebrew
 tags: [quest, main-quest, first-communion, calith-auveran, moonwell-cathedral, black-still, new-campaign]
-updated: 2026-12-07
+updated: 2026-12-16
 ---
 
 # Kök
@@ -39,9 +39,9 @@ updated: 2026-12-07
 | # | Adım | Durum | Not |
 |---|---|---|---|
 | 1 | Katedrale var, kuyuya in | ✅ S07 | [Dungeon](../../../04-charaxis/regions/moonwell-cathedral/01-dungeon.md) |
-| 2 | Marr'ı dinle; kabul et ya da etme | ✅ S07 | Gwyndor **kabul etti:** güvenini kanıtlamanın şartı. Thessa öldü; izleyen artık Daeris ⬜ |
-| 3 | Evi bul | ⬜ | Yalnız [Fig](../../../05-characters/npcs/minor/fig.md) ile. Katedralden kuzeye ~3 gün yaya, kurtla 1,5 gün → [Session 08 §5](../sessions/session-08-kisas.md#5-kuzey-yolu--katedralden-evin-kıyısına). Evin önünde [Vethrisk](../../../02-lore/bestiary/vethrisk.md) |
-| 4 | Evde: çal, söyle ya da vazgeç | ⬜ | Calith ile ilk kez tanışabilirler |
+| 2 | Marr'ı dinle; kabul et ya da etme | ✅ S07–08 | Gwyndor **kabul etti,** S08'de yardım yemini etti. Ekip Dokuz'a güvenmiyor. Thessa öldü; izleyen artık Daeris ⬜ |
+| 3 | Evi bul | ✅ S08 | Evin önündeler; Vethrisk yeni fark edildi. Yalnız [Fig](../../../05-characters/npcs/minor/fig.md) ile. Katedralden kuzeye ~3 gün yaya, kurtla 1,5 gün → [Session 08 §5](../sessions/session-08-kisas.md#5-kuzey-yolu--katedralden-evin-kıyısına). Evin önünde [Vethrisk](../../../02-lore/bestiary/vethrisk.md) |
+| 4 | Evde: çal, söyle ya da vazgeç | ⬜ | Calith ile ilk tanışma. Hazırlık: [Session 09](../sessions/session-09-biliyordum.md) · [Sonlar](../arcs/root-endings.md) |
 | 5 | Kuyuya dön *(ya da dönme)* | ⬜ | Rün sayacı ⚠️ |
 
 ## İlgili Kişiler

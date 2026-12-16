@@ -8,7 +8,7 @@ campaign: New Campaign
 canon: homebrew
 status: draft
 tags: [pc, gwyndor, development, log, undead, iron-concord]
-updated: 2026-11-29
+updated: 2026-12-16
 ---
 
 # Gwyndor — Gelişim Günlüğü
@@ -60,6 +60,7 @@ updated: 2026-11-29
 | 5 | **~26–28 Uktar 1495** ⬜ | [Session 05](../../../../06-campaigns/new-campaign/sessions/session-05-kapagin-alti.md) | Yedinci Kapı'dan **Charaxis'e** geçtiler. [Fig](../../../npcs/minor/fig.md) kuzeye yürüdü; **takip etmediler.** Donduran kuyuda **elementalleri öldürdüler.** [Stillreach](../../../../04-charaxis/regions/stillreach/README.md)'e girdiler; bir hanın kapısında bitti | ⬜ Ölülerin çürümediği dünyaya ilk adım. Defter onda |
 | 6 | **~27–28 Uktar 1495** ⬜ | [Session 06](../../../../06-campaigns/new-campaign/sessions/session-06-besinci-saat.md#oynandı) | Hanın dışında kurt biçimindeki [Saelith](../../../npcs/minor/the-first-communion/saelith.md)'e vurdu | Saelith biçimini bozup Gwyndor'a *“Biz aynı taraftayız, dostum.”* dedi |
 | 7 | **~28–29 Uktar 1495** ⬜ | [Session 07](../../../../06-campaigns/new-campaign/sessions/session-07-moonwell-trail.md#oynandı) | Ekibi bırakıp katedrale yalnız yola çıktı. Orklardan kaçan changeling'i önce teslim etmeyi düşündü, sonra görünmez yapıp kurtardı ve adını **Meczup** koydu. Yolda Corvane ve Thessa'nın öldürüldüğü pusuya katıldı. Katedralde beklendiğine herkesi ikna edip **Dokuz'un toplantısına** girdi; [Kök](../../../../06-campaigns/new-campaign/quests/quest-the-root.md) görevini **kabul etti** | Communion'ın güvenini kazandı ama bu güven iki ceset üstünde duruyor. Meczup, Corvane kılığında aşağıya getiriliyor |
+| 8 | **~29 Uktar sonrası 1495** ⬜ | [Session 08](../../../../06-campaigns/new-campaign/sessions/session-08-kisas.md#oynandı) | [Dokuz](../../../npcs/major/ysolde-marr/README.md)'la birebir konuştu ve ona yardım edeceğine **varlığı üzerine yemin etti.** Dokuz, birlikte bir Grafting ritüeli yaparlarsa shapeshifter'lar ve kendi kimliği hakkında doğru cevaba ulaşabileceklerini söyledi. Sonra ekiple konuşup Dokuz'un iyi bir iş peşinde olmadığında anlaştı | Yemini duruyor, inancı durmuyor. Katedralde aleyhine bir **söylenti** var ve nedenini bilmiyor ⬜ |
 
 ## 3. Dönüm Noktaları
 
@@ -100,6 +101,8 @@ updated: 2026-11-29
 | **[Iron Concord kadrosu](02-ties.md#kadro--tek-tek)** | Ordu, cepheler | Eski silah arkadaşları. ⬜ Onun öldüğünü biliyorlar mı? |
 | **[Ashka](../../../npcs/minor/the-unfettered-wind/ashka.md)** | Thornhold, istihkâm | Concord'dan firar etti; Unfettered Wind'de |
 | **Eski bölüğü** ⬜ | ⬜ | ⬜ Kaçı hayatta? |
+| **[Dokuz](../../../npcs/major/ysolde-marr/README.md)** | Cyclus Kuyusu, toplantı | Ona yemin etti, ona güvenmiyor. Grafting teklifi masada |
+| **[Saelith](../../../npcs/minor/the-first-communion/saelith.md)** | Kumpanya Hanı'nın önü, kavga | İlgisi vardı. Şimdi ondan hakaret gördüğünü sanıyor |
 | **Parti** | ⬜ *(buluşma sahnesi kararlaşmadı)* | → [04-party.md](../../../../06-campaigns/new-campaign/04-party.md#partiyi-bir-araya-getiren-şey) |
 
 ## 6. Kazanımlar ve Kayıplar
@@ -112,8 +115,9 @@ updated: 2026-11-29
 | Eşya | ⬜ Ordu malı bir şey duruyor mu? *(Marek'in sökülmüş apoletleri gibi)* | | |
 | Eşya | 📕 **[Concord Defteri](../../../../08-rules/homebrew/items/concord-ledger.md)** | Stane | [Session 04](../../../../06-campaigns/new-campaign/sessions/session-04-yedinci-kapi.md) |
 | Yara / iz | ⬜ **Ölüm izi** — nasıl öldüğü bedeninde yazılı mı? | | |
-| Borç / söz | <!-- doldur --> | | |
+| Borç / söz | **[Dokuz](../../../npcs/major/ysolde-marr/README.md)'a yardım yemini,** varlığı üzerine. Tam sözleri ⬜ | Cyclus Kuyusu | [Session 08](../../../../06-campaigns/new-campaign/sessions/session-08-kisas.md#oynandı) |
 | Ün / itibar | ⬜ Ordu içinde adı ne? | | |
+| Ün / itibar | Katedralde kötü bir **söylenti** | Çalınan yüzü | [Session 08](../../../../06-campaigns/new-campaign/sessions/session-08-kisas.md#oynandı) |
 
 ## 7. Açık Uçlar
 

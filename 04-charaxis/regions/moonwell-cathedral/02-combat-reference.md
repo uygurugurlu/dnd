@@ -7,7 +7,7 @@ status: usable
 tags: [dm-only, moonwell-cathedral, first-communion, combat, statblocks]
 sources:
   - https://www.dndbeyond.com/sources/dnd/mm-2024
-updated: 2026-11-29
+updated: 2026-12-16
 ---
 
 # Cyclus Kuyusu Katedrali — Dövüş Tablosu
@@ -39,7 +39,7 @@ updated: 2026-11-29
 | [N2 · Büyük Nef](01-dungeon.md#n2--büyük-nef) / [N3 · Evre Şapelleri](01-dungeon.md#n3--evre-şapelleri) | Geçiş alanı | Nefte çift adım ve zaman kayması. Şapellerin dört diski apsisteki kripta kilidini açar. |
 | [N4 · Bekçi Ocağı](01-dungeon.md#n4--bekçi-ocağı) | **3 Bearfolk Warden** | Yorga ve iki bekçi, demir kazan yanında. Uzun dinlenme ve avlunun takviyesi burada. |
 | [N5 · Apsis](01-dungeon.md#n5--apsis) | **2 Bearfolk Warden** | Sunağın iki yanı, kripta kilidi ve kuyu ağzı. Kapaktaki silüet göründüğünde Ayna devreye girebilir. |
-| [U1 · Galeri](01-dungeon.md#u1--galeri) | **2 Phase Spider** | Ethereal ağlar, kırık korkuluk ve nefe **40 ft** düşüş. |
+| [U1 · Galeri](01-dungeon.md#u1--galeri) | **2 Phase Spider** | Ethereal ağlar, kırık korkuluk ve nefe **40 ft** düşüş. *S08'den beri partiye dost, Communion'a karşı.* |
 | [U2 · Yazıhane](01-dungeon.md#u2--yazıhane) | Geçiş alanı | Evre bulmacasının defteri ve Maeve'nin günlüğü. |
 | [U3 · Çan Kulesi](01-dungeon.md#u3--çan-kulesi) | Thessa (**Spy**), gözcülüğe dönerse | Güney kule, kuzeyde Vaha, güneye doğru Stillreach. Yol sahnesinde görülen aynı Thessa. |
 | [K1 · Kripta Merdiveni](01-dungeon.md#k1--kripta-merdiveni) | Geçiş alanı | Altmış basamak, ilk Ayna save'i. |

@@ -7,7 +7,7 @@ canon: homebrew
 status: usable
 dm_only: true
 tags: [charaxis, moonwell-cathedral, dungeon, bearfolk, first-communion, raw-magic, encounter, new-campaign, vtt]
-updated: 2026-11-29
+updated: 2026-12-16
 ---
 
 # 🔒 Ay Kuyusu Katedrali — Dungeon
@@ -131,6 +131,7 @@ updated: 2026-11-29
 
 - **Ne:** Nefin üstünde, üç yanı dolaşan dar taş geçit *(triforium)*; korkuluk yer yer çökmüş. 40 ft aşağısı nef.
 - **Kim:** 2 **Phase Spider** *(MM 2025, CR 3)*; ağları **görünmüyor,** yarısı Border Ethereal'de.
+- ✏️ **Session 08'den beri:** [Grimgor](../../../05-characters/player-characters/new-campaign/grimgor/README.md) onlarla konuştu. Nöbetçi diye **esir** tutuluyorlar ve örgütleniyorlar; partiye saldırmazlar. Kuzey yolundaki yarıktan başka örümcekler de onları kurtarmaya yönlendirildi → [kayıt](../../../06-campaigns/new-campaign/sessions/session-08-kisas.md#oynandı).
 - **Savaş:** **1.400 XP, Low.** Kuyu perdeyi incelttiği için buradalar; bekçiler yukarı çıkmaz.
 - **Tehlike:** Çökük korkuluk: Shove ya da başarısız Dex save DC 12 → 40 ft düşüş, 14 (4d6).
 - **Ganimet:** Ağa sarılı bir hacı: 40 gp, *Potion of Resistance (Cold)*, gümüş hilal kolye *(25 gp)*.

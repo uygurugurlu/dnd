@@ -5,9 +5,9 @@ campaign: New Campaign
 faction: The Unfettered Wind
 canon: homebrew
 status: usable
-board_date: 20 Uktar 1495 DR
+board_date: "D+19, Feast of the Moon 1495 DR ⬜"
 tags: [unfettered-wind, field-ops, tracker, four-answers, lirion, assassination, new-campaign]
-updated: 2026-08-30
+updated: 2026-12-16
 ---
 
 # Unfettered Wind — Saha Hücreleri
@@ -78,6 +78,7 @@ elinde bir sayaç olur.
 | **Sonraki hamle** | Üç hücre lideriyle konuşmak ⚠️ **Vane bunu bilmiyor** |
 | **Ne olursa hareket eder** | Vane'e bir şey olursa **hazırdır** — ve hazır olduğunu kimseye söylemedi |
 | **Partinin gördüğü iz** | Lirion'da bir gecede kırk duvara yatay çizgi çizilir ve kimse kimseyi görmemiştir |
+| ✏️ **D+19** | Üç hücre lideriyle konuştu: iki *evet,* bir sessizlik. Brann'ın ölümünden sonra sorusu değişti: *"Kimi kurtardık?"* |
 
 > **[DM ONLY]** Kesh, [Vane'in halefi](../the-unfettered-wind.md).
 > Parti bu adı **yayarsa** hareketi kendi ilkesiyle öldürür: merkezi olmayan
@@ -98,6 +99,7 @@ elinde bir sayaç olur.
 | **Sonraki hamle** | **D+10:** ad Üçüncü Basamak çeşmesinin duvarında. **D+13:** Corr |
 | **Ne olursa hareket eder** | Brann masasını kapatıp şehri terk ederse **Corr gelmez.** Serane'in eklediği kural budur ve faction'daki tek merhamet odur |
 | **Partinin gördüğü iz** | D+10 sabahı: bir çivi, bir kâğıt, bir ad ve altında iki kelime — *"Üç gün."* |
+| ✏️ **D+19** | **Brann öldü.** Serane ona gitme şansı verdi, Brann masasından kalkmadı. İkisi Ravonia yolunda. Çivi hazır, kâğıt boş → [Ravonia Yolu §5](../../../arcs/ravonia-yolu.md#5-öbür-iki-cevap-ne-yapıyor) |
 
 > **[HOOK]** ⭐ Kampanyanın açılış sayacı bu. Parti bir adamın adını duvarda
 > görüyor, adamı tanıyor *(çünkü ona kaydolmuşlardı)* ve **üç günleri var.**
@@ -130,6 +132,7 @@ elinde bir sayaç olur.
 | **Sonraki hamle** | Emrys'in sahte tahsisat belgesiyle konvoya girmek |
 | **Ne olursa hareket eder** | Konvoy hareket ederse. Ve konvoy bu hafta hareket ediyor |
 | **Partinin gördüğü iz** | Surfwale'de bir goliath, liman kâtibine üç gündür aynı soruyu soruyor: *"Bu sandıklar nereye?"* |
+| ✏️ **D+19** | Konvoy soyuldu. Aralarında **Selvarr'ın sandığı** da vardı; irsaliyede Concord numarası ve Level Hand alıcısı yazıyor. Emrys numarayı Ravonia'daki mühürcülere götürüyor |
 
 > **[HOOK]** ⚠️ **Çarpışma:** Ashka'nın peşindeki konvoy ile
 > [Selvarr Dhune](level-hand-teams.md#lh-2--dokuzuncu-eldiven-)'un peşindeki

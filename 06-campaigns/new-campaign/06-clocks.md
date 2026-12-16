@@ -5,7 +5,7 @@ campaign: New Campaign
 canon: homebrew
 status: draft
 tags: [clocks, fronts]
-updated: 2026-08-30
+updated: 2026-12-16
 ---
 
 # Kampanya Saatleri
@@ -74,12 +74,14 @@ Dolduğunda dünya değişir — geri alınmaz.
 
 ## ⏳ 4. Sparkhold'un Şebekesi
 
-`○○○○○○`
+`●●○○○○`
+
+> ✏️ **D+19, DM kararı (2026-12-16):** iki dilim doldu. Kota arttı, ilk büyücüler şehri terk etti. [Perra](../../05-characters/npcs/minor/the-level-hand/perra-voight.md)'nın hesabı grevi sırasından önce başlattı (26 Uktar). Sırada şehrin cevabı var: **kotayı zorla toplamak.** 5. dilim artık grevin ayaklanmaya dönmesi.
 
 | Dilim | Ne olur |
 |---|---|
-| 1 | Yük kotası artırılıyor |
-| 2 | İlk kaçaklar: büyücüler şehri terk ediyor |
+| 1 ✅ | Yük kotası artırılıyor |
+| 2 ✅ | İlk kaçaklar: büyücüler şehri terk ediyor |
 | 3 | Kota zorla toplanmaya başlıyor |
 | 4 | Şebekede ilk büyük kesinti — bir mahalle karanlıkta |
 | 5 | Büyücü grevi / ayaklanma |
@@ -106,7 +108,7 @@ büyüsüyle sabitlenmiş, kuyruklu yıldızlarla bozulan.
 
 ## ⏳ 6. Dört Cevap
 
-`○○○○○○`
+`●○○○○○` · ✏️ 1. dilim doldu (D+19): Calithra kapalı, Sparkhold grevde, Surfwale soyuldu, Communion Charaxis'te
 
 [Unwoven'ın seçtiği dört hareket](factions-in-play/the-four-answers/README.md)
 birbirinden bağımsız görünüyor. Değiller.

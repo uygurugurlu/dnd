@@ -8,17 +8,19 @@ alignment: lawful neutral
 age: 46
 location: gezici kayıt kolonu — Ravonia
 affiliation: The Iron Concord — the Ledger
-status: alive
+status: dead
 cr: 4
 canon: homebrew
 doc_status: usable
 tags: [npc, iron-concord, ledger, investigator, ravonia, new-campaign, statblock]
 sources:
   - "SRD 5.2 (CC-BY-4.0) — stat block formatı s. 251–254, XP/PB by CR s. 253"
-updated: 2026-08-29
+updated: 2026-12-16
 ---
 
 # Komiser Aleth Brann
+
+> ☠️ **Öldü, 25 Uktar 1495.** Adı üç gün önce Üçüncü Basamak çeşmesine çivilenmişti. [Serane](../the-unfettered-wind/serane-ardo.md) ona gitme şansı verdi, Brann masasından kalkmadı; [Corr](../the-unfettered-wind/corr.md) onu Calithra'da öldürdü. Parti Charaxis'teydi, **henüz bilmiyor.** → [Hareket Defteri](../../../../06-campaigns/new-campaign/factions-in-play/the-four-answers/field-ops/README.md#6-hareket-defteri)
 
 > *Sadık, dürüst, çalışkan ve **hiçbir şeyden şüphelenmiyor.** Concord'un
 > en tehlikeli adamı olmasının sebebi tam olarak bu.*
@@ -67,7 +69,8 @@ ama kaydı ben tutuyorum ve boş bırakmayı sevmem."*
 | 1493 | Bir sevkiyat hatası yüzünden iki yüz askerin erzağı yanlış cepheye gider. **Hata onun değil.** Soruşturma bunu kanıtlar. Brann yine de inanmaz |
 | **1494 DR** | Kuyruklu yıldızlar; tanrılar susar. Brann bunu bir **arşiv problemi** olarak yaşar: kayıtlar tutarsızlaşıyor, tarihler tutmuyor, tanık ifadeleri çelişiyor |
 | **1495 DR** | Ravonia yenilir. Kraliyet arşivi dağılır; Brann kutuları kendi eliyle taşır ve taşıyacak yer bulamaz |
-| **1495 DR** | [Stane](../../../../06-campaigns/new-campaign/factions-in-play/the-four-answers/the-iron-concord.md#marshal-vharra-stane) ona bir salon ve sınırsız kâğıt teklif eder. Brann teklifi **duyar duymaz** kabul eder. **Şimdi.** |
+| **1495 DR** | [Stane](../../../../06-campaigns/new-campaign/factions-in-play/the-four-answers/the-iron-concord.md#marshal-vharra-stane) ona bir salon ve sınırsız kâğıt teklif eder. Brann teklifi **duyar duymaz** kabul eder. |
+| **25 Uktar 1495** | Calithra, [Standing Stone](../../../../03-ager/continents/ravonia/regions/calithra/standing-stone.md) düzlüğü. Kendi kayıt masasında öldürüldü |
 
 ### Tanrıların sessizliğine cevabı
 

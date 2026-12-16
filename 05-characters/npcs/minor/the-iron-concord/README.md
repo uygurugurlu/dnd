@@ -6,7 +6,7 @@ faction: The Iron Concord
 canon: homebrew
 status: usable
 tags: [npc, roster, iron-concord, four-answers, new-campaign]
-updated: 2026-09-13
+updated: 2026-12-16
 ---
 
 # The Iron Concord — Kadro
@@ -35,7 +35,7 @@ savaşı zeminle, düzenle ve makineyle kazanıyorlar.
 | [Torvi Sedd](torvi-sedd.md) | Dwarf, 118 | Baş Mühendis; Concord Towers + construct hattı | 8 |
 | [Rhoswen Marek](rhoswen-marek.md) | Human, 38 | Yüzbaşı, taktik subayı — **zemini o seçer** | 7 |
 | [Gruvv Ashani](gruvv-ashani.md) | Orc, 34 | Çavuş; kalkan duvarı, müfreze çarpanı | 6 |
-| [Aleth Brann](aleth-brann.md) | Human, 46 | Komiser; **the Ledger**'ın başı | 4 |
+| [Aleth Brann](aleth-brann.md) | Human, 46 | Komiser; **the Ledger**'ın başı. ☠️ **Öldü** (25 Uktar 1495) | 4 |
 | [Concord Ironclad](../../../../02-lore/bestiary/concord-ironclad.md) | Construct | Hammerfall savaş makinesi | 4 |
 
 ## Sahnede nasıl kullanılır

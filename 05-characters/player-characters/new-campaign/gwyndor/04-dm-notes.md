@@ -8,7 +8,7 @@ campaign: New Campaign
 canon: homebrew
 status: draft
 tags: [pc, gwyndor, dm-only, undead, iron-concord, fortyday, silent-gods]
-updated: 2026-09-30
+updated: 2026-12-16
 ---
 
 # 🔒 Gwyndor — DM Notları
@@ -75,7 +75,7 @@ anlatılanların hepsi doğru.* Gwyndor bu anlatının **içinden** çıkan, anl
 |---|---|---|
 | **Stane** | **Bir yer teklif eder.** Ciddi, iyi bir teklif: *"Ölmüş bir askerin bile bir yeri var"* | Doktrini bu. Ve bir undead gazi Concord'un tek **ilahi meşruiyetini** (Vashka) ikiye katlar — ya da ikiye böler |
 | **Vashka** | **Sorar.** Bir yıldır kimseye sormadığı soruyu: *"Cevap aldın mı?"* | Gwyndor cevap **alamadıysa** Vashka'nın sırrı ikiye katlanır. Aldıysa Vashka'nın dünyası değişir |
-| **Brann** | Formda bir hane **boş** kalır. Ve Brann boş hane sevmez | Ledger'ın tek zaafı: kayıt dışı. Brann bunu **çözmeye** çalışır — ve Gwyndor'ı bir kategoriye sokmak için yeni bir form icat eder |
+| **Brann** ☠️ *(25 Uktar'da öldü; bu satır artık halefine düşer)* | Formda bir hane **boş** kalır. Ve Brann boş hane sevmez | Ledger'ın tek zaafı: kayıt dışı. Brann bunu **çözmeye** çalışır — ve Gwyndor'ı bir kategoriye sokmak için yeni bir form icat eder |
 
 > **[HOOK]** Concord Gwyndor'ı **istemez** — Concord Gwyndor'ı **kaydetmek** ister.
 > Bu ikisi arasındaki fark kampanyanın Concord tonudur.
@@ -139,8 +139,9 @@ kıran istihkâmcı; Kırk Gün'e yetişemedi, Concord'a katıldı, **firar etti
 ## Shapeshifter'lar
 
 > **[DM ONLY]** *(Session 01, 2026-09-30)* Gwyndor'ın bu vadideki **tek amacı**
-> shapeshifter'ları bulmak — ve onları takip ediyor. **Neden** onları avladığı ⬜
-> *(öneri: ölümünde ya da Kırk Gün'de bir shapeshifter vardı — bkz. üç okuma yukarıda)*.
+> shapeshifter'ları bulmak — ve onları takip ediyor. **Neden:**
+> ✅ **DM kanonu (2026-12-16): ailesini bir shapeshifter katletti.** Ailede kimler vardı,
+> nerede ve ne zaman oldu ⬜ → Ardan'a sor.
 
 | Ne | Durum |
 |---|---|
@@ -161,6 +162,17 @@ kıran istihkâmcı; Kırk Gün'e yetişemedi, Concord'a katıldı, **firar etti
 > **[HOOK]** Nat 20 partiyi **yalnız Gwyndor'ın avı** yapmıyor: Vasili'yi çeken şey
 > (Shadowfell) ile shapeshifter'ları çeken şey **aynı yer.** *Dikiş'in içinde bir
 > shapeshifter beklerse, ilk dövüş Vasili'nin kapıdan geçtiği andır.*
+
+### Katilin izi — iki yol *(Session 08–09)*
+
+| Yol | Kim sunuyor | Ne verir | Bedel |
+|---|---|---|---|
+| **Grafting ritüeli** | [Dokuz](../../../npcs/major/ysolde-marr/README.md), S08'de söyledi ✅ | Ortak aklın bildiğini | ⬜ O akıl da Gwyndor'u tanır |
+| **Hafıza ağıdı** ⬜ | [Calith](../../../npcs/major/calith-auveran/README.md), S09 hazırlığı | Yalnız Gwyndor'un kendi gördüğünü | Bir saatlik ninni |
+
+- ⬜ **Öneri:** katil eve **Gwyndor'un yüzüyle** girdi, hâlâ o yüzü takıyor ve Ravonia'da onun ölü maaşını alıyor → [Ravonia Yolu](../../../../06-campaigns/new-campaign/arcs/ravonia-yolu.md#-gwyndor--maaşını-alan-ölü).
+- **Yemin.** Dokuz'a *yardım edeceğine* yemin etti, kökü getireceğine değil ⬜ *(tam cümleyi Ardan'la doğrula)*. Tutma, çevirme, bozma → [Session 09 §4](../../../../06-campaigns/new-campaign/sessions/session-09-biliyordum.md#gwyndor--ailesi-ve-yemin).
+- **Çalınan yüz.** Vasili S08'de onun kılığına girdi. Ailesinin ölümüyle aynı yaraya basıyor; ikisi yan yana gelirse parti içi çatışma büyür.
 
 ## Altıncı Dilim
 

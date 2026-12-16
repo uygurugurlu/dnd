@@ -6,7 +6,7 @@ species: Goliath
 class: Ağır piyade / gedik açıcı — CR 8
 alignment: chaotic neutral
 age: 36
-location: gezici — Concord kolonlarının önü
+location: Surfwale — Karsovia
 affiliation: The Unfettered Wind
 status: alive
 cr: 8
@@ -15,7 +15,7 @@ doc_status: usable
 tags: [npc, unfettered-wind, goliath, iron-concord, deserter, murai-war, new-campaign, statblock]
 sources:
   - "SRD 5.2 (CC-BY-4.0) — stat block formatı s. 251–254; Goliath: Powerful Build, Stone's Endurance"
-updated: 2026-08-29
+updated: 2026-12-16
 ---
 
 # Ashka — Firari
@@ -70,7 +70,8 @@ Bir tek konuda susuyor: **hangi kapıları açtığı.**
 | **1495 DR** | Savaş biter, ordu dağıtılır. Ashka **Concord'a katılır** — çünkü kalan tek yer orası |
 | 1495 DR | Concord'da iki yıl değil, **yedi ay** kalır. İşi aynıdır: kapı açmak. Ama bu sefer kapılar **evlerin** kapısı |
 | **1495 DR** | Bir gece bir Ölçüm masasının arkasındaki listeyi okur ve firar eder. Yanında **iki sayfa** götürür |
-| **1495 DR** | Vane onu Lirion'da bulur. Ashka'nın anlattıklarını dinler ve tek soru sorar: *"Kaç kapı?"* **Şimdi.** |
+| **1495 DR** | Vane onu Lirion'da bulur. Ashka'nın anlattıklarını dinler ve tek soru sorar: *"Kaç kapı?"* |
+| **24 Uktar 1495** | Surfwale'de Concord konvoyuna girdi, kule parçalarını denize döktü. Yükün arasında [Selvarr](../the-level-hand/selvarr-dhune.md)'ın sandığı da vardı. Surfwale'de kaldı. [Defter](../../../../06-campaigns/new-campaign/factions-in-play/the-four-answers/field-ops/README.md#6-hareket-defteri). **Şimdi.** |
 
 ### Tanrıların sessizliğine cevabı
 
