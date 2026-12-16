@@ -60,7 +60,7 @@ tapınakları ve Ager'deki siyasi ağırlıkları homebrew'dur.
 | **Azuth** | Büyücüler | LN | Arcana, Knowledge |
 | **Savras** | Kehanet, gerçek | LN | Arcana, Knowledge |
 | **Mask** | Hırsızlık, gölge | CN | Trickery |
-| **Leira** | İllüzyon, yalan | CN | Trickery |
+| **[Leira](faerunian/leira.md)** | İllüzyon, yalan | CN | Trickery |
 | **Tiamat** | Chromatic ejderhalar | LE | Trickery, War |
 | **Bahamut** | Metallic ejderhalar | LG | Life, War |
 | [Asmodeus](archdevils/asmodeus.md) | Tiranlık, sözleşme | LE | Trickery, Order |

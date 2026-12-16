@@ -500,7 +500,7 @@ Ana dosya: [`03-ager/planar-sites/portal-network.md`](../03-ager/planar-sites/po
       **(1)** iki *primordial* — **kimse seçilmedi** · **(2)** **Days of Thunder** creator race çifti ·
       **(3)** [The Unwoven](../02-lore/magic/the-unwoven.md)/kuyruklu yıldız nabzı · **(4)** [Vahadaki silüet](../06-campaigns/new-campaign/01-premise.md).
       ⚠️ Mevcut *ilahi savaş sonrası kıtaların yaklaştırılması* satırıyla ([history-overview](../03-ager/00-overview/history-overview.md)) uyum gerekiyor
-- [ ] ⭐ **Shapeshifter'ların ortak aklı ne?** *(Gwyndor Religion Nat 20)* → [Gwyndor DM notları](../05-characters/player-characters/new-campaign/gwyndor/04-dm-notes.md#shapeshifterlar). Dini ne, neye tapıyorlar?
+- [x] ✅ **Shapeshifter'ların ortak aklı ne?** *(Gwyndor Religion Nat 20)* Tanrıça [Leira](../02-lore/pantheon/faerunian/leira.md)'nın dağılmış zihni *(DM, 2026-12-16)* → [Dağılan Akıl](../06-campaigns/new-campaign/arcs/scattered-mind.md)
 - [x] ✅ **Gwyndor shapeshifter'ları neden avlıyor?** Ailesini bir shapeshifter katletti *(DM, 2026-12-16)*. Ayrıntısı → [Session 08–09](#session-08--session-09-hazırlığı-2026-12-16)
 - [x] ✅ **Calith nerede?** Black Still, Charaxis *(DM, 2026-11-05)* → [Calith Auveran](../05-characters/npcs/major/calith-auveran/README.md)
 - [ ] **Moondust'ı Son Mektup Fırını'ndaki ekmeğe kim koydu?** Marto mu, Gharuk Kumpanyası mı, kaza mı? Grimgor'ın tepkisi
@@ -610,6 +610,11 @@ Ana dosya: [`03-ager/planar-sites/portal-network.md`](../03-ager/planar-sites/po
 - [ ] ⭐ **Gwyndor'un ailesi:** kimler, adları, nerede, ne zaman? *(Ardan)* Katil hâlâ onun yüzünü mü taşıyor *(öneri)*?
 - [ ] ⭐ **Yeminin tam cümlesi:** *“yardım edeceğim”* mi, *“kökü getireceğim”* mi? Bozarsa bedeli ne?
 - [ ] **Meczup** Session 08 sonunda nerede? Maskesi düştü mü?
+- [x] ✅ **Meczup'un ağzından konuşan tanrıça kim?** [Leira](../02-lore/pantheon/faerunian/leira.md); Meczup onun bir parçası *(DM, 2026-12-16)*
+- [ ] **Leira'nın cümlesini** ekipten kim duydu, tanrıça olduğunu anladılar mı?
+- [x] ✅ **Leira ne zaman dağıldı?** 1494'te, duvar inerken, kendi isteğiyle *(DM, 2026-12-16)*
+- [ ] ⭐ **Leira duvarın ineceğini nasıl önceden bildi?** Kimin ördüğünü gördü mü? → [Gerçek sebep](../06-campaigns/new-campaign/01-premise.md#gerçek-sebep)
+- [ ] **Meczup Lorwyn'den Charaxis'e nasıl geldi?** → [Dağılan Akıl](../06-campaigns/new-campaign/arcs/scattered-mind.md#6-açık)
 - [ ] **Corvane ile Thessa'nın cesetleri** bulundu mu? Dokuz biliyor mu?
 - [ ] **Yarıktaki örümcekler** hangi tür? Katedrale vardıklarında ne oldu?
 - [ ] **Rahadin'e emri Vasili mi verdi?** Nasıl uçtu *(büyü mü)*?

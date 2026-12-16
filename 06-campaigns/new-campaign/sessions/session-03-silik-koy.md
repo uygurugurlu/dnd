@@ -172,8 +172,8 @@ ediyor** — çünkü üçüncüsü belki hiç **onların** değildi. ⬜
 
 > 🔒 **[DM ONLY]** Speaker bu shapeshifter'ın **son sözlerini yedi** — ve onunla
 > birlikte bir şey daha aldı: Borrowed Face'i **o yüzden** bu kadar kusursuz.
-> Tek kusur gölgede kaldı. Ortak aklın ne olduğu **hâlâ açık** →
-> [open-questions](../../../00-meta/open-questions.md).
+> Tek kusur gölgede kaldı. Ortak aklın ne olduğu *(2026-12-16'da seçildi)* →
+> [Dağılan Akıl](../arcs/scattered-mind.md).
 
 ### 3d. Harper'lar — *Halime ve Halit*
 

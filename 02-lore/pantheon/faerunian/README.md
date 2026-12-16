@@ -3,7 +3,7 @@ type: meta
 title: Faerûnian Pantheon
 canon: fr-canon
 status: usable
-updated: 2026-08-10
+updated: 2026-12-16
 ---
 
 # Faerûnian Pantheon
@@ -65,7 +65,7 @@ Bir tanrı kampanyada önem kazandığında dosyaya terfi eder.
 | **Deneir** | Lord of All Glyphs | NG | Knowledge |
 | **Eldath** | Goddess of Singing Waters | NG | Life, Nature |
 | **Savras** | The All-Seeing | LN | Arcana, Knowledge |
-| **Leira** | Lady of the Mists | CN | Trickery |
+| **[Leira](leira.md)** | Lady of the Mists | CN | Trickery |
 | **Sharess** | The Dancing Lady | CG | Trickery |
 | **Shaundakul** | Rider of the Winds | CN | Nature, Trickery |
 | **Siamorphe** | The Noble | LN | Knowledge |

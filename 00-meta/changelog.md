@@ -11,6 +11,8 @@ Format: `- **YYYY-MM-DD** — açıklama. (etkilenen dosyalar)`
 
 ## 2026
 
+- **2026-12-16** — 🎭 **DM kanonu: [Meczup](../05-characters/npcs/minor/notch.md) tanrıça [Leira](../02-lore/pantheon/faerunian/leira.md)'nın bir parçası,** shapeshifter'ların ortak aklı da onun dağılmış zihni. Leira 1494'te, duvar inerken kendini bilerek parçaladı. Yeni tanrı dosyası ve yay: [Dağılan Akıl](../06-campaigns/new-campaign/arcs/scattered-mind.md). Session 09'a Calith'in Meczup sahnesi eklendi. (notch.md, Gwyndor DM notları, Ravonia Yolu, Session 03 notu, pantheon README'leri, açık sorular)
+
 - **2026-12-16** — ☠️ **DM kanonu: [Aleth Brann](../05-characters/npcs/minor/the-iron-concord/aleth-brann.md) 25 Uktar 1495'te öldü,** Concord Calithra'yı kapattı. Level Hand *(Sparkhold grevi, kayıp sandık)* ve Unfettered Wind *(Surfwale konvoyu)* hamleleri onaylandı. Saat 6'nın 1. dilimi, Saat 4'ün *(Sparkhold)* ilk iki dilimi doldu. (saha tahtası ve ekip dosyaları, 11 NPC, Calithra, Surfwale, saatler, zaman çizelgesi)
 
 - **2026-12-16** — [Session 08](../06-campaigns/new-campaign/sessions/session-08-kisas.md#oynandı) oynandı: Gwyndor'un Dokuz'a yemini, örgütlenen phase spider'lar, Vasili'nin Gwyndor kılığında yaptığı, buz yarığı. [Session 09 — Biliyordum](../06-campaigns/new-campaign/sessions/session-09-biliyordum.md) hazırlandı. Yeni yaylar: [Kökün Sonları](../06-campaigns/new-campaign/arcs/root-endings.md), [Ravonia Yolu](../06-campaigns/new-campaign/arcs/ravonia-yolu.md). [Saha Tahtası](../06-campaigns/new-campaign/factions-in-play/the-four-answers/field-ops/README.md) D+19'a ilerletildi. **DM kanonu:** Calith komployu biliyordu, uzlaşma dener; Gwyndor'un ailesini bir shapeshifter katletti. (4 PC günlüğü, Saelith, Ysolde Marr, Calith, Rahadin, Katedral, Kök görevi)

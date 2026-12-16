@@ -30,6 +30,7 @@ updated: 2026-12-16
 | **1492–1494** | Savaşın ilk iki yılı. Cepheler, kuşatmalar, göç. Calithra mültecilerle şişer. |
 | **1494** | ☄️ **Kuyruklu yıldızlar geldi — savaşın ortasında.** Gökyüzü kızardı, geceler karanlığını kaybetti. Halkta panik; kıyamet söylentileri. |
 | **1494** | 🔇 **Tanrılar cevap vermeyi kesti.** Fark eden sadece rahipler, paladinler ve tanrılarla bağı güçlü olanlar. **Ve iki ordunun rahipleri.** |
+| **1494** | 🔒 [Leira](../../02-lore/pantheon/faerunian/leira.md) susturulmamak için kendini **parçaladı.** Parçaları shapeshifter'ların ortak aklı oldu → [Dağılan Akıl](arcs/scattered-mind.md) |
 | **1494** | Unwoven dört ölümlüyü **tanıdı** → [Dört Cevap](factions-in-play/the-four-answers/README.md) |
 | **1494 → 1495** | Portallar kararsızlaştı. Caster'lar zayıflama hissetmeye başladı. Halk kuyruklu yıldızlara **alıştı**. |
 | **1495** | 🏳️ **MÜRAİ SAVAŞI BİTTİ. Ravonia yenildi; orduları dağıtıldı.** Barış imzalandı. Gerginlik sürüyor. |

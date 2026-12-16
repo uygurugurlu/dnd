@@ -13,6 +13,7 @@ status: prep
 tags: [session, dm-only, calith-auveran, black-still, first-communion, root, gifts, reconciliation, feast-of-the-moon, new-campaign]
 sources:
   - "DM, 2026-12-16: Calith komployu biliyor, karşı saldırıya geçmez, uzlaşma dener; her PC'ye özel hediye; Gwyndor'un ailesini bir shapeshifter katletti; Vasili'nin güç açlığını tersler"
+  - "DM, 2026-12-16: Meczup'un sesi Leira'nın; shapeshifter'ların ortak aklı Leira'nın dağılmış zihni"
   - "D&D Free Rules (2024) — Gem of Seeing, Pearl of Power, Amulet of Proof against Detection and Location: https://www.dndbeyond.com/sources/dnd/free-rules/magic-items-a-z"
 updated: 2026-12-16
 ---
@@ -97,7 +98,7 @@ Tek oturuma sığmazsa §4'ün sonunda kes; §5 ve §6 Session 10'un açılış�
 | Eşikte | Ne olur |
 |---|---|
 | 📕 **[Concord Defteri](../../../08-rules/homebrew/items/concord-ledger.md)** | Fig çantanın önüne oturur, çekilmez. Bırakmazlarsa evde kimse Calith'in adını söylemesin → 🔒 [Defter ve ad](../../../05-characters/npcs/major/calith-auveran/05-secrets-dm-only.md#defter-ve-ad) |
-| 🎭 **Meczup** *(yanlarındaysa ⬜)* | Calith gerçek yüzünü görür, ona öyle bakar, bir şey demez. Meczup ilk kez kılığını **kendiliğinden** bırakır |
+| 🎭 **Meczup** *(yanlarındaysa ⬜)* | Calith gerçek yüzünü görür, ona öyle bakar, bir şey demez. Meczup ilk kez kılığını **kendiliğinden** bırakır → [§4 Meczup](#meczup--iki-kere-ölen) |
 | 🪑 **Dört sandalye** | Kimin ayakta kaldığını not et. Vasili Rahadin'e sandalye çektirirse Calith güler |
 | ☕ **Kapıdaki yarım fincan** | Misafir için. 74 yıldır. → [§4 Vasili](#vasili--hiç) |
 | 🍇 **Saksı** | Göz önünde, ocağın yanında. Calith saklamaz |
@@ -225,7 +226,7 @@ Ben dikiş bilmem. Bildiğim bir şarkı var, bir saat sürer. Bildiğini hatır
 **Hediye.** *(Camı hırkasına siler, uzatır.)*
 **CALITH** — Yüzünü çalan biri önce aynayı kırar, kimse bakmasın diye. Al, sen bak.
 
-> 🎭 Meczup odadaysa ⬜: camdan ona ilk bakışta Meczup, kimsenin burada söylemediği bir cümleyi tekrarlar. **Gwyndor'un kendi sesiyle:** *“Kapıyı aç, benim.”* Sessizlik. Ortak akıl duyduğunu unutmuyor.
+> 🎭 Meczup odadaysa ⬜: camdan ona ilk bakışta Meczup, kimsenin burada söylemediği bir cümleyi tekrarlar. **Gwyndor'un kendi sesiyle:** *“Kapıyı aç, benim.”* Sessizlik. Katil de Meczup da aynı tanrıçanın parçası → [§4 Meczup](#meczup--iki-kere-ölen).
 
 ### Grimgor — *tanığın incisi*
 
@@ -295,6 +296,29 @@ Güç dediğin borçtur, bunu burada en iyi sen bilirsin. Bir kere batmışsın.
 **CALITH** — Surat asma, sana da var. Bunda büyü yok, boşuna bakma. Yetmiş dört yıldır misafir bekliyor. Kendin içersen fincandır. **Doldurup başkasına verirsen** işe yarar.
 
 > **Masada:** Vasili bu fincanı ilk kez karşılıksız bir başkası için doldurduğunda ikisine de **Heroic Inspiration** ver. Bunu Erdem'e söyleme. Partideki tek hediye ki yalnızken hiçbir şey yapmıyor.
+
+### Meczup — *iki kere ölen*
+
+> 🔒 ✅ **DM kanonu:** Meczup'un ağzından çıkan ses, yalan ve illüzyon tanrıçası [Leira](../../../02-lore/pantheon/faerunian/leira.md)'nın. Meczup onun bir parçası, shapeshifter'ların ortak aklı da dağılmış zihni. Tamamı → [Dağılan Akıl](../arcs/scattered-mind.md)
+> ⬜ **Öneri:** bu sahne. Meczup yanlarındaysa oyna, değilse atla.
+
+**Nasıl açılır:** Ekip cümleyi Calith'e anlatır ya da Meczup sofrada kendiliğinden tekrarlar: *“Çok iyi işler başaracağını biliyorum, yolculuğun iyi geçsin.”* Calith güler.
+
+**CALITH** — Ben bu sesi bilirim. Öldü dediler, yas tuttum. Meğer yaşıyormuş. Bir daha öldü deseler inanmam.
+
+| Sorarlarsa | Calith |
+|---|---|
+| *“Kim bu?”* | *“Leira. Yalancıların tanrıçası. Günaydın dese dönüp pencereye bakarsın.”* |
+| *“Meczup'un onunla ne işi var?”* | *“İşi yok. Meczup* o. *Bir parçası. Sesi buna düşmüş, aklı başka yerde.”* |
+| *“Aklı nerede?”* | *(Gwyndor'a bakar.)* *“Senin kovaladıklarında.”* |
+| *“Söylediği yalan mı?”* | *“Herkese yalan söylerdi, kendine söylemezdi. Burada kendine söylüyor.”* |
+| Vasili: *“Sislerin Hanımı mı?”* | *“Başka sis o. Seninki değil, rahat ol.”* |
+
+**CALITH** — *(Meczup'a)* Onun sesi güzeldi. Ama ben seninkini merak ediyorum. Acelesi yok.
+
+- ***Gem of Seeing* ile bakınca:** changeling yüzü, onun altında sis, en dipte **boş bir oval.** Silik'teki ölü shapeshifter'ın göğsündeki işaretin aynısı.
+- **Gwyndor'a etkisi:** aradığı sürünün sesi yanında. Grafting'i seçerse karşısına bir tanrıça çıkar ve Meczup'u da görür.
+- **Yapma:** Meczup'a bu oturumda kendi cümlesini kurdurma. O an sonraya.
 
 ---
 
@@ -459,6 +483,7 @@ Hangi karar nereye varır → **[Kökün sonları](../arcs/root-endings.md)**
 | 9 | Dört tel: toplam başarı. Silüete hangi cevaplar verildi? | ⬜ / 9 |
 | 10 | Terazi: toplam. Dokuz'un cevabı | ⬜ |
 | 11 | Fig'in kapısı neye harcandı? | ⬜ |
+| 12 | Meczup orada mıydı? Leira adı söylendi mi, Gwyndor ne yaptı? | ⬜ |
 
 ## Oyunculara oturumdan önce
 

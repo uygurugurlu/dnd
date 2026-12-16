@@ -150,14 +150,17 @@ kıran istihkâmcı; Kırk Gün'e yetişemedi, Concord'a katıldı, **firar etti
 | Oyuncunun bildiği | Yukarıdaki iki satır. **Ortak aklın ne olduğunu bilmiyor** |
 | Kampanyaya etkisi | Kırıkbağ'daki Grafting artık **beşinci bir oyuncu** çekiyor: Level Hand · First Communion · Concord · Wind **+ shapeshifter kolektifi** |
 
-**Ortak akıl ne? ⬜** Üç aday — hiçbiri seçilmedi
-→ [open-questions.md](../../../../00-meta/open-questions.md):
+**Ortak akıl ne?** ✅ **DM kanonu (2026-12-16): tanrıça [Leira](../../../../02-lore/pantheon/faerunian/leira.md)'nın dağılmış zihni.**
+Katil de o zihnin bir parçası. Sesi ise Gwyndor'un kurtardığı [Meczup](../../../npcs/minor/notch.md)'ta: avladığı şeyin
+aradığını yanında gezdiriyor → [Dağılan Akıl](../../../../06-campaigns/new-campaign/arcs/scattered-mind.md)
+
+Seçilmeden önceki üç aday *(üçüncüsü kanon oldu)*:
 
 | Aday | Ne anlama gelir |
 |---|---|
 | **Bir doppelganger hive-mind'ı** | Grafting'teki *aralık* onlar için **kimliğin sıfır noktası** — Dikiş'te *"hiçbir yerde"* olmak, hiçbir suretin olmaması demek |
 | **[The Unwoven](../../../../02-lore/magic/the-unwoven.md)'ın bir yüzü** | Şekil değiştirmek = sınırsız yaratıcı güç; Unwoven'ın kendini anlama arayışının *başka bir aynası* |
-| **Bir tanrının kalıntısı** | Susan bir tanrının cevapsız ibadeti — Gwyndor'ın kendi soruşuna **ayna** |
+| ✅ **Bir tanrının kalıntısı** | Susan bir tanrının cevapsız ibadeti — Gwyndor'ın kendi soruşuna **ayna** |
 
 > **[HOOK]** Nat 20 partiyi **yalnız Gwyndor'ın avı** yapmıyor: Vasili'yi çeken şey
 > (Shadowfell) ile shapeshifter'ları çeken şey **aynı yer.** *Dikiş'in içinde bir
@@ -167,7 +170,7 @@ kıran istihkâmcı; Kırk Gün'e yetişemedi, Concord'a katıldı, **firar etti
 
 | Yol | Kim sunuyor | Ne verir | Bedel |
 |---|---|---|---|
-| **Grafting ritüeli** | [Dokuz](../../../npcs/major/ysolde-marr/README.md), S08'de söyledi ✅ | Ortak aklın bildiğini | ⬜ O akıl da Gwyndor'u tanır |
+| **Grafting ritüeli** | [Dokuz](../../../npcs/major/ysolde-marr/README.md), S08'de söyledi ✅ | Ortak aklın bildiğini | ⬜ O akıl da Gwyndor'u tanır, yanındaki Meczup'u da görür |
 | **Hafıza ağıdı** ⬜ | [Calith](../../../npcs/major/calith-auveran/README.md), S09 hazırlığı | Yalnız Gwyndor'un kendi gördüğünü | Bir saatlik ninni |
 
 - ⬜ **Öneri:** katil eve **Gwyndor'un yüzüyle** girdi, hâlâ o yüzü takıyor ve Ravonia'da onun ölü maaşını alıyor → [Ravonia Yolu](../../../../06-campaigns/new-campaign/arcs/ravonia-yolu.md#-gwyndor--maaşını-alan-ölü).

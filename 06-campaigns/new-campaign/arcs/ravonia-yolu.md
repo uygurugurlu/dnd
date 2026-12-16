@@ -52,7 +52,7 @@ updated: 2026-12-16
 | **İlk kişi** | [Arşivci Lysa Quill](../../../03-ager/continents/ravonia/cities/ravonia/people.md), 49, fısıltıyla konuşur. 1494 sonrası kayıtların neden tutmadığını arıyor. Gwyndor'u görünce selam verir: *geçen ay da gelmişti* |
 | **Üç ipucu** | İmza defteri *(el yazısı onunki, kalem baskısı değil)* · [Merek Halvon](../../../03-ager/continents/ravonia/cities/ravonia/people.md)'a getirilen alay künyesi · Basamak Bekçisi [Hobb](../../../03-ager/continents/ravonia/sites/stone-raven.md#npcler)'un notu: *“Eskiden 200'de dururdu, artık hiç durmuyor”* |
 | **Sonraki maaş günü** | Ayın son günü: 30 Nightal. **Pusu tarihi belli** |
-| 🔒 **Düğüm** | Katil saklanmıyor, **yaşıyor.** Gwyndor'un bıraktığı hayatı sürdürüyor ⬜. Ortak aklın bir parçası ve Gwyndor olmayı seçen tek parçası. Öldürürse intikam; konuşursa ortak aklın ne olduğunu öğrenir |
+| 🔒 **Düğüm** | Katil saklanmıyor, **yaşıyor.** Gwyndor'un bıraktığı hayatı sürdürüyor ⬜. Ortak aklın bir parçası ve Gwyndor olmayı seçen tek parçası. Öldürürse intikam; konuşursa ortak aklın ne olduğunu öğrenir: [Leira'nın dağılmış zihni](scattered-mind.md) ✅. Katil geri birleşmek istemeyen parça ⬜ |
 | **Öbür yol** | Dokuz'un Grafting teklifi. Pusu başarısız olursa çekiciliği artar |
 
 ### 🌕 Grimgor — *Sıradaki Köy*
