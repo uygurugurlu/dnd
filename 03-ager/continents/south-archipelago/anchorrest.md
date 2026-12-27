@@ -6,7 +6,7 @@ canon: homebrew
 status: usable
 tags: [anchorrest, island, archipelago]
 source: Dünya haritası (07-maps/ager/world-ager-aeltharys.jpg)
-updated: 2026-08-30
+updated: 2026-12-27
 ---
 
 # Anchorrest
@@ -38,6 +38,16 @@ yüz yıldır kimse burayı ele geçirmeye çalışmadı: herkesin işine yarıy
 
 Tek kanun **Liman Sözü**: limanda kan dökülmez. Karada ne olduğu kimseyi
 ilgilendirmiyor.
+
+## Adanın harikası — Çapa
+
+- **Söz Direği** bir direk değil: toprağa gömülü dev bir **çapanın** gövdesi. Etrafındaki halka çapanın halkasıdır, zinciri adanın altından denize iner.
+- Limanda kan dökülürse çapa **inler**, bütün ada bir karış kayar, bağlı tekneler birbirine girer. Liman Sözü'nün aslı budur.
+- Çapayı kimin attığını bilen yok. Zincirin ucuna dalan üç kişiden ikisi döndü, ikisi de anlatmadı.
+
+**Masada:** Limanda bir yaratık öldürülürse güvertede ya da rıhtımda duran herkes Dex save DC 13, yoksa Prone. İkinci ölümde bağlı her tekne 2d10 hasar alır (DT işler).
+
+**1493'te:** 🔒 [CotBC DM notları](../../../06-campaigns/chains-of-the-burning-compact/arcs/south-archipelago-1493/README.md#anchorrest)
 
 ## Önemli Yerler
 

@@ -6,7 +6,7 @@ canon: homebrew
 status: usable
 tags: [windfall, island, archipelago]
 source: Dünya haritası (07-maps/ager/world-ager-aeltharys.jpg)
-updated: 2026-08-30
+updated: 2026-12-27
 ---
 
 # Windfall
@@ -38,6 +38,16 @@ o üç gün adanın tek toplumsal olayı.
 
 Adanın adı rüzgârdan değil — **düşen şeylerden** geliyor. Tepeler ara sıra
 taş atıyor.
+
+## Adanın harikası — Asılı taşlar
+
+- Tepelerin attığı taşlar hemen **düşmez.** Saatlerce, bazen haftalarca havada asılı kalır, sonra bir anda iner.
+- Büyükçe olanlara halat atılır, üstlerine toprak taşınır. En iyi üzüm bu **asılı bağlarda** yetişir.
+- Bir taş düşmeden önce ince ince çınlar. Her çocuk o sesi duyunca koşmayı yürümeden önce öğrenir.
+
+**Masada:** Taştan taşa atlamak Athletics ya da Acrobatics DC 12. Üstünde savaşılan taş her tur sonunda d6 atar: 1 gelirse çınlar, bir sonraki tur sonunda 1d4 × 10 ft düşer.
+
+**1493'te:** 🔒 [CotBC DM notları](../../../06-campaigns/chains-of-the-burning-compact/arcs/south-archipelago-1493/README.md#windfall)
 
 ## Önemli Yerler
 

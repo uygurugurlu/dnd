@@ -3,7 +3,7 @@ type: meta
 title: Bestiary
 canon: homebrew
 status: stub
-updated: 2026-12-07
+updated: 2026-12-27
 ---
 
 # Bestiary
@@ -27,6 +27,7 @@ Buraya sadece şunlar girer:
 | **Gallows Speaker** *(Darağacının Sözcüsü)* | 5 *(5×L3; full-strength = CR 6)* | Planar (Shadowfell), Urban (Kırıkbağ, Ravonia) | Ravenloft uyarlaması — Kırıkbağ Dikişi'nden sızan son-söz toplayıcı | [gallows-speaker.md](gallows-speaker.md) *(statblock: [08-rules/homebrew/monsters/](../../08-rules/homebrew/monsters/gallows-speaker.md))* |
 | **Bearfolk Warden** *(Kuyu Bekçisi)* | 3 | Arctic (Charaxis — Ay Kuyusu Katedrali) | Kuyunun ham büyüsüyle değişmiş kayıp sefer madencileri | [bearfolk-warden.md](bearfolk-warden.md) |
 | **Vethrisk** *(Minik — Young White Dragon)* | 6 | Arctic (Charaxis — Black Still, Ninni Gölü) | SRD white dragon; Calith'in ninnisiyle 74 yıl yarı uykuda kalmış birey | [vethrisk.md](vethrisk.md) |
+| **Hollum** *(cyclops çoban)* | 9 | Coastal, Mountain (Onewatch, Güney Takımadası) | FR cyclops; halflingleri sürüsü sayan, gözü sönen birey | [hollum.md](hollum.md) |
 | **the Tallyman** *(Sayman)* | 6 | Underdark (Charaxis — maden ağızları) | Kayıp imparatorluğun izleme matrisinin uzantısı | [the-tallyman.md](the-tallyman.md) |
 
 ## Nasıl Eklenir

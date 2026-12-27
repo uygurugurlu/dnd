@@ -223,4 +223,10 @@ Parti Wheatrest'ten sonra **Thornhold üzerinden** doğuya, [Calithra](../../03-
 - Parti bir kamptan sonra **Calithra**'ya vardı. Şehri güvenli bulunca **max ve ea basr** köylüleri aramak için geri döndü; han ve aysif şehirde.
 - Köylüler yolda **[Uykusuzlar](factions-in-play/the-unsleeping/README.md)** ile karşılaştı — Calithra'da yaşayan dört Karsovyalı Helm muhafızı. Hikâyeyi dinlediler; partiye **husumetliler.**
 
-⏳ Sıradaki session: [Uykusuz Gözler](sessions/session-01-uykusuz-gozler.md)
+## Savaş yılları — partinin gemisi
+
+> DM bildirimi, 2026-12-27.
+
+- Parti bir **sailing ship** aldı. ⬜ *(kimden, kaça, adı, tayfası)*
+
+⏳ DM notları: [Partinin Gemisi](party-ship.md) · Session: [Uykusuz Gözler](sessions/session-01-uykusuz-gozler.md)

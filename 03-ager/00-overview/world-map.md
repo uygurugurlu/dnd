@@ -124,7 +124,12 @@ Ovaları'ndan Nethryn'e, oradan Ravonia şehrine iniyor.
 | **Anchorrest** | Güneybatı; limanında gemi | [→](../continents/south-archipelago/anchorrest.md) |
 | **Brinefield** | Güneydoğu; uzun ince ada, limanında gemi | [→](../continents/south-archipelago/brinefield.md) |
 | **Windfall** | Güney; volkanik tepeler | [→](../continents/south-archipelago/windfall.md) |
-| İsimsiz adalar | 8+ | ⬜ |
+| **Ebbhollow** *(haritada isimsiz)* | Anchorrest–Brinefield arası; **gelgit kasabası**, iki halk aynı evlerde | [→](../continents/south-archipelago/ebbhollow.md) |
+| **Coilhaven** *(haritada isimsiz)* | Brinefield'in güneybatısı; **yılan derisinden köy** | [→](../continents/south-archipelago/coilhaven.md) |
+| **Onewatch** *(haritada isimsiz)* | Windfall'ın güneybatısı; **bulut koyunları** ve bir cyclops | [→](../continents/south-archipelago/onewatch.md) |
+| **Wreckwood** *(haritada isimsiz)* | Güneyin en büyüğü; **batan gemiler ağaç olur** | [→](../continents/south-archipelago/wreckwood.md) |
+| **Larkholm** *(haritada isimsiz)* | Wreckwood'un doğusu; **sözler kuş olur**, yalan siyah doğar | [→](../continents/south-archipelago/larkholm.md) |
+| **Wanderback** *(haritada isimsiz)* | Uzak güneydoğu; **yürüyen ada** | [→](../continents/south-archipelago/wanderback.md) |
 
 ---
 
@@ -162,7 +167,7 @@ Geçmek için şifre **ve** yetki gerekir.
 ## Doldurulacaklar
 
 - [ ] İsimsiz Karsovia yerleşimleri (8+)
-- [ ] İsimsiz takımada adaları (8+)
+- [x] ~~İsimsiz takımada adaları~~ → **altı ada adlandırıldı** (2026-12-27)
 - [ ] Ejderha/deniz yılanı işaretlerinin anlamı
 - [ ] "Barslav" etiketinin doğru okunuşu
 - [ ] Dağ silsilelerinin, nehirlerin ve göllerin adları (haritada etiketsiz)

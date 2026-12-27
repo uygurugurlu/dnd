@@ -237,6 +237,12 @@ tablosunda görünüş, tik ve istek yazılı.
 | **Anchorrest** | kayıtsız liman | 6 | [→](../03-ager/continents/south-archipelago/anchorrest.md#npcler) |
 | **Brinefield** | tuzla adası | 6 | [→](../03-ager/continents/south-archipelago/brinefield.md#npcler) |
 | **Windfall** | volkanik bağ adası | 6 | [→](../03-ager/continents/south-archipelago/windfall.md#npcler) |
+| **Ebbhollow** | gelgit kasabası | 3 | [→](../03-ager/continents/south-archipelago/ebbhollow.md#npcler) |
+| **Coilhaven** | yılan derisi köyü | 3 | [→](../03-ager/continents/south-archipelago/coilhaven.md#npcler) |
+| **Onewatch** | cyclops çobanın adası | 3 | [→](../03-ager/continents/south-archipelago/onewatch.md#npcler) |
+| **Wreckwood** | gemi ağaçları | 3 | [→](../03-ager/continents/south-archipelago/wreckwood.md#npcler) |
+| **Larkholm** | kuş sözler adası | 3 | [→](../03-ager/continents/south-archipelago/larkholm.md#npcler) |
+| **Wanderback** | yürüyen ada | 3 | [→](../03-ager/continents/south-archipelago/wanderback.md#npcler) |
 
 ### ⚒️ Yerleşime bağlı olmayanlar
 

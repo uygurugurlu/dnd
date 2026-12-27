@@ -350,7 +350,12 @@ Harita anahtarı: [`03-ager/00-overview/world-map.md`](../03-ager/00-overview/wo
 - [ ] **Ejderha ve deniz yılanı işaretleri:** mor ejderha (Ravonia güneydoğu açıkları),
       yeşil ejderha (Urkhal güneybatısı), kırmızı ejderha (Silvaerûn doğusundaki karlı
       dağlar), iki deniz yılanı (Mordavia körfezi, Brinefield güneybatısı).
-- [ ] **İsimsiz yerleşimler:** Karsovia kıtasında 8+, takımadada 8+ etiketsiz yer var.
+- [ ] **İsimsiz yerleşimler:** Karsovia kıtasında 8+ etiketsiz yer var. *(Takımadadaki altı isimsiz ada 2026-12-27'de adlandırıldı.)*
+- [x] ~~**Takımada adalarının adları onaylı mı?**~~ → ✅ **Evet**, 1493 işgalcileriyle birlikte *(DM onayı, 2026-12-27)*. Ebbhollow · Coilhaven · Onewatch · Wreckwood · Larkholm · Wanderback → [Güney Takımadası](../03-ager/continents/south-archipelago/README.md)
+- [ ] **Takımada, 1495:** 1493'teki işgallerden hangisi sürüyor? Roger'ın limanlarını (Anchorrest, Brinefield, Windfall) etkiler → [arc](../06-campaigns/chains-of-the-burning-compact/arcs/south-archipelago-1493/README.md)
+- [x] ~~**Çapa, kızıl gök ve esir hattı kanon olsun mu?**~~ → ✅ **Evet** *(DM onayı, 2026-12-27)*
+- [ ] **Çapayı kim attı, neden?** Anchorrest'in altındaki kaplumbağayı biri bilerek bağladı → [arc](../06-campaigns/chains-of-the-burning-compact/arcs/south-archipelago-1493/README.md#adaları-bağlayan-üç-ip)
+- [ ] **Brinefield'de ağaç var mı?** Dosya *ağaç yok, tepe yok* diyor; harita adayı ağaçlı ve tepeli çiziyor
 - [ ] **"Barslav"** etiketi doğru okundu mu? (Karsovia doğu-ortası)
 - [ ] **Stone Ravon mu, Stone Raven mı?** Harita "Ravon", notlar "Raven".
 - [ ] **Dağ silsileleri, nehirler, göller ve büyük körfez** haritada etiketsiz.
@@ -537,9 +542,11 @@ Ana dosya: [`03-ager/planar-sites/portal-network.md`](../03-ager/planar-sites/po
 - [ ] Köylüler **tohumları** gördü mü?
 - [ ] [04-road-ambush.md](../06-campaigns/chains-of-the-burning-compact/arcs/calithra-1493/04-road-ambush.md) pusuyu "3. gün, Kırık Köprü" diye anlatıyor; oyunda **Thornhold'un önünde** oldu — dosya oynanmış hâline göre güncellenecek
 - [ ] CotBC session numarası: repoda ilk kayıt **01** oldu; gerçek sayıya göre yeniden adlandırılsın mı?
-- [ ] **Ruuk'un teslim noktası** (imp'e esir verdiği koy) neresi? · Kürek bankında **köylüler** var mı (Bettony/Nim)?
+- [ ] **Ruuk'un teslim noktası** (imp'e esir verdiği koy) neresi? *(Sonraki durak belli: [Larkholm](../06-campaigns/chains-of-the-burning-compact/arcs/south-archipelago-1493/README.md#larkholm).)* · Kürek bankında **köylüler** var mı (Bettony/Nim)?
 - [ ] **Kör Gözcü Kulesi** dünya dosyasına (Calithra çevresi) site olarak eklensin mi?
 - [ ] Tekne kuralları: Necrotic/Radiant ahşaba yarı — masa kuralı, onay?
+- [ ] **Partinin sailing ship'i** *(alındı, DM 2026-12-27)*: kimden, kaça, adı, belgesi, tayfası? → [Partinin Gemisi](../06-campaigns/chains-of-the-burning-compact/party-ship.md)
+- [ ] Tekne kuralları: kuşatma silahının ×2'si DT kontrolünden önce mi, sonra mı? *(öneri: önce ×2)*
 - [ ] **Ilmater'in Sessiz Zinciri** ve Surfwale kaptanı **Alwin Brackwater**'ın 1493 hâli için dosya yok
 
 ## Session 05 — Kapağın Altı *(prep, 2026-11-05)*

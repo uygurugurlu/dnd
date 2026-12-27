@@ -11,7 +11,7 @@ level_at_end: ⬜
 players_present: [max, han, ea basr, aysif]
 status: prep
 tags: [session, prep, calithra, boat, unsleeping, helm, rival-party, villagers, nethryn, wheatrest, capture]
-updated: 2026-11-08
+updated: 2026-12-27
 ---
 
 # Session — Uykusuz Gözler
@@ -19,6 +19,8 @@ updated: 2026-11-08
 **Yukarı:** [Oturumlar](README.md) · **Kampanya:** [Chains of the Burning Compact](../README.md) ·
 **Arc:** [Calithra, 1493](../arcs/calithra-1493/README.md) ([tekne satıcıları](../arcs/calithra-1493/01-boat-sellers.md) · [Gri Tuz](../arcs/calithra-1493/02-quest-grey-salt.md) · 🔒 [sırlar](../arcs/calithra-1493/03-secrets-dm-only.md)) ·
 **Rakip:** [Uykusuzlar](../factions-in-play/the-unsleeping/README.md) (🔒 [sırlar](../factions-in-play/the-unsleeping/05-secrets-dm-only.md))
+
+> ⛵ **2026-12-27:** Parti bir **sailing ship** aldı. §4, §7, §7b ve §8'deki keelboat varsayımları için → 🔒 [Partinin Gemisi](../party-ship.md)
 
 > 🎲 **Kısa DM notları.** `⬜` = senin slotun.
 > **Bu session'ın işi üç şey:** tekne almak · köylülerle bozuşmanın **bedelini** sahneye çıkarmak · Uykusuzlar'la yüzleşme (konuşma ya da savaş — savaşın kaybı **esaret**).
@@ -482,7 +484,7 @@ Uykusuzlar'ı müttefik yapmak bir kampanya **ödülüdür** — dört seviye-9,
 | Kaç köylü Calithra'ya vardı | ⬜ |
 | Gaurok'a nasıl davranıldı | ⬜ |
 | Zone of Truth kabul edildi mi / cevaplar | ⬜ |
-| Hangi tekne, kaç gp | ⬜ |
+| Hangi tekne, kaç gp | **Sailing ship** · ⬜ gp · ⬜ kimden |
 | Gri Tuz: kim temizledi | ⬜ |
 | Yüzleşme sonucu | ⬜ |
 | Portent zarları (Sylvaine) | 🎲 ___ 🎲 ___ |

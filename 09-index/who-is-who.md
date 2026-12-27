@@ -3,7 +3,7 @@ type: meta
 title: Kim Kimdir
 canon: mixed
 status: usable
-updated: 2026-12-16
+updated: 2026-12-27
 ---
 
 # Kim Kimdir
@@ -61,6 +61,8 @@ updated: 2026-12-16
 | [Ocakbaşı Geyren](../05-characters/npcs/minor/geyren.md) | Wheatrest demircisi, Ocak 152; savaş yıllarında Mühürlü (CR 6) | **→** |
 | [Vorga Yarıkdil](../05-characters/npcs/minor/vorga-split-tongue.md) | Kırık Boynuz reisi, possessed; Nethryn kafilesine pusu (CR 6) | **→** |
 | [Ruuk Tuzdiş](../05-characters/npcs/minor/ruuk-tuzdis.md) | Ork korsan kaptan, *Demir Halka*; Kırık Boynuz sürgünü, Lejyon'a esir satıyor (CR 6) | **→** |
+| [Hollum](../02-lore/bestiary/hollum.md) | Cyclops çoban, [Onewatch](../03-ager/continents/south-archipelago/onewatch.md); kırk halflingi bırakmıyor (CR 9) | **→** |
+| Takımada işgalcileri — Teague Morland · Isaura Venn · Uurax · Vesper Crael · Cass Orlen · Mordrin · Selvara Thun | Yedi adanın işgalci liderleri, 1493 (resmî statblock'larla) | [**→**](../06-campaigns/chains-of-the-burning-compact/arcs/south-archipelago-1493/README.md) |
 | [Kâtip Skarvaine](../05-characters/npcs/minor/skarvaine.md) | Bel'in 3. Lejyon kâtibi; Old Fenrick'in bedeninde (CR 8) | **→** |
 
 ## Henüz dosyası olmayanlar

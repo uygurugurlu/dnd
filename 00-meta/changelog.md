@@ -1,7 +1,7 @@
 ---
 type: meta
 title: Değişiklik Kaydı
-updated: 2026-12-16
+updated: 2026-12-27
 ---
 
 # Değişiklik Kaydı
@@ -10,6 +10,14 @@ Evrende ne zaman ne değişti. Her önemli ekleme/karar buraya bir satır.
 Format: `- **YYYY-MM-DD** — açıklama. (etkilenen dosyalar)`
 
 ## 2026
+
+- **2026-12-27** — ✅ **Güney Takımadası kanon** (DM onayı): dokuz adanın adı, harikası, 1493 işgalcileri ve adaları bağlayan üç ip (çapa, kızıl gök, esir hattı). 1495 durumu ve çapayı kimin attığı açık.
+
+- **2026-12-27** — 🏝️ **Güney Takımadası yazıldı: dokuz ada, dokuz harika** (DM isteği). Haritadaki altı isimsiz ada adlandırıldı: [Ebbhollow](../03-ager/continents/south-archipelago/ebbhollow.md), [Coilhaven](../03-ager/continents/south-archipelago/coilhaven.md), [Onewatch](../03-ager/continents/south-archipelago/onewatch.md), [Wreckwood](../03-ager/continents/south-archipelago/wreckwood.md), [Larkholm](../03-ager/continents/south-archipelago/larkholm.md), [Wanderback](../03-ager/continents/south-archipelago/wanderback.md). Anchorrest, Brinefield ve Windfall'a birer harika eklendi. 1493 işgalleri: [CotBC arc'ı](../06-campaigns/chains-of-the-burning-compact/arcs/south-archipelago-1493/README.md). Yeni yaratık: [Hollum](../02-lore/bestiary/hollum.md), cyclops çoban (**CR 9**, doğrulamalı). (gazetteer, townsfolk, who-is-who, bestiary, dünya haritası, açık sorular)
+
+- **2026-12-27** — ⛵ **CotBC: parti bir sailing ship aldı** (DM bildirimi; satıcı, fiyat, ad ve tayfa ⬜). DM notları: [Partinin Gemisi](../06-campaigns/chains-of-the-burning-compact/party-ship.md) *(gemi kartı, tayfa ihtiyacı, kim ne yapar, Demir Halka uyarlaması, rotalar)*. (kampanya README, zaman çizelgesi, Uykusuz Gözler, Demir Halka, açık sorular)
+
+- **2026-12-16** — 🏠 Ninni Gölü VTT sahnesinde Calith'in evinin içi yeniden kuruldu. Yerleşim: [Session 08 · VTT sahnesi](../06-campaigns/new-campaign/sessions/session-08-kisas.md#vtt-sahnesi).
 
 - **2026-12-16** — 🎭 **DM kanonu: [Meczup](../05-characters/npcs/minor/notch.md) tanrıça [Leira](../02-lore/pantheon/faerunian/leira.md)'nın bir parçası,** shapeshifter'ların ortak aklı da onun dağılmış zihni. Leira 1494'te, duvar inerken kendini bilerek parçaladı. Yeni tanrı dosyası ve yay: [Dağılan Akıl](../06-campaigns/new-campaign/arcs/scattered-mind.md). Session 09'a Calith'in Meczup sahnesi eklendi. (notch.md, Gwyndor DM notları, Ravonia Yolu, Session 03 notu, pantheon README'leri, açık sorular)
 

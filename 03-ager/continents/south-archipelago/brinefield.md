@@ -6,7 +6,7 @@ canon: homebrew
 status: usable
 tags: [brinefield, island, archipelago]
 source: Dünya haritası (07-maps/ager/world-ager-aeltharys.jpg)
-updated: 2026-08-30
+updated: 2026-12-27
 ---
 
 # Brinefield
@@ -38,6 +38,16 @@ temizlemeye başlar ve bu normal sayılır.
 
 Haritada adanın güneybatısında **bir deniz yılanı** çizili. Adalılar buna
 gülüyor. Ama kimse o tarafta balık tutmuyor.
+
+## Adanın harikası — Yarının göğü
+
+- **Basamak Havuzlar** şafakta, on dakika boyunca, o günün değil **ertesi günün göğünü** yansıtır: bulutu, fırtınayı, kuşu, dumanı.
+- Adalılar tuzu buna göre toplar ve yabancıya asla söylemez. Yabancı sorarsa *ayna iyi temizlenmiş* derler.
+- Havuzu en iyi çocuklar okur, çünkü beyaza en uzun onlar bakabilir.
+
+**Masada:** Şafakta havuza bakan ertesi günün havasını kesin bilir. Gökte görünecek büyük bir şey (duman, ejderha, filo ışığı) için Perception DC 14.
+
+**1493'te:** 🔒 [CotBC DM notları](../../../06-campaigns/chains-of-the-burning-compact/arcs/south-archipelago-1493/README.md#brinefield)
 
 ## Önemli Yerler
 

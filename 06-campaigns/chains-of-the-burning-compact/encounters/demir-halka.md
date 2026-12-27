@@ -10,7 +10,7 @@ sources:
   - "PHB 2024 — Mounts and Vehicles: Keelboat, Longship (AC, HP, Damage Threshold, speed, crew); Swimming; Vehicles (Water) proficiency"
   - "DMG 2024 — Siege Equipment: Ballista; XP Budget per Character"
   - "SRD 5.2 (CC-BY-4.0) — Commoner, Reef Shark, Suffocation, Knocking Out a Creature: https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.pdf"
-updated: 2026-11-08
+updated: 2026-12-27
 ---
 
 # Demir Halka — boğazda ork gemisi
@@ -54,6 +54,7 @@ updated: 2026-11-08
 
 | Alınan tekne | Fark |
 |---|---|
+| ⭐ **Sailing ship** *(partinin aldığı)* | HP **300**, DT **15**, 2 mph; **sığlığa giremez**, 3 başarının sonucu değişir → 🔒 [uyarlama](../party-ship.md#4-demir-halka-bu-gemiyle) |
 | ***Geç Kalan*** (Ketil) | Yukarıdaki gibi. **Gizli bölme** varsa (Gri Tuz ödülü) — biri saklanabilir |
 | ***Selma'nın İnadı*** (Tarv) | HP **60**, kovalamacada her başarısız dümen kontrolünde **ekstra** 1 başarısızlık |
 | Torc'un belgeli teknesi | Normal keelboat; donanma belgesi Ruuk'u **ilgilendirmez** |
@@ -209,7 +210,7 @@ mülteciler: Ravonyalı balıkçılar, iki Karsovyalı asker kaçağı, çocukla
 | **Kazandılar** | ⭐ ***Demir Halka*** **partinin** — bir **longship** (PHB liste 10,000 gp). Yürütmek için mürettebat lazım: **serbest kalan esirler** kürek çekebilir. Ravonia donanması (Ashby) bir longship'i **ister** — yeni bir pazarlık |
 | **Ruuk kaçtı** (daldı) | Bir gün geri gelir. Makbuzlar ve anahtarlar **güvertede** kaldı |
 | **Ruuk esir** | Sorgu: Vorga, imp, Skarvaine, teslim koyu. *Zone of Truth* yoksa Ruuk **fiyatla** konuşur |
-| **Kaybettiler** | ⛓ Kürek bankına zincirlenirler. Ruuk'un rotası: Calithra'nın güneyindeki koy → **imp'in teslim noktası** ⬜. aysif'in rünü → **Zariel fark eder** (partisini Bel'in hattına kaptırıyor) → kurtarma ya da pazarlık. *Sonraki session'ın tohumu* |
+| **Kaybettiler** | ⛓ Kürek bankına zincirlenirler. Ruuk'un rotası: Calithra'nın güneyindeki koy → **imp'in teslim noktası** ⬜ → [Larkholm](../arcs/south-archipelago-1493/README.md#larkholm). aysif'in rünü → **Zariel fark eder** (partisini Bel'in hattına kaptırıyor) → kurtarma ya da pazarlık. *Sonraki session'ın tohumu* |
 
 ### Ganimet
 

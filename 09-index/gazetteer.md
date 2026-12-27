@@ -104,7 +104,12 @@ Ager ve Charaxis'teki tüm yerler.
 | [Anchorrest](../03-ager/continents/south-archipelago/anchorrest.md) | Güneybatı; limanlı | **→** |
 | [Brinefield](../03-ager/continents/south-archipelago/brinefield.md) | Güneydoğu; limanlı | **→** |
 | [Windfall](../03-ager/continents/south-archipelago/windfall.md) | Güney; volkanik | **→** |
-| İsimsiz adalar (8+) | ⬜ | — |
+| [Ebbhollow](../03-ager/continents/south-archipelago/ebbhollow.md) | Anchorrest–Brinefield arası; **gelgit kasabası**, iki halk aynı evlerde | **→** |
+| [Coilhaven](../03-ager/continents/south-archipelago/coilhaven.md) | Brinefield'in güneybatısı; **yılan derisinden köy** | **→** |
+| [Onewatch](../03-ager/continents/south-archipelago/onewatch.md) | Windfall'ın güneybatısı; **bulut koyunları** ve bir cyclops | **→** |
+| [Wreckwood](../03-ager/continents/south-archipelago/wreckwood.md) | Güneyin en büyüğü; **batan gemiler ağaç olur** | **→** |
+| [Larkholm](../03-ager/continents/south-archipelago/larkholm.md) | Wreckwood'un doğusu; **sözler kuş olur**, yalan siyah doğar | **→** |
+| [Wanderback](../03-ager/continents/south-archipelago/wanderback.md) | Uzak güneydoğu; **yürüyen ada** | **→** |
 
 ## Ravonia Şehri — Mekânlar
 
