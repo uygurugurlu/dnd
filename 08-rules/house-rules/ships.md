@@ -197,7 +197,7 @@ Her teknenin bir **Aşınma** çizgisi var: **0'dan 4'e.** HP'den **ayrıdır** 
 | 💥 **Top** | Silahı **doldurur** (bir tam tur) | **Ateş:** dolu silahla bir atış. Atılan turda doldurulamaz, yani iki turda bir atış |
 | ⚔️ **Borda** | Ayaktaki **her 3 kişi, 1 sıradan düşmanı** (CR 1 ve altı) tutar | **Yaylım:** 60 ft içinde bir hedefe tek zar, **+4**. İsabet: ayaktaki kişi başına **3 Piercing** |
 
-- **Top kolunda ballista varsa** her tur dolar ve atar.
+- **Top kolunda ballista varsa** her tur dolar ve atar. **Silah yoksa** kol rutin yapmaz; emirle elindeki menzilli silahı ya da patlayıcıyı kullanır.
 - **Tutulan düşman** PC'lere saldırmaz, PC'ler ona saldırabilir. Turun sonunda her biri için **d6:** 1–2 → bir tayfa düşer · 3–5 → sürüyor · 6 → düşman düşer.
 - **Kaptan'ın Advantage'ı** (turda bir, DC 12) bir emre de verilebilir.
 - **PC dümene ya da topa kendi geçerse** normal kural işler: kendi Action'ı, kendi zarı. O kola ayrıca emir verilmez.

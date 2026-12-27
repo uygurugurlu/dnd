@@ -30,7 +30,7 @@ updated: 2026-12-27
 | **Ödenen** | ⬜ *(liste 10,000 gp · Calithra 1493'te 20,000)* |
 | **Belgesi** | ⬜ var / yok |
 | **Tayfası** | **16 kişi** → [Mürettebat](../../05-characters/npcs/minor/skilla-crew/README.md) |
-| **Topu** | ⬜ kaç tane? |
+| **Topu** | **Yok** |
 | **Rota** | ⬜ |
 
 ---
@@ -47,7 +47,7 @@ updated: 2026-12-27
 | **≤ 75** | Su alıyor | Ayrıca her tur 1d6 HP. Bir kişi Action, Athletics DC 10 → o tur durur |
 | **0** | Batıyor | 1d4 **dakika** |
 
-- **Silah** ⬜: bir **top** *(öneri)*. Ajdar ile Raurrrrrrrrrrr topçu ve barutçu, ama geminin topu kayıtta yoktu. [Kuralı](../../08-rules/house-rules/ships.md#kuşatma-silahları-dmg-2024): +6, 8d10, gemiye ×2 = ort. **88**. 300 HP'lik bir gemi dört isabette batar; cephane say *(öneri: 6 atışlık barut)*.
+- **Topu yok** *(DM, 2026-12-27)*. Başka silahı da kayıtta yok. İlk silah *Demir Halka*'nın ballista'sı olabilir: sökülürse Top kolu onu **her tur** atar (+6, 3d10, gemiye ×2).
 - **Küreği yok** *(öneri)*: ölü sakinde yol almaz. Athletics DC 12 yine +10 ft verir, ama halat ve yelkenle.
 - **Sığlığa giremez** *(öneri)*: *Sığlığa Kaç* manevrası kapalı. Kıyıya rowboat'la çıkılır.
 - **Yelken** *(öneri)*: AC 12, HP 40, longship'le aynı.
@@ -80,15 +80,22 @@ Hepsi → [Skilla'nın mürettebatı](../../05-characters/npcs/minor/skilla-crew
 |---|---|:---:|
 | 🛞 **Dümen** (3) | Ali Kefal · Halit Kashmiri · Rick Halmor | **+6** |
 | ⛵ **Yelken** (2) | Tursunt'emel · Hüseyin | **+4** |
-| 💥 **Top** (3) | Ajdar Pekkan · Raurrrrrrrrrrr · Meczup | **+6** |
+| 💥 **Top** (3) | Ajdar Pekkan · Raurrrrrrrrrrr · Meczup | **Top yok:** aşağıdaki iki emirden biri |
 | ⚔️ **Borda** (8) | Pou Derinçek · 5 balina avcısı · Goliath · "Bülent Değil" | **+4**, isabet **24** hasar, 2 düşman tutar |
+
+**Top kolu, topsuz** *(öneri; silah bulunana kadar, rutini yok)*
+
+| Emir | Zar | Etki |
+|---|---|---|
+| **Barut paketi** *(Raurrrrrrrrrrr, günde 2)* | 30 ft, 5 ft yarıçap, Dex save **DC 11** | 5 (2d4) Fire, başarı yarı. Gövdeye işlemez (DT 15) ama güvertede ya da yelkende [**yangın**](../../08-rules/house-rules/ships.md#-yangın) başlatır |
+| **Nişan** *(Ajdar)* | **+4**, 80/320 ft | 6 (1d8 + 2) Piercing. Dümenciyi, davulcuyu, kaptanı hedefler |
 
 **Günde bir kez** *(emre eklenir)*
 
 | Kim | Ne |
 |---|---|
-| **Ajdar** | Iskalayan top atışını yeniden atar |
-| **Raurrrrrrrrrrr** | Top iki tur üst üste atar. İkinci atışta nat 1 → top bozulur |
+| **Ajdar** | Iskalayan kuşatma silahı atışını yeniden atar *(silah bulununca)* |
+| **Raurrrrrrrrrrr** | Top iki tur üst üste atar *(yalnız top bulunursa)* |
 | **Pou** | Yaylım isabet ederse hedef **60 ft halatla** gemiye bağlanır *(AC 13, HP 10; Athletics DC 12)* |
 | **Halit'in papağanı** | Bir düşmanın bir saldırısına Disadvantage |
 | **Goliath** *(sınırsız)* | Emir beklemez. Savaş başlarken ve her patlamada **d6: 1–2** → en yakın düşmana ateş eder (+3, 6 hasar). Düşman yoksa en yakın eşyaya: ateşkes görüşmesi böyle bozulur |
@@ -157,7 +164,7 @@ Repoda satılık bir sailing ship yoktu. Oynanan satırı işaretle:
 - **Bordalama** *(öneri)*. Partinin bordası daha yüksek. İskele kurulana kadar tırmanış: Athletics DC 12. İskeleyi düşürmek ilk dalgayı böler.
 - **Tayfa** [dört kolla](../../08-rules/house-rules/ships.md#tayfa-savaşta--dört-kol) oynar. Borda kolu 2 raider tutar. Raider'ın sürüklediği tayfa **düşmüş** sayılır, ama *Demir Halka*'da esirdir.
 - **Tayfanın morali.** 9+ kişi düşer ya da gövde ≤ 75 olursa Kaptan Cha **DC 13** atar.
-- **Kuvvet.** 7,500 XP aynen kalır. Mürettebat ve top partiyi güçlendirir: **+2 Raider** ekle → 7,900 (High 8,400).
+- **Kuvvet.** 7,500 XP aynen kalır. Mürettebat partiyi güçlendirir; sert istersen **+2 Raider** ekle → 7,900 (High 8,400).
 - **Kazanırlarsa** iki gemileri olur, ama tek tayfaları: longship 40 kürekçi ister. Birini seçer, satar ya da Ashby'ye verirler.
 
 > ⬜ **Karar bekliyor:** Kuşatma ×2'si DT'den önce mi? *Önce ×2* ise ballista bu gövdeyi isabetlerin ~%96'sında deler (ort. 33). *Önce DT* ise ~%65'inde. Öneri: **önce ×2.**
@@ -206,7 +213,6 @@ Hava (d20) → 🧭 Rota → 👁 Ufuk → 🔨 Bakım, 🍲 Kumanya. [Tablolar]
 ## 7. Masadan önce karar ver
 
 - [ ] Gemi kimden, kaça alındı? Belgesi var mı?
-- [ ] Skilla'da kaç top var, kaç atışlık barut?
 - [ ] Pou'nun tayfası kişi başı 5 gp mi, beşi toplam 5 gp mi?
 - [ ] Raurrrrrrrrrrr, Ajdar, Ali, Halit ve Meczup'un türü ne?
 - [ ] Uykusuzlar'la yüzleşme oynandı mı, nasıl bitti?

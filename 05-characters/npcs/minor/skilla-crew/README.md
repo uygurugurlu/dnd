@@ -30,12 +30,12 @@ On bir isim + Pou'nun beş adamı = **16 kişi.** Partiyle **20**: sailing ship'
 | **Pou Derinçek** | Dragonborn, yeşil · 1/2 | Balina avcısı, balina gemilerinde çalışmış. Mızrak atan bir silahı var | Pullarında eski halat yanıkları | ⚔️ Borda kolunun başı. Zıpkını hedefi 60 ft halatla bağlar |
 | **Pou'nun tayfası** ×5 | ⬜ · 1/8 | Savaşçı balina avcıları | Hepsinde aynı düğümlü bilek ipi | ⚔️ Borda |
 | **"Bülent Değil"** | Aasimar · 1/4 | Şarap ve bira tüccarı, malının ilk müşterisi. Yumruk dövüşçüsü. Arada titreme nöbeti geçirir | Kırık burun, kulağının arkasında mantar tıpa | ⚔️ Borda. Günde bir kez eliyle iyileştirir |
-| **Raurrrrrrrrrrr** | ⬜ · 1/4 | Barutçu. Yalnız *"raaaurrrrrrr"* der | Kaşları yok, kolları is içinde | 💥 Topu doldurur. İki barut paketi atar |
-| **Ajdar Pekkan** | ⬜ · 1/4 | Okumuş, çok entelektüel; kimya bilir. Nişancı | Lekesiz eldivenler, güvertede kitap | 💥 Topu nişanlar. Günde bir ıskayı yeniden atar |
+| **Raurrrrrrrrrrr** | ⬜ · 1/4 | Barutçu. Yalnız *"raaaurrrrrrr"* der | Kaşları yok, kolları is içinde | 💥 Günde iki barut paketi atar. Silah bulunursa doldurur |
+| **Ajdar Pekkan** | ⬜ · 1/4 | Okumuş, çok entelektüel; kimya bilir. Nişancı | Lekesiz eldivenler, güvertede kitap | 💥 Arbaletle subay avlar. Silah bulunursa nişanlar |
 | **Ali Kefal** | ⬜ · 1/8 | Yaşlı dümenci, ehliyeti var. Çok konuşamaz | Ehliyeti boynunda, muşamba kılıfta | 🛞 Dümen **+6**, sabit **16**: fırtına DC 15'i kendiliğinden tutar |
 | **Halit Kashmiri** | ⬜ · 1/8 | Haritadan anlar. Konuşamaz; omzundaki papağan onun yerine konuşur | Papağan ondan bir adım önce bakar | 👁 Gözcü, sabit **14**. Rick'in yedeği |
 | **Meczup** | ⬜ · 1/8 | Evsiz | Üst üste üç palto | 💥 Top kolunun üçüncüsü: taşır, siler, iter |
-| **Goliath** | Goliath · 1/2 | Eskiden gulagdaymış. Yalnız *"Goliath"* der. Travması var, sesle tetiklenir, ilk ateşi o açar | Bileklerinde solmuş kelepçe izi | ⚔️ Borda. **Toptan uzak dursun** |
+| **Goliath** | Goliath · 1/2 | Eskiden gulagdaymış. Yalnız *"Goliath"* der. Travması var, sesle tetiklenir, ilk ateşi o açar | Bileklerinde solmuş kelepçe izi | ⚔️ Borda. **Patlamadan uzak dursun** |
 
 > **Bu Meczup başka biri.** New Campaign'deki [Çentik](../notch.md)'e 1495'te "Meczup" deniyor. Buradaki, 1493'te Skilla'da çalışan evsiz bir tayfa.
 
@@ -70,6 +70,7 @@ On bir isim + Pou'nun beş adamı = **16 kişi.** Partiyle **20**: sailing ship'
 
 ## Eksikler
 
+- **Top yok.** Gemide iki topçu var, silah yok. İkisi de her limanda top sorar *(öneri)*.
 - **Marangoz yok.** Tursunt'emel yelkeni onarır, gövdeyi onaramaz. Delik ve HP tamiri bir PC'ye ya da kiralık ustaya kalır.
 - **Hekim yok.** Düşen tayfaya parti bakar.
 - **Yedek yok.** Biri yatağa düşerse tayfa 19 olur ve yolculuk hızı **yarıya** iner. İki üç acemi (günde 2 sp) bunu çözer.
