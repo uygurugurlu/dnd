@@ -25,7 +25,7 @@ updated: 2026-12-27
 | **Parti** | max (Maximus Legroom) · han · ea basr · aysif *(öldü → Cyric aldı → **Zariel'in sözleşmesiyle Cyric bağı kesildi**, göğsünde Zariel'in rünü)* — **seviye 8** |
 | **Bölüm** | Chapter 1 — Ravonia |
 | **Son bilinen konum** | **1493, Calithra.** han ve aysif şehirde; max ve ea basr köylüleri aramak için geri döndü. Büyük hedef: Silvaerûn (3. tohum) |
-| **Gemi** | Parti bir **sailing ship** aldı *(DM, 2026-12-27)* → 🔒 [Partinin Gemisi](party-ship.md) |
+| **Gemi** | ***Skilla***, sailing ship *(DM, 2026-12-27)* → 🔒 [gemi notları](party-ship.md) · [mürettebat](../../05-characters/npcs/minor/skilla-crew/README.md) |
 
 ## Adın Anlamı
 
@@ -41,11 +41,13 @@ yanan bir sözleşmenin (*burning compact*) zincirleri.
 | Dosya | Ne |
 |---|---|
 | [03-timeline.md](03-timeline.md) | ★ **Ana olay akışı** — şu ana kadar olan her şey |
-| [party-ship.md](party-ship.md) | 🔒 ★ **Partinin Gemisi** — sailing ship: kart, tayfa, kim ne yapar, Demir Halka uyarlaması |
+| [party-ship.md](party-ship.md) | 🔒 ★ **Skilla** — partinin gemisi: kart, savaş kolları, giderler, Demir Halka uyarlaması |
 | [scenes-aysif-canlandirma.md](scenes-aysif-canlandirma.md) | Aysif'in ölümü: Kelemvor → Tempus → **Cyric** |
 | [encounters/](encounters/README.md) | Savaş ve karşılaşmalar |
 | [encounters/wheatrest-heist/](encounters/wheatrest-heist/README.md) | ★ **Sıradaki session:** Smith Sarayı soygunu (lvl 8) — statblock'lar + loot |
 | [arcs/calithra-1493/](arcs/calithra-1493/README.md) | ★ **Sıradaki session:** Thornhold → Calithra; tekne satıcıları + Gri Tuz batığı görevi |
+| [encounters/sea-creatures-1493.md](encounters/sea-creatures-1493.md) | 🔒 ★ **Deniz Yaratıkları:** 11 karşılaşma, basitten zora |
+| [arcs/stone-ravon-1493/](arcs/stone-ravon-1493/README.md) | 🔒 ★ **Ravonia'nın limanı, 1493:** Karsovia ablukası |
 | [arcs/south-archipelago-1493/](arcs/south-archipelago-1493/README.md) | 🔒 ★ **Gemiyle güneye:** dokuz ada, çoğu işgal altında; Onewatch'ta bir cyclops |
 | [arcs/road-to-silvaerun/](arcs/road-to-silvaerun/README.md) | ★ **Soygundan sonra:** Silvaerûn yolu — orman (doğa), Charaxis kısa atlama, Nöbet'in elf yolu |
 | [factions-in-play/zhentarim-ravonia.md](factions-in-play/zhentarim-ravonia.md) | Zhentarim & Ilyon Verne |

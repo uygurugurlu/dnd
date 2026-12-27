@@ -11,6 +11,12 @@ Format: `- **YYYY-MM-DD** — açıklama. (etkilenen dosyalar)`
 
 ## 2026
 
+- **2026-12-27** — ⛵ **CotBC: Skilla ve mürettebatı** (DM isteği). On bir isim + beş balina avcısı, [statblock'larıyla](../05-characters/npcs/minor/skilla-crew/README.md) (CR 1/8–1/2). [Tekne Kuralları](../08-rules/house-rules/ships.md#tayfa-savaşta--dört-kol)'na **dört kol** ve **gemi topu** eklendi; tayfa savaşta tek tek oynanmaz.
+
+- **2026-12-27** — ⚓ **CotBC: Stone Ravon, 1493** (DM isteği). Ravonia limanı Karsovia ablukası altında: kim tutuyor, gemiyle nasıl girilir, altı günlük saat; taht boş, şehri konsey yönetiyor (DM kararı) → [DM notları](../06-campaigns/chains-of-the-burning-compact/arcs/stone-ravon-1493/README.md). Ayrıntılar öneri.
+
+- **2026-12-27** — 🐙 **CotBC: 11 fantastik deniz karşılaşması** (DM isteği), basitten zora → [Deniz Yaratıkları, 1493](../06-campaigns/chains-of-the-burning-compact/encounters/sea-creatures-1493.md). İki yeni yaratık, doğrulamalı: [False Harbor](../02-lore/bestiary/false-harbor.md) (**CR 10**) ve [Fleetback](../02-lore/bestiary/fleetback.md) (**CR 12**). Kalanı resmî SRD/MM yaratıkları.
+
 - **2026-12-27** — ✅ **Güney Takımadası kanon** (DM onayı): dokuz adanın adı, harikası, 1493 işgalcileri ve adaları bağlayan üç ip (çapa, kızıl gök, esir hattı). 1495 durumu ve çapayı kimin attığı açık.
 
 - **2026-12-27** — 🏝️ **Güney Takımadası yazıldı: dokuz ada, dokuz harika** (DM isteği). Haritadaki altı isimsiz ada adlandırıldı: [Ebbhollow](../03-ager/continents/south-archipelago/ebbhollow.md), [Coilhaven](../03-ager/continents/south-archipelago/coilhaven.md), [Onewatch](../03-ager/continents/south-archipelago/onewatch.md), [Wreckwood](../03-ager/continents/south-archipelago/wreckwood.md), [Larkholm](../03-ager/continents/south-archipelago/larkholm.md), [Wanderback](../03-ager/continents/south-archipelago/wanderback.md). Anchorrest, Brinefield ve Windfall'a birer harika eklendi. 1493 işgalleri: [CotBC arc'ı](../06-campaigns/chains-of-the-burning-compact/arcs/south-archipelago-1493/README.md). Yeni yaratık: [Hollum](../02-lore/bestiary/hollum.md), cyclops çoban (**CR 9**, doğrulamalı). (gazetteer, townsfolk, who-is-who, bestiary, dünya haritası, açık sorular)

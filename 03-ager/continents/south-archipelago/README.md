@@ -26,6 +26,8 @@ updated: 2026-12-27
 | **Larkholm** | Wreckwood'un doğusu; **sözler kuş olur**, yalan siyah doğar. 3 NPC | [→](larkholm.md) |
 | **Wanderback** | Uzak güneydoğu; **yürüyen ada**. 3 NPC | [→](wanderback.md) |
 
+🐙 **Bu sularda yaşayanlar:** [False Harbor](../../../02-lore/bestiary/false-harbor.md) *(Sahte Liman)* · [Fleetback](../../../02-lore/bestiary/fleetback.md) *(Filosırt)*
+
 🔒 **1493'te kim nereyi işgal ediyor:** [CotBC — Güney Takımadası, 1493](../../../06-campaigns/chains-of-the-burning-compact/arcs/south-archipelago-1493/README.md)
 
 > Haritada takımadanın iki yerinde **deniz yılanı** çizili — biri Brinefield'in

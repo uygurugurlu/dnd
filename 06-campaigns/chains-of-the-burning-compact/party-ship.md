@@ -1,20 +1,20 @@
 ---
 type: session-prep
-title: Partinin Gemisi — Sailing Ship (DM notları)
+title: Skilla — Partinin Gemisi (DM notları)
 campaign: Chains of the Burning Compact
 canon: homebrew
 visibility: dm
 status: usable
 level: 8
-tags: [dm-only, ship, sailing-ship, naval, crew, calithra, lovers-cut, cotbc]
+tags: [dm-only, skilla, ship, sailing-ship, naval, crew, calithra, lovers-cut, cotbc]
 sources:
   - "PHB 2024 — Mounts and Vehicles: Sailing Ship; Hirelings; Rations"
   - "Masa kuralları: 08-rules/house-rules/ships.md, 08-rules/house-rules/economy.md"
-  - "DM bildirimi, 2026-12-27: parti bir sailing ship aldı"
+  - "DM bildirimi, 2026-12-27: parti bir sailing ship aldı; adı Skilla, mürettebatı 11 isim + Pou'nun 5 kişilik tayfası"
 updated: 2026-12-27
 ---
 
-# Partinin Gemisi — Sailing Ship
+# Skilla — Partinin Gemisi
 
 > **[DM ONLY]** Oyunculara gösterilmez.
 
@@ -25,11 +25,12 @@ updated: 2026-12-27
 
 | | |
 |---|---|
-| **Adı** | ⬜ |
+| **Adı** | **Skilla** |
 | **Kimden, nasıl** | ⬜ → [§2](#2-kimden-aldılar) |
 | **Ödenen** | ⬜ *(liste 10,000 gp · Calithra 1493'te 20,000)* |
 | **Belgesi** | ⬜ var / yok |
-| **Tayfası** | ⬜ kaç kişi, usta mı acemi mi |
+| **Tayfası** | **16 kişi** → [Mürettebat](../../05-characters/npcs/minor/skilla-crew/README.md) |
+| **Topu** | ⬜ kaç tane? |
 | **Rota** | ⬜ |
 
 ---
@@ -46,41 +47,51 @@ updated: 2026-12-27
 | **≤ 75** | Su alıyor | Ayrıca her tur 1d6 HP. Bir kişi Action, Athletics DC 10 → o tur durur |
 | **0** | Batıyor | 1d4 **dakika** |
 
-- **Silahı yok.** Ballista ilk olarak *Demir Halka*'dan gelebilir.
+- **Silah** ⬜: bir **top** *(öneri)*. Ajdar ile Raurrrrrrrrrrr topçu ve barutçu, ama geminin topu kayıtta yoktu. [Kuralı](../../08-rules/house-rules/ships.md#kuşatma-silahları-dmg-2024): +6, 8d10, gemiye ×2 = ort. **88**. 300 HP'lik bir gemi dört isabette batar; cephane say *(öneri: 6 atışlık barut)*.
 - **Küreği yok** *(öneri)*: ölü sakinde yol almaz. Athletics DC 12 yine +10 ft verir, ama halat ve yelkenle.
 - **Sığlığa giremez** *(öneri)*: *Sığlığa Kaç* manevrası kapalı. Kıyıya rowboat'la çıkılır.
 - **Yelken** *(öneri)*: AC 12, HP 40, longship'le aynı.
 
-### Tayfa: asıl dert bu
+### Tayfa: on altı kişi
 
-Parti dört kişi. PC'ler tayfadan sayılırsa:
+Hepsi → [Skilla'nın mürettebatı](../../05-characters/npcs/minor/skilla-crew/README.md) · [statblock'lar](../../05-characters/npcs/minor/skilla-crew/statblocks.md)
 
-| Gemideki tayfa | Dışarıdan gereken | Hız |
-|---|---:|---|
-| 20+ | **16** | Tam: 30 ft · 48 mil/gün |
-| 10–19 | **6** | Yarı: 15 ft · 24 mil/gün |
-| 10'dan az | — | **Sadece sürüklenir** |
-
-| Günlük gider, Calithra | 16 kişi | 6 kişi |
+| Gider | Günde | Haftada |
 |---|---:|---:|
-| Usta denizci (2.4 gp) · her istasyon, sabit 13 | 38.4 gp | 14.4 gp |
-| Acemi (2 sp) · sadece Tayfa, sabit 10 | 3.2 gp | 1.2 gp |
-| Kumanya, PC'ler dâhil (kişi başı 7.5 sp) | 15 gp | 7.5 gp |
+| Ücret | 66 gp | **467 gp** *(Hüseyin'in 5 gp'si dâhil)* |
+| Kumanya, PC'ler dâhil, Hüseyin'le yarım | ~8 gp | ~58 gp |
 
-- Acemi DC 12'yi **tutturamaz**, su boşaltmaya (DC 10) yeter. Uzmanlık isteyen istasyonlar PC'lere kalır.
-- Calithra'da **acemi bol, usta yok**: ustaları donanma aldı.
-- 20 kişi, 10 gün: **200 kumanya = 150 gp.** Aşçı her akşam başarırsa yarısı.
+- **Tam 20 kişi, yedeksiz.** 19'a düşerse yolculuk yarı hız (24 mil/gün), 10'un altında gemi sürüklenir. Çare: 2–3 acemi, kişi başı 2 sp/gün.
+- **Marangoz ve hekim yok.**
 - Tersane: aşınma başına 1 gün + **100 gp**. HP için 20 HP/gün, 5 gp/HP *(liste fiyatı)*.
 
-### İstasyonlar
+### İstasyonlar ve kollar
 
-| İstasyon | Zar | Kim |
-|---|---|---|
-| ⚓ Kaptan | Cha, DC 12 → birine Advantage | ⬜ *(öneri: max)* |
-| 🛞 Dümenci | Dex (Vehicles [Water]) | ⬜ *(öneri: han)* |
-| 🧭 Navigatör | Wis (Survival) | ⬜ |
-| 👁 Gözcü | Wis (Perception) | ⬜ |
-| 🔨 Marangoz | Carpenter's Tools, DC 13 | ⬜ kiralık usta |
+| Gündelik istasyon | Kim | Sabit sonuç |
+|---|---|:---:|
+| ⚓ Kaptan | ⬜ PC *(öneri: max)* | Zar |
+| 🛞 Dümenci | Ali Kefal | 16 |
+| 🧭 Navigatör | Rick Halmor | 14 |
+| 👁 Gözcü | Halit Kashmiri + papağan | 14 |
+| 🍲 Aşçı | Hüseyin | 13 |
+| 🔨 Marangoz | ⬜ **boş** | — |
+
+| ⚔️ [Savaş kolu](../../08-rules/house-rules/ships.md#tayfa-savaşta--dört-kol) | Kim | Emir zarı |
+|---|---|:---:|
+| 🛞 **Dümen** (3) | Ali Kefal · Halit Kashmiri · Rick Halmor | **+6** |
+| ⛵ **Yelken** (2) | Tursunt'emel · Hüseyin | **+4** |
+| 💥 **Top** (3) | Ajdar Pekkan · Raurrrrrrrrrrr · Meczup | **+6** |
+| ⚔️ **Borda** (8) | Pou Derinçek · 5 balina avcısı · Goliath · "Bülent Değil" | **+4**, isabet **24** hasar, 2 düşman tutar |
+
+**Günde bir kez** *(emre eklenir)*
+
+| Kim | Ne |
+|---|---|
+| **Ajdar** | Iskalayan top atışını yeniden atar |
+| **Raurrrrrrrrrrr** | Top iki tur üst üste atar. İkinci atışta nat 1 → top bozulur |
+| **Pou** | Yaylım isabet ederse hedef **60 ft halatla** gemiye bağlanır *(AC 13, HP 10; Athletics DC 12)* |
+| **Halit'in papağanı** | Bir düşmanın bir saldırısına Disadvantage |
+| **Goliath** *(sınırsız)* | Emir beklemez. Savaş başlarken ve her patlamada **d6: 1–2** → en yakın düşmana ateş eder (+3, 6 hasar). Düşman yoksa en yakın eşyaya: ateşkes görüşmesi böyle bozulur |
 
 ---
 
@@ -108,16 +119,24 @@ Repoda satılık bir sailing ship yoktu. Oynanan satırı işaretle:
 | **[Ruuk Tuzdiş](../../05-characters/npcs/minor/ruuk-tuzdis.md)** — boynunda demir halka olan ork kaptan | Güneydeki koylar | Büyük gemi, çok baş. İlk geceyi bekler → [§4](#4-demir-halka-bu-gemiyle) |
 | **[Zariel](../../05-characters/npcs/major/zariel/README.md)** | aysif'in rünü | Rotayı izler. Parti haftalarca Silvaerûn'dan uzaklaşırsa rün acır |
 
-### Tayfa adayları
+### Mürettebattan çıkan ipler
+
+| Kim | İp |
+|---|---|
+| **Rick Halmor** | Soyadı, yeraltı kaçakçısı [Kont Edric Halmoor](../../05-characters/npcs/minor/edric-halmoor.md)'unkinden bir harf eksik. Akraba mı, yazım mı ⬜ |
+| **Goliath** | Gulag kimindi ⬜. *(Öneri: Karsovia'nın. [Stone Ravon](arcs/stone-ravon-1493/README.md) ablukasını görünce tek kelimesini ilk kez bağırır.)* |
+| **Pou Derinçek** | Balina avcısı [Filosırt](encounters/sea-creatures-1493.md#10--filosırt)'ı görürse peşine düşmek ister *(öneri)* |
+| **"Bülent Değil"** | Ambara kendi şarabını yüklemek ister. Ablukada bir fıçı şarap iyi rüşvettir. Neden "değil" ⬜ |
+| **Ajdar ve Raurrrrrrrrrrr** | Ravonia'da barut bilen iki kişi. Donanma duyarsa Ashby gemiyi değil **onları** ister *(öneri)* |
+
+### Yedek tayfa
 
 | Aday | Ne verir | Neye ikna olur |
 |---|---|---|
 | **Rıhtımdaki mülteciler** | Acemi; istediğin kadar | Para, yemek, güvenli bir kıyı |
-| **[Orrin ve Selma Tarv](arcs/calithra-1493/01-boat-sellers.md#4--orrin-ve-selma-tarv)** — 60'larında balıkçı çift | İki usta *(öneri)* | Denize dönmek istemiyorlar. Persuasion DC 16, kısa sefer ve dönüş sözü *(öneri)* |
-| **[Nethryn köylüleri](../../03-ager/continents/ravonia/villages/nethryn/README.md)** — Muhtar Halla, demirci Grimna, Peder Ossic | Acemi; Grimna tamire yardım eder *(öneri)* | ⭐ Önce [barışma](sessions/session-01-uykusuz-gozler.md#8-sonuçlar). Ossic kapıyı açar, Halla karar verir |
+| **[Orrin ve Selma Tarv](arcs/calithra-1493/01-boat-sellers.md#4--orrin-ve-selma-tarv)** — 60'larında balıkçı çift | İki usta *(öneri)* | Persuasion DC 16, kısa sefer ve dönüş sözü *(öneri)* |
+| **[Nethryn köylüleri](../../03-ager/continents/ravonia/villages/nethryn/README.md)** — Muhtar Halla, demirci Grimna, Peder Ossic | Acemi; Grimna **marangoz açığını** kapatır *(öneri)* | ⭐ Önce [barışma](sessions/session-01-uykusuz-gozler.md#8-sonuçlar). Ossic kapıyı açar, Halla karar verir |
 | ***Demir Halka*'nın 20 esiri** | Kürekten anlayan 20 kişi | Kurtarılırlarsa çoğu kalır *(öneri)* |
-
-> ⭐ **Bu gemi köylü ipini geri getirir.** Partinin 16 kişiye ihtiyacı var, köylülerin gidecek yere. Barışırlarsa tayfa çözülür; barışmazlarsa parti yabancılara muhtaç kalır, aralarına Torc'un ya da Bel'in kulağı girebilir.
 
 ---
 
@@ -136,9 +155,9 @@ Repoda satılık bir sailing ship yoktu. Oynanan satırı işaretle:
 
 - **Kovalamaca.** Sabit DC 14. Kürek satırını yelken ve halat diye oku.
 - **Bordalama** *(öneri)*. Partinin bordası daha yüksek. İskele kurulana kadar tırmanış: Athletics DC 12. İskeleyi düşürmek ilk dalgayı böler.
-- **Tayfa** `Commoner` (SRD), savaşmaz. 16 kişiden 7'si giderse gemi **yarı hıza** düşmüş, 11'i giderse **sürükleniyor** demektir.
-- **Tayfanın morali.** Yarıdan fazlası düşer ya da gövde ≤ 75 olursa Kaptan Cha **DC 13** atar.
-- **Kuvvet.** 7,500 XP aynen kalır. Sert istersen **+2 Raider** → 7,900 (High 8,400).
+- **Tayfa** [dört kolla](../../08-rules/house-rules/ships.md#tayfa-savaşta--dört-kol) oynar. Borda kolu 2 raider tutar. Raider'ın sürüklediği tayfa **düşmüş** sayılır, ama *Demir Halka*'da esirdir.
+- **Tayfanın morali.** 9+ kişi düşer ya da gövde ≤ 75 olursa Kaptan Cha **DC 13** atar.
+- **Kuvvet.** 7,500 XP aynen kalır. Mürettebat ve top partiyi güçlendirir: **+2 Raider** ekle → 7,900 (High 8,400).
 - **Kazanırlarsa** iki gemileri olur, ama tek tayfaları: longship 40 kürekçi ister. Birini seçer, satar ya da Ashby'ye verirler.
 
 > ⬜ **Karar bekliyor:** Kuşatma ×2'si DT'den önce mi? *Önce ×2* ise ballista bu gövdeyi isabetlerin ~%96'sında deler (ort. 33). *Önce DT* ise ~%65'inde. Öneri: **önce ×2.**
@@ -162,12 +181,14 @@ Repoda satılık bir sailing ship yoktu. Oynanan satırı işaretle:
 | **Kuzey**, boğazdan | Silvaerûn yönü | [Northcurrent](../../03-ager/continents/ravonia/sites/northcurrent.md) ile [Surfwale](../../03-ager/continents/karsovia/sites/surfwale.md) arasından geçer: aktif cephe, iki kale de gemiyi görür |
 | **Doğu**, karşı kıyı | Surfwale, K-1 kapısı | Ravonia'dan gelen büyük gemi **düşman** sayılır |
 | **Güney** → 🔒 [ada ada notlar](arcs/south-archipelago-1493/README.md) | [Anchorrest](../../03-ager/continents/south-archipelago/anchorrest.md), [Brinefield](../../03-ager/continents/south-archipelago/brinefield.md) | Haritada güneydoğu açığında mor ejderha, Brinefield'in güneybatısında deniz yılanı. Silvaerûn'dan uzak: rün |
-| **Güneyden batıya** | [Stone Ravon](../../03-ager/continents/ravonia/sites/stone-raven.md): Ravonia şehrinin limanı, R-3 kapısı | Uzun yol. Donanma belge sorar |
+| **Güneyden batıya** | [Stone Ravon](../../03-ager/continents/ravonia/sites/stone-raven.md): Ravonia şehrinin limanı, R-3 kapısı → 🔒 [liman, 1493](arcs/stone-ravon-1493/README.md) | **Karsovia ablukası.** İçeride liman komutanı gemiye el koymak ister |
 
 - **Süre:** mil ÷ 48. Mesafeler haritada ölçülmedi ⬜.
 - **Silvaerûn'a denizden varılır mı** ⬜: [ada mı](../../03-ager/continents/ravonia/regions/silvaerun/README.md#açık-sorular) sorusu artık acil.
 
 ### Denizde bir gün
+
+🐙 **Yolda ne çıkar:** [Deniz Yaratıkları, 1493](encounters/sea-creatures-1493.md)
 
 Hava (d20) → 🧭 Rota → 👁 Ufuk → 🔨 Bakım, 🍲 Kumanya. [Tablolar](../../08-rules/house-rules/ships.md#2-denizde-bir-gün)
 
@@ -184,8 +205,10 @@ Hava (d20) → 🧭 Rota → 👁 Ufuk → 🔨 Bakım, 🍲 Kumanya. [Tablolar]
 
 ## 7. Masadan önce karar ver
 
-- [ ] Gemi kimden, kaça, hangi adla alındı? Belgesi var mı?
-- [ ] Tayfa hazır mı geldi, parti mi toplayacak?
+- [ ] Gemi kimden, kaça alındı? Belgesi var mı?
+- [ ] Skilla'da kaç top var, kaç atışlık barut?
+- [ ] Pou'nun tayfası kişi başı 5 gp mi, beşi toplam 5 gp mi?
+- [ ] Raurrrrrrrrrrr, Ajdar, Ali, Halit ve Meczup'un türü ne?
 - [ ] Uykusuzlar'la yüzleşme oynandı mı, nasıl bitti?
 - [ ] Rota neresi? Silvaerûn'a denizden varılıyor mu?
 - [ ] Kuşatma ×2'si DT'den önce mi, sonra mı?

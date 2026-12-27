@@ -53,6 +53,8 @@ updated: 2026-12-27
 - **Ravonia güneyindeki mor ejderha** işareti bu yolun üstünde: ⬜ ne olduğu yazılmadı.
 - **aysif'in rünü:** gidiş dönüş 16 günü geçer. Zariel Silvaerûn'dan uzaklaşıldığını [görür](../../encounters/wheatrest-heist/03-secrets-dm-only.md#amulet-ve-rün).
 
+🐙 **Yolda ne çıkar:** [Deniz Yaratıkları](../../encounters/sea-creatures-1493.md), 11 karşılaşma, basitten zora.
+
 **İlk durak önerisi:** Brinefield (kıtaya en yakın), sonra Coilhaven ya da Ebbhollow. Onewatch, Wreckwood ve Larkholm arkadan gelir. Anchorrest her zaman güvenli liman.
 
 ---

@@ -8,8 +8,9 @@ sources:
   - "PHB 2024 — Mounts and Vehicles: Airborne and Waterborne Vehicles (speed, crew, passengers, cargo, AC, HP, Damage Threshold); Vehicles (Water) tool; Carpenter's Tools, Navigator's Tools; Travel Pace"
   - "DMG 2024 — Siege Equipment (Ballista, Mangonel); Objects (AC, HP, Damage Threshold, Immunities); Chases"
   - "SRD 5.2 (CC-BY-4.0) — Objects, Damage Threshold, Help action, Swimming, Suffocation: https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.pdf"
+  - "DM isteği, 2026-12-27: tayfanın savaşta toplu yönetilmesi (dört kol); gemi topu"
   - "DM isteği, 2026-11-08: basit tekne yönetimi (hangi görev hangi zarı atar), bakım, tekne savaşı (hasar ve can nasıl hesaplanır)"
-updated: 2026-11-08
+updated: 2026-12-27
 ---
 
 # Tekne Kuralları
@@ -77,6 +78,8 @@ Kiralık tayfa istasyon doldurur ve **sabit +3** ile atar (zar yok, DM kolaylı�
 | **Usta denizci** | 2 gp/gün | 2.4 gp | Herhangi bir istasyon, sabit 13 |
 | **Acemi** (mülteci) | 2 sp/gün | 2 sp | Sadece **Tayfa/Kürek**, sabit 10 |
 | **Kaptan + tayfa** (charter) | — | [Torc](../../06-campaigns/chains-of-the-burning-compact/arcs/calithra-1493/01-boat-sellers.md#3--torc-halbrand--tartı-evi) | Bütün tekne; parti yolcu |
+
+**Adı olan tayfa** sabit 13 kullanmaz: sonuç = **10 + kendi bonusu.** Örnek: [Skilla'nın mürettebatı](../../05-characters/npcs/minor/skilla-crew/README.md).
 
 ---
 
@@ -178,6 +181,42 @@ Her teknenin bir **Aşınma** çizgisi var: **0'dan 4'e.** HP'den **ayrıdır** 
 - **Yakın mesafe (300 ft içi):** normal **6 saniyelik** turlar. Herkes kendi Initiative'inde.
 - **Tekne kendi başına hareket etmez.** Tekne, **🛞 Dümenci'nin turunda** hareket eder. Dümenci düşerse ya da istasyonu terk ederse tekne o tur **sürüklenir** (akıntı yönünde 10 ft, DM).
 
+### Tayfa savaşta — dört kol
+
+> **Amaç:** On altı tayfayı tek tek oynamamak. Tayfanın Initiative'i, HP'si, ayrı turu **yok.** Dört **kol** var; oyuncular emir verir, turda en çok dört zar atılır.
+
+**Bir turda ne olur?**
+
+1. **Emir.** Her PC kendi turunda **Bonus Action** ile bir kola bir emir verebilir. Zarı **emri veren oyuncu** atar. Bir kol turda **bir** emir alır.
+2. **Rutin.** Turun sonunda her kol rutin işini yapar. **Zar yok** (Borda'nın tuttuğu düşmanlar hariç).
+
+| Kol | Rutin *(kendiliğinden)* | Emir *(bir PC'nin Bonus Action'ı)* |
+|---|---|---|
+| 🛞 **Dümen** | Tekne savaş hızında gider, 90°'ye kadar döner | Bir **Dümenci manevrası**, dümencinin kendi bonusuyla |
+| ⛵ **Yelken** | Birini yapar: **bir** yangın noktasını söndürür *ya da* o turun su alma hasarını durdurur | Birini yapar: tekneye o tur **+10 ft** *ya da* yelken tamiri, **DC 13** → yelken HP'sinin yarısı döner |
+| 💥 **Top** | Silahı **doldurur** (bir tam tur) | **Ateş:** dolu silahla bir atış. Atılan turda doldurulamaz, yani iki turda bir atış |
+| ⚔️ **Borda** | Ayaktaki **her 3 kişi, 1 sıradan düşmanı** (CR 1 ve altı) tutar | **Yaylım:** 60 ft içinde bir hedefe tek zar, **+4**. İsabet: ayaktaki kişi başına **3 Piercing** |
+
+- **Top kolunda ballista varsa** her tur dolar ve atar.
+- **Tutulan düşman** PC'lere saldırmaz, PC'ler ona saldırabilir. Turun sonunda her biri için **d6:** 1–2 → bir tayfa düşer · 3–5 → sürüyor · 6 → düşman düşer.
+- **Kaptan'ın Advantage'ı** (turda bir, DC 12) bir emre de verilebilir.
+- **PC dümene ya da topa kendi geçerse** normal kural işler: kendi Action'ı, kendi zarı. O kola ayrıca emir verilmez.
+- **Kol değiştirmek:** bir emir, en çok 3 kişi yer değiştirir.
+
+**Tayfa vurulursa**
+
+| Ne | Etki |
+|---|---|
+| Düşman tayfaya saldırır | **AC 12.** İsabet eden her saldırı **bir kişiyi düşürür.** Dayanıklı olanlar (CR 1/2) ikinci isabette düşer |
+| Alan etkisi bir kolu yakalar | O koldan **1d4** kişi düşer |
+| Kolun **yarısı ya da daha azı** ayakta | Emir zarları **Disadvantage** |
+| Kolda **kimse kalmadı** | Kol susar. Dümen: tekne sürüklenir · Yelken: hız yarı · Top: atış yok · Borda: tutulanlar serbest |
+
+- **DM için:** düşmanlar önce PC'lere gider. Turda **en çok iki** düşman tayfaya yönelsin.
+- **Savaşta kelle sayılmaz.** "En az tayfa" kuralı savaş bitince, yolculukta yeniden işler.
+
+**Savaştan sonra:** düşenler ölmüş sayılmaz. Bir dakika içinde herhangi bir iyileştirme ya da **Medicine DC 10** alan yaşar. Almayan için **d20:** 1–5 ölür · 6–10 bir hafta yatar · 11+ ertesi gün ayakta.
+
 ### Hareket
 
 | Kural | |
@@ -275,7 +314,10 @@ Tekneler **kenetlenir** — bordalama otomatik.
 | Silah | AC / HP | Saldırı | Hasar | Tayfa |
 |---|---|---|---|---|
 | **Ballista** | 15 / 50 | +6, 120/480 ft | **16 (3d10) Piercing** | 3 kişi: tur başına 1 atış |
+| **Cannon** *(gemi topu)* | 19 / 75 | +6, 600/2,400 ft | **44 (8d10) Bludgeoning** | 3 kişi: **iki** turda 1 atış *(masa kuralı)* |
 | **Mangonel** | 15 / 100 | +5, 200/800 ft *(60 ft içine atamaz)* | **27 (5d10) Bludgeoning** | 5 kişi: **iki** turda 1 atış |
+
+> **Cannon notu:** Saldırı, menzil ve hasar 2024 için yalnız ikincil kaynakta doğrulandı. AC 19 / HP 75 **2014 DMG**'den; kitaptan bakılmalı. Top Ager'de **nadirdir**: barut [Barutdere](../../06-campaigns/new-campaign/05-world-seeds.md#7-barutdere--silah-kulübü)'nin işi. Ateş alan bir barut fıçısı patlar.
 
 Kuşatma silahı tekneye/nesneye vurursa hasar **×2** (Mangonel bir keelboat'a 54 — yarısı gitti).
 
@@ -318,6 +360,11 @@ Başarısızsa tayfa **kaçar** (kancaları keser, teslim olur, denize atlar). K
 GÜN:   Hava d20 → 🧭 Rota (DC 10/13/15/18) → 👁 Ufuk → 🔨 bakım / 🍲 kumanya
 AŞINMA 0–4:  2 = −2 dümen/rota · 3 = günde 1d6 HP · 4 = maxHP −25%, DT −5
              +1: 10 gün, fırtına, gövde ≤%50, sığlık · −1: demirli gün DC 13 / tersane
+
+TAYFA: 4 kol, HP yok. PC Bonus Action = 1 emir; kol başına turda 1
+       🛞 manevra · ⛵ +10 ft / yelken DC 13 · 💥 ateş (2 turda 1) · ⚔️ yaylım +4, kişi başı 3
+       Rutin: yürüt · yangın/su · doldur · 3 kişi 1 düşman tutar (d6: 1–2 tayfa, 6 düşman düşer)
+       Tayfaya isabet (AC 12) = 1 kişi düşer · yarısı düştü = Disadvantage
 
 SAVAŞ: Tekne dümencinin turunda hareket eder (savaş hızı)
        Vuruş: saldırı vs AC 15 → hasar ≥ DT mi? değilse 0

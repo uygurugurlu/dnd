@@ -6,7 +6,7 @@ canon: homebrew
 status: usable
 tags: [stone-raven, castle, ravonia, ravonia-kitasi]
 source: Dünya haritası (07-maps/ager/world-ager-aeltharys.jpg)
-updated: 2026-08-30
+updated: 2026-12-27
 ---
 
 # Stone Raven
@@ -60,6 +60,8 @@ aşağıda, şehirde alınıyor.
 > Statblock kuralı için de aynı dosya — sivil NPC'ye **resmî SRD statblock'u** atanır.
 
 ## Kampanya Kancaları
+
+> **[HOOK]** *Chains of the Burning Compact (1493):* liman Karsovia ablukası altında → 🔒 [Stone Ravon, 1493](../../../../06-campaigns/chains-of-the-burning-compact/arcs/stone-ravon-1493/README.md).
 
 > **[HOOK]** **Kale savunulamaz ve muhafız yüzbaşısı bunu üç kez rapor etti.** Reddedilme sebebi askerî değil: *"tadilat töreni bozar."*
 

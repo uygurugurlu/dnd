@@ -58,6 +58,7 @@ updated: 2026-12-27
 | [Glenda Vhalemor](../05-characters/npcs/minor/glenda-vhalemor.md) | han'ın kız kardeşi; tılsımı çalan kişi | **→** |
 | [Mizora](../05-characters/npcs/minor/mizora.md) | Cambion; Zariel'in ajanı | **→** |
 | [Nada Coldo](../05-characters/npcs/minor/nada-coldo.md) | Kralın truth-sayer'ı | **→** |
+| [Skilla'nın mürettebatı](../05-characters/npcs/minor/skilla-crew/README.md) | Hüseyin · Rick Halmor · Tursunt'emel · Pou Derinçek + 5 · "Bülent Değil" · Raurrrrrrrrrrr · Ajdar Pekkan · Ali Kefal · Halit Kashmiri · Meczup · Goliath | **→** |
 | [Ocakbaşı Geyren](../05-characters/npcs/minor/geyren.md) | Wheatrest demircisi, Ocak 152; savaş yıllarında Mühürlü (CR 6) | **→** |
 | [Vorga Yarıkdil](../05-characters/npcs/minor/vorga-split-tongue.md) | Kırık Boynuz reisi, possessed; Nethryn kafilesine pusu (CR 6) | **→** |
 | [Ruuk Tuzdiş](../05-characters/npcs/minor/ruuk-tuzdis.md) | Ork korsan kaptan, *Demir Halka*; Kırık Boynuz sürgünü, Lejyon'a esir satıyor (CR 6) | **→** |

@@ -355,8 +355,12 @@ Harita anahtarı: [`03-ager/00-overview/world-map.md`](../03-ager/00-overview/wo
 - [ ] **Takımada, 1495:** 1493'teki işgallerden hangisi sürüyor? Roger'ın limanlarını (Anchorrest, Brinefield, Windfall) etkiler → [arc](../06-campaigns/chains-of-the-burning-compact/arcs/south-archipelago-1493/README.md)
 - [x] ~~**Çapa, kızıl gök ve esir hattı kanon olsun mu?**~~ → ✅ **Evet** *(DM onayı, 2026-12-27)*
 - [ ] **Çapayı kim attı, neden?** Anchorrest'in altındaki kaplumbağayı biri bilerek bağladı → [arc](../06-campaigns/chains-of-the-burning-compact/arcs/south-archipelago-1493/README.md#adaları-bağlayan-üç-ip)
+- [ ] **Deniz yaratıklarının bağları:** kraken çapaya mı gidiyor, Filosırt'ın iç gövdesi çapayla aynı metalden mi, partinin gemisi kesilmiş bir ağaçtan mı? → [Deniz Yaratıkları](../06-campaigns/chains-of-the-burning-compact/encounters/sea-creatures-1493.md)
 - [ ] **Brinefield'de ağaç var mı?** Dosya *ağaç yok, tepe yok* diyor; harita adayı ağaçlı ve tepeli çiziyor
 - [ ] **"Barslav"** etiketi doğru okundu mu? (Karsovia doğu-ortası)
+- [x] ~~**1493'te Stone Raven'ın tahtında kim var?**~~ → ✅ **Kimse; konsey yönetiyor** *(DM, 2026-12-27)*
+- [ ] **Skilla:** kaç topu var? Beş mürettebatın türü ne? Rick **Halmor** ile Kont Edric **Halmoor** akraba mı? Goliath'ın gulagı kimindi? → [Gemi notları](../06-campaigns/chains-of-the-burning-compact/party-ship.md)
+- [ ] **Taht neden boş, Kral Alper Tümerhan nerede?** 1492'de o kaledeydi → [Stone Ravon, 1493](../06-campaigns/chains-of-the-burning-compact/arcs/stone-ravon-1493/README.md)
 - [ ] **Stone Ravon mu, Stone Raven mı?** Harita "Ravon", notlar "Raven".
 - [ ] **Dağ silsileleri, nehirler, göller ve büyük körfez** haritada etiketsiz.
 - [ ] **Kıtaların kendi adı olacak mı?** Şu an kıta ve başkent aynı adı taşıyor

@@ -28,6 +28,8 @@ Buraya sadece şunlar girer:
 | **Bearfolk Warden** *(Kuyu Bekçisi)* | 3 | Arctic (Charaxis — Ay Kuyusu Katedrali) | Kuyunun ham büyüsüyle değişmiş kayıp sefer madencileri | [bearfolk-warden.md](bearfolk-warden.md) |
 | **Vethrisk** *(Minik — Young White Dragon)* | 6 | Arctic (Charaxis — Black Still, Ninni Gölü) | SRD white dragon; Calith'in ninnisiyle 74 yıl yarı uykuda kalmış birey | [vethrisk.md](vethrisk.md) |
 | **Hollum** *(cyclops çoban)* | 9 | Coastal, Mountain (Onewatch, Güney Takımadası) | FR cyclops; halflingleri sürüsü sayan, gözü sönen birey | [hollum.md](hollum.md) |
+| **False Harbor** *(Sahte Liman)* | 10 | Coastal, Underwater (Güney Takımadası suları) | Ager'e özgü; yemi bir balıkçı limanına benzeyen dev fener balığı | [false-harbor.md](false-harbor.md) |
+| **Fleetback** *(Filosırt)* | 12 | Coastal, Underwater (Güney Takımadası suları) | Ager'e özgü; batık savaş gemileri giyen keşiş yengeci | [fleetback.md](fleetback.md) |
 | **the Tallyman** *(Sayman)* | 6 | Underdark (Charaxis — maden ağızları) | Kayıp imparatorluğun izleme matrisinin uzantısı | [the-tallyman.md](the-tallyman.md) |
 
 ## Nasıl Eklenir

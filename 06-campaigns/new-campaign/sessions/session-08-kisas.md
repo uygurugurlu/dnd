@@ -480,6 +480,15 @@ Tam statblock → [Vethrisk](../../../02-lore/bestiary/vethrisk.md#statblock).
 
 [TerrainTale · Ninni Gölü](https://terraintale.com/app/#scene=scene_533q3n5j0k36325v02) · Modül: **New Campaign — Session 08** · Recipe: `~/Documents/Projects/vtt/scenes/ninni-golu-s08.recipe.json`.
 Vethrisk gizli token (DM-only). Kütüphanede kedi ve yuvarlak kulübe olmadığı için Fig küçük bir sabre-tooth, ev kare bir taş kulübe. AC VTT'de yok, kart §0'da.
+
+**Evin içi (2026-12-16'da yeniden kuruldu):** 7×6 kare, kapı güneyde ve açık. Ekibin hepsi sığar.
+
+- **Orta:** odunsuz ocak, yanında saksıda asma *(Kök)*. Calith ocağın kuzeyinde.
+- **Kuzey duvarı:** yazı masası, arp, nota rafı. Kömür notalar VTT'de yok, sözle anlat.
+- **Batı:** masa, dört uyumsuz oturak *(biri gemi sandığı, biri çocuk boyu)*, dört kâse, kiler rafı.
+- **Doğu:** dolap yatak, battaniye sandığı, sallanan sandalye.
+- **Kapı önü:** tabure. Yarım fincan VTT'de yok.
+
 Donmuş göl, kuzey kıyısında taş kulübe ve ince duman, basınç sırtları, ince buz lekeleri, güney kıyısında donmuş kızak. Gece, yıldız ve kuyruklu yıldız ışığı; evin penceresinde sıcak, sarı tek ışık.
 
 ## Güncellenecek dosyalar *(oynandıktan sonra)*

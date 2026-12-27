@@ -194,6 +194,10 @@ Hepsinde 2024 formatı ve `## CR Doğrulaması` bloğu var; homebrew sihirli eş
 | **Mizora** | han'ın kız kardeşine Kara Akor Mührü'nü çalmasını söyleyen |
 | **Lydia** ve **Noxus** | ⬜ kim oldukları belirsiz |
 
+## Skilla (partinin gemisi, 1493)
+
+→ 📁 [Mürettebat](skilla-crew/README.md): on bir isim + Pou'nun beş balina avcısı
+
 ---
 
 > Bir NPC önem kazanırsa `../major/<isim>/` klasörüne terfi ettir.
