@@ -90,7 +90,7 @@ updated: 2026-12-27
 - **Ne istiyor:** Bütün hasat, bir de **Yaşlı Ithren**: taşların ne zaman düşeceğini bilen adam bir kuşatma silahıdır.
 - **Ada ne yapıyor:** Üç aile üç ayrı cevap istiyor. Ysolla savaşmak, Corrin satmak, Marda kaçmak.
 - **Sahne:** Asılı bağlarda, taştan taşa dövüş. Ithren kimin altındaki taşın çınlayacağını önceden söyleyebilir.
-- **Deniz savaşı:** *Alacaklı* partinin gemisiyle aynı sınıf (HP 300, DT 15) ve bir **ballistası** var. Taş yağmuruna çekilirse her tur 3d10 Bludgeoning.
+- **Deniz savaşı:** *Alacaklı* partinin gemisiyle aynı sınıf (HP 300, DT 15) ve bir **ballistası** var. Taş yağmuruna çekilirse her tur 3d10 Bludgeoning. Isaura partiyi yolda da vurabilir → [Alacaklı](../../encounters/alacakli.md).
 - **Kazanç:** Ballista, bir kaptanın saygısı, üç ailenin tek sofrası.
 
 ### Ebbhollow

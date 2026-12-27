@@ -46,6 +46,7 @@ yanan bir sözleşmenin (*burning compact*) zincirleri.
 | [encounters/](encounters/README.md) | Savaş ve karşılaşmalar |
 | [encounters/wheatrest-heist/](encounters/wheatrest-heist/README.md) | ★ **Sıradaki session:** Smith Sarayı soygunu (lvl 8) — statblock'lar + loot |
 | [arcs/calithra-1493/](arcs/calithra-1493/README.md) | ★ **Sıradaki session:** Thornhold → Calithra; tekne satıcıları + Gri Tuz batığı görevi |
+| [encounters/alacakli.md](encounters/alacakli.md) | 🔒 ★ **Alacaklı:** korsan gemisi Skilla'ya bordalıyor *(VTT sahnesi hazır)* |
 | [encounters/sea-creatures-1493.md](encounters/sea-creatures-1493.md) | 🔒 ★ **Deniz Yaratıkları:** 11 karşılaşma, basitten zora |
 | [arcs/stone-ravon-1493/](arcs/stone-ravon-1493/README.md) | 🔒 ★ **Ravonia'nın limanı, 1493:** Karsovia ablukası |
 | [arcs/south-archipelago-1493/](arcs/south-archipelago-1493/README.md) | 🔒 ★ **Gemiyle güneye:** dokuz ada, çoğu işgal altında; Onewatch'ta bir cyclops |

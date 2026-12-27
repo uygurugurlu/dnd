@@ -11,6 +11,8 @@ Format: `- **YYYY-MM-DD** — açıklama. (etkilenen dosyalar)`
 
 ## 2026
 
+- **2026-12-27** — ⚔️ **CotBC: Alacaklı** (DM isteği). Isaura Venn'in korsan gemisi Skilla'ya bordalıyor; 7,300 XP, asılı taş mekaniği → [karşılaşma](../06-campaigns/chains-of-the-burning-compact/encounters/alacakli.md). VTT sahnesi `vtt/scenes/cotbc-alacakli.recipe.json`.
+
 - **2026-12-27** — ⛵ **CotBC: Skilla ve mürettebatı** (DM isteği). On bir isim + beş balina avcısı, [statblock'larıyla](../05-characters/npcs/minor/skilla-crew/README.md) (CR 1/8–1/2). [Tekne Kuralları](../08-rules/house-rules/ships.md#tayfa-savaşta--dört-kol)'na **dört kol** ve **gemi topu** eklendi; tayfa savaşta tek tek oynanmaz.
 
 - **2026-12-27** — ⚓ **CotBC: Stone Ravon, 1493** (DM isteği). Ravonia limanı Karsovia ablukası altında: kim tutuyor, gemiyle nasıl girilir, altı günlük saat; taht boş, şehri konsey yönetiyor (DM kararı) → [DM notları](../06-campaigns/chains-of-the-burning-compact/arcs/stone-ravon-1493/README.md). Ayrıntılar öneri.

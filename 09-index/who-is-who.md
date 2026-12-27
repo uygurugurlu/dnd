@@ -64,6 +64,7 @@ updated: 2026-12-27
 | [Ruuk Tuzdiş](../05-characters/npcs/minor/ruuk-tuzdis.md) | Ork korsan kaptan, *Demir Halka*; Kırık Boynuz sürgünü, Lejyon'a esir satıyor (CR 6) | **→** |
 | [Hollum](../02-lore/bestiary/hollum.md) | Cyclops çoban, [Onewatch](../03-ager/continents/south-archipelago/onewatch.md); kırk halflingi bırakmıyor (CR 9) | **→** |
 | Takımada işgalcileri — Teague Morland · Isaura Venn · Uurax · Vesper Crael · Cass Orlen · Mordrin · Selvara Thun | Yedi adanın işgalci liderleri, 1493 (resmî statblock'larla) | [**→**](../06-campaigns/chains-of-the-burning-compact/arcs/south-archipelago-1493/README.md) |
+| Ilka Strand · Rolf Harrow | *Alacaklı*'nın rüzgâr büyücüsü ve lostromosu, Isaura Venn'in tayfası, 1493 (resmî statblock'larla: `Mage`, `Warrior Veteran`) | [**→**](../06-campaigns/chains-of-the-burning-compact/encounters/alacakli.md) |
 | [Kâtip Skarvaine](../05-characters/npcs/minor/skarvaine.md) | Bel'in 3. Lejyon kâtibi; Old Fenrick'in bedeninde (CR 8) | **→** |
 
 ## Henüz dosyası olmayanlar

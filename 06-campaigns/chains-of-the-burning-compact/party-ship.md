@@ -47,7 +47,7 @@ updated: 2026-12-27
 | **≤ 75** | Su alıyor | Ayrıca her tur 1d6 HP. Bir kişi Action, Athletics DC 10 → o tur durur |
 | **0** | Batıyor | 1d4 **dakika** |
 
-- **Topu yok** *(DM, 2026-12-27)*. Başka silahı da kayıtta yok. İlk silah *Demir Halka*'nın ballista'sı olabilir: sökülürse Top kolu onu **her tur** atar (+6, 3d10, gemiye ×2).
+- **Topu yok** *(DM, 2026-12-27)*. Başka silahı da kayıtta yok. İlk silah *Demir Halka*'nın ya da [*Alacaklı*](encounters/alacakli.md)'nın ballista'sı olabilir: sökülürse Top kolu onu **her tur** atar (+6, 3d10, gemiye ×2).
 - **Küreği yok** *(öneri)*: ölü sakinde yol almaz. Athletics DC 12 yine +10 ft verir, ama halat ve yelkenle.
 - **Sığlığa giremez** *(öneri)*: *Sığlığa Kaç* manevrası kapalı. Kıyıya rowboat'la çıkılır.
 - **Yelken** *(öneri)*: AC 12, HP 40, longship'le aynı.
@@ -158,7 +158,7 @@ Repoda satılık bir sailing ship yoktu. Oynanan satırı işaretle:
 | **3 başarı** | Sığlığa kaçış | Sığlık **yok.** Rüzgâr yakalanır, kürekteki esirler tükenir, davul susar, longship geride kalır *(öneri)* |
 | **Ballista** | Üç isabette batırır | Üç isabet ~100 HP: gövdeyi değil **yelkeni ve dümeni** hedefler |
 | **Raider'lar** | Dümen ve yük | **Tayfa.** Her tur bir tayfayı *Demir Halka*'ya sürüklerler |
-| **Harita** | 45 × 12 ft | ~100 × 25 ft *(öneri)*. VTT sahnesi keelboat'a göre |
+| **Harita** | 45 × 12 ft | ~110 × 35 ft *(VTT'deki Skilla)*. VTT sahnesi keelboat'a göre |
 
 - **Kovalamaca.** Sabit DC 14. Kürek satırını yelken ve halat diye oku.
 - **Bordalama** *(öneri)*. Partinin bordası daha yüksek. İskele kurulana kadar tırmanış: Athletics DC 12. İskeleyi düşürmek ilk dalgayı böler.
@@ -194,6 +194,8 @@ Repoda satılık bir sailing ship yoktu. Oynanan satırı işaretle:
 - **Silvaerûn'a denizden varılır mı** ⬜: [ada mı](../../03-ager/continents/ravonia/regions/silvaerun/README.md#açık-sorular) sorusu artık acil.
 
 ### Denizde bir gün
+
+⚔️ **Korsan saldırısı:** [Alacaklı](encounters/alacakli.md), VTT sahnesiyle
 
 🐙 **Yolda ne çıkar:** [Deniz Yaratıkları, 1493](encounters/sea-creatures-1493.md)
 
